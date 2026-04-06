@@ -1,0 +1,213 @@
+================================================================================
+LONDON BRIDGE IS FALLING DOWN - YOUR COMPLETE STEP-BY-STEP GUIDE
+Higgsfield AI Visual Generation Workflow
+================================================================================
+
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open Higgsfield AI → Log in
+2. Folder: london_bridge/ with audio/, audio_v2/, london_bridge_clips/
+
+VISUAL STYLE:
+- Old London, stone bridge over River Thames, medieval-ish setting
+- Color palette: Grey stone, blue river, cloudy English sky, warm brick reds, golden lanterns
+- Lighting: Overcast English light with warm lantern glow
+- Aardman animation style, button eyes, handcrafted wool/felt
+
+
+================================================================================
+PART 1: GENERATING IMAGES
+================================================================================
+
+SETTINGS: Aspect Ratio 9:16 | Model: Nano Banana Pro / Seedream 4.5 | Quality: High
+
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Dramatic handcrafted miniature stone bridge made of felt and clay spanning
+across blue felt River Thames water, old medieval London buildings in background
+made of felt and craft materials, grey cloudy English felt sky, warm golden
+felt lanterns glowing on the bridge, impressive and grand but charming, a
+few tiny felt people puppets visible on the bridge, stop-motion animation
+style, moody overcast lighting with warm lantern glow, craft materials texture,
+wool and felt textures, handcrafted miniature set, 4K, Aardman animation
+style, child-friendly, dramatic opening shot
+
+SAVE AS: scene_01_hook.png
+
+
+-------------------------------------------------------------------------------
+SCENE 2: BRIDGE
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Beautiful close-up of handcrafted miniature wool and felt London Bridge puppet
+set made of grey felt stone, intricate felt brick details, warm golden felt
+lanterns lining both sides, blue felt river flowing beneath with felt boats,
+medieval felt buildings along the riverbank, union jack felt flags fluttering,
+grey English sky with cotton clouds, stop-motion animation style, warm golden
+lantern light mixed with soft overcast daylight, craft materials texture,
+wool and felt textures, handcrafted miniature set, 4K, Aardman animation
+style, child-friendly, charming old London
+
+SAVE AS: scene_02_bridge.png
+
+
+-------------------------------------------------------------------------------
+SCENE 3: FALLING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Handcrafted miniature London Bridge wobbling and shaking, grey felt stones
+beginning to crumble and crack, dramatic but child-safe, tiny felt dust puffs,
+motion lines suggesting shaking, small felt people puppets with button eyes
+looking surprised, blue felt river below, golden lanterns swaying, stop-motion
+animation style, dramatic overcast lighting, craft materials texture,
+handcrafted miniature set, wool and felt textures, 4K, Aardman animation
+style, child-friendly, dramatic wobble not scary, exciting
+
+SAVE AS: scene_03_falling.png
+
+
+-------------------------------------------------------------------------------
+SCENE 4: FALLEN
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Handcrafted miniature London Bridge with wool and felt stone pieces scattered,
+partially collapsed into the blue felt river, dramatic scene but child-safe
+and whimsical, tiny felt splash effects, felt people puppets with button eyes
+looking at the fallen bridge with surprise, golden lanterns tilted, grey
+English sky, medieval felt buildings in background, stop-motion animation
+style, dramatic lighting, craft materials texture, wool and felt textures,
+handcrafted miniature set, 4K, Aardman animation style, child-friendly,
+dramatic but not scary, exciting plot point
+
+SAVE AS: scene_04_fallen.png
+
+
+-------------------------------------------------------------------------------
+SCENE 5: FAIR_LADY
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable elegant felt lady puppet with button eyes, wearing a beautiful felt
+Victorian dress with bonnet and ribbon, standing on the riverbank looking at
+the fallen bridge with a determined helpful expression, holding a miniature
+felt blueprint or plan, other felt puppets gathering around her, golden
+lantern light, grey English sky, stop-motion animation style, warm golden
+lighting on the lady, craft materials texture, handcrafted miniature set,
+wool and felt textures, 4K, Aardman animation style, child-friendly,
+my fair lady arrives to help
+
+SAVE AS: scene_05_fair_lady.png
+
+
+-------------------------------------------------------------------------------
+SCENE 6: REBUILD
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Heartwarming scene of multiple felt puppet characters with button eyes working
+together to rebuild the handcrafted miniature London Bridge, carrying felt
+stone blocks, using tiny felt tools, teamwork and cooperation, the bridge
+half-rebuilt and looking even better, golden warm light of progress, blue
+felt river, grey sky brightening, stop-motion animation style, warm hopeful
+lighting, craft materials texture, handcrafted miniature set, wool and felt
+textures, 4K, Aardman animation style, child-friendly, teamwork and community
+
+SAVE AS: scene_06_rebuild.png
+
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+All wool and felt puppet characters with button eyes standing on the beautifully
+rebuilt handcrafted miniature London Bridge, looking directly at camera with
+big smiles, waving at the viewer, golden lanterns glowing, blue river below,
+flags fluttering, celebratory atmosphere, stop-motion animation style, warm
+golden lighting, craft materials texture, wool and felt textures, handcrafted
+miniature set, 4K, Aardman animation style, child-friendly, proud and
+inviting, direct eye contact
+
+SAVE AS: scene_07_cta.png
+
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SCENE 1: Lanterns flicker, tiny boats drift on river, clouds move slowly, establishing stop-motion atmosphere
+SAVE AS: london_bridge_clips/scene_01_hook.mp4
+
+SCENE 2: Flags flutter, lanterns sway, boats pass under bridge, people walk across, charming stop-motion city life
+SAVE AS: london_bridge_clips/scene_02_bridge.mp4
+
+SCENE 3: Bridge shakes and wobbles, stones vibrate, lanterns swing wildly, people stumble, dramatic stop-motion shaking
+SAVE AS: london_bridge_clips/scene_03_falling.mp4
+
+SCENE 4: Stones splash into water, dust settles, people gasp and point, dramatic aftermath, stop-motion crumbling
+SAVE AS: london_bridge_clips/scene_04_fallen.mp4
+
+SCENE 5: Fair lady steps forward, unfurls blueprint, points at bridge confidently, others gather, inspiring stop-motion leadership
+SAVE AS: london_bridge_clips/scene_05_fair_lady.mp4
+
+SCENE 6: Puppets hammer and stack stones, passing blocks along, teamwork montage, bridge grows, hopeful stop-motion building
+SAVE AS: london_bridge_clips/scene_06_rebuild.mp4
+
+SCENE 7: Everyone waves from rebuilt bridge, flags wave, lanterns glow, celebratory stop-motion waving
+SAVE AS: london_bridge_clips/scene_07_cta.mp4
+
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+[ ] All 7 images and videos generated
+[ ] Bridge consistent design across scenes
+[ ] London setting maintained (river, buildings, lanterns)
+[ ] Grey English sky with warm lantern accents
+[ ] Characters consistent
+[ ] Stop-motion style, 4-6 seconds each, 9:16 format
+
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+PROBLEM: Bridge doesn't look old enough → Add "medieval, ancient stone, weathered, historic"
+PROBLEM: Too dark/scary → Add "charming, whimsical, child-safe, warm lantern glow"
+PROBLEM: River not visible → Add "blue felt River Thames flowing beneath the bridge"
+PROBLEM: Falling scene too destructive → Add "gentle wobble, playful crumble, comedic not scary"
+
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS
+================================================================================
+
+SCENE 1 (HOOK): Dramatic handcrafted miniature stone bridge made of felt and clay spanning across blue felt River Thames water, old medieval London buildings in background made of felt and craft materials, grey cloudy English felt sky, warm golden felt lanterns glowing on the bridge, impressive and grand but charming, a few tiny felt people puppets visible on the bridge, stop-motion animation style, moody overcast lighting with warm lantern glow, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, dramatic opening shot
+
+SCENE 2 (BRIDGE): Beautiful close-up of handcrafted miniature wool and felt London Bridge puppet set made of grey felt stone, intricate felt brick details, warm golden felt lanterns lining both sides, blue felt river flowing beneath with felt boats, medieval felt buildings along the riverbank, union jack felt flags fluttering, grey English sky with cotton clouds, stop-motion animation style, warm golden lantern light mixed with soft overcast daylight, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, charming old London
+
+SCENE 3 (FALLING): Handcrafted miniature London Bridge wobbling and shaking, grey felt stones beginning to crumble and crack, dramatic but child-safe, tiny felt dust puffs, motion lines suggesting shaking, small felt people puppets with button eyes looking surprised, blue felt river below, golden lanterns swaying, stop-motion animation style, dramatic overcast lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, dramatic wobble not scary, exciting
+
+SCENE 4 (FALLEN): Handcrafted miniature London Bridge with wool and felt stone pieces scattered, partially collapsed into the blue felt river, dramatic scene but child-safe and whimsical, tiny felt splash effects, felt people puppets with button eyes looking at the fallen bridge with surprise, golden lanterns tilted, grey English sky, medieval felt buildings in background, stop-motion animation style, dramatic lighting, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, dramatic but not scary, exciting plot point
+
+SCENE 5 (FAIR_LADY): Adorable elegant felt lady puppet with button eyes, wearing a beautiful felt Victorian dress with bonnet and ribbon, standing on the riverbank looking at the fallen bridge with a determined helpful expression, holding a miniature felt blueprint or plan, other felt puppets gathering around her, golden lantern light, grey English sky, stop-motion animation style, warm golden lighting on the lady, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, my fair lady arrives to help
+
+SCENE 6 (REBUILD): Heartwarming scene of multiple felt puppet characters with button eyes working together to rebuild the handcrafted miniature London Bridge, carrying felt stone blocks, using tiny felt tools, teamwork and cooperation, the bridge half-rebuilt and looking even better, golden warm light of progress, blue felt river, grey sky brightening, stop-motion animation style, warm hopeful lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, teamwork and community
+
+SCENE 7 (CTA): All wool and felt puppet characters with button eyes standing on the beautifully rebuilt handcrafted miniature London Bridge, looking directly at camera with big smiles, waving at the viewer, golden lanterns glowing, blue river below, flags fluttering, celebratory atmosphere, stop-motion animation style, warm golden lighting, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, proud and inviting, direct eye contact

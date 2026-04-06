@@ -1,0 +1,291 @@
+================================================================================
+MARY HAD A LITTLE LAMB - YOUR COMPLETE STEP-BY-STEP GUIDE
+Higgsfield AI Visual Generation Workflow
+================================================================================
+
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open your browser and go to Higgsfield AI
+2. Log into your account
+3. Folder ready:
+   mary_had_a_little_lamb/
+   ├── audio/
+   ├── audio_v2/
+   └── mary_had_a_little_lamb_clips/
+
+VISUAL STYLE:
+- Country schoolhouse and green meadow setting
+- Wool/felt stop-motion puppet characters
+- Color palette: White wool lamb, red schoolhouse, green meadow, blue sky
+- Lighting: Bright cheerful morning sunshine
+- Aardman animation style, button eyes, handcrafted
+
+
+================================================================================
+PART 1: GENERATING IMAGES
+================================================================================
+
+SETTINGS: Aspect Ratio 9:16 | Model: Nano Banana Pro / Seedream 4.5 | Quality: High
+
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable tiny white lamb puppet made of fluffy wool and felt, big cute button
+eyes, tiny pink felt ears, soft and round, looking directly at camera with
+sweet innocent expression, sitting in a handcrafted miniature green felt
+meadow with wildflowers, blue felt sky with cotton clouds, stop-motion
+animation style, warm morning sunshine lighting, craft materials texture,
+wool and felt textures, 4K, Aardman animation style, child-friendly,
+irresistibly cute
+
+WHAT TO LOOK FOR:
+- Lamb is the star - adorable and fluffy
+- White wool texture clearly visible
+- Bright, cheerful meadow setting
+- Direct eye contact with camera
+SAVE AS: scene_01_hook.png
+
+
+-------------------------------------------------------------------------------
+SCENE 2: MARY
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable girl puppet made of wool and felt, wearing a felt blue dress with
+white apron, brown yarn braids, big button eyes, gently holding a tiny white
+fluffy wool lamb puppet with button eyes in her arms, standing in a beautiful
+handcrafted miniature green felt meadow with daisies and butterflies,
+bright blue sky, stop-motion animation style, warm cheerful sunshine,
+craft materials texture, handcrafted miniature set, 4K, Aardman animation
+style, child-friendly, heartwarming bond between girl and lamb
+
+WHAT TO LOOK FOR:
+- Mary holding the lamb lovingly
+- Blue dress is her signature look
+- Green meadow, bright and cheerful
+- Bond between them is visible
+SAVE AS: scene_02_mary.png
+
+
+-------------------------------------------------------------------------------
+SCENE 3: FLEECE
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Extreme close-up of adorable white lamb puppet made of fluffy wool and felt,
+big sparkly button eyes, tiny pink felt nose, incredibly soft white wool
+fleece texture, gentle smile, surrounded by soft white cotton that looks like
+snow for comparison, handcrafted miniature meadow in soft focus background,
+stop-motion animation style, soft warm studio lighting highlighting the white
+wool texture, craft materials, 4K, Aardman animation style, child-friendly,
+pure and innocent
+
+WHAT TO LOOK FOR:
+- Close-up shows fluffy white fleece detail
+- "White as snow" feeling
+- Soft, innocent, pure mood
+- Beautiful wool texture
+SAVE AS: scene_03_fleece.png
+
+
+-------------------------------------------------------------------------------
+SCENE 4: SCHOOL
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable girl puppet in blue felt dress with yarn braids walking along a
+handcrafted miniature path toward a charming red felt schoolhouse with a
+bell tower, tiny white wool lamb puppet following closely behind her,
+green felt meadow, white picket fence, other tiny puppet children visible
+near the school, stop-motion animation style, bright morning sunshine,
+craft materials texture, handcrafted miniature set, wool and felt textures,
+4K, Aardman animation style, child-friendly, lamb loyally following
+
+WHAT TO LOOK FOR:
+- Lamb following Mary (key visual!)
+- Red schoolhouse is iconic
+- Path leading to school
+- Other children visible
+SAVE AS: scene_04_school.png
+
+
+-------------------------------------------------------------------------------
+SCENE 5: CLASSROOM
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Inside a handcrafted miniature felt classroom, adorable tiny white wool lamb
+puppet peeking through the doorway with big curious button eyes, several
+child puppets made of felt sitting at tiny wooden desks, all turning to look
+at the lamb with delighted surprised expressions, a felt teacher puppet at
+the front, warm cozy indoor lighting, stop-motion animation style, craft
+materials texture, handcrafted miniature set, 4K, Aardman animation style,
+child-friendly, funny and endearing moment
+
+WHAT TO LOOK FOR:
+- Lamb peeking in the doorway (adorable!)
+- Children look delighted and surprised
+- Classroom details (desks, chalkboard)
+- Funny, endearing moment
+SAVE AS: scene_05_classroom.png
+
+
+-------------------------------------------------------------------------------
+SCENE 6: TOGETHER
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable girl puppet in blue felt dress sitting in a beautiful handcrafted
+miniature green felt meadow with her tiny white wool lamb puppet, both with
+button eyes, playing together happily, lamb nuzzling against Mary, golden
+afternoon sunshine, felt daisies and butterflies, rolling green hills in
+background, stop-motion animation style, warm golden hour lighting, craft
+materials texture, handcrafted miniature set, 4K, Aardman animation style,
+child-friendly, pure joy and friendship
+
+WHAT TO LOOK FOR:
+- Mary and lamb playing together
+- Golden afternoon light (warmer than morning)
+- Pure joy and love between them
+- Beautiful meadow setting
+SAVE AS: scene_06_together.png
+
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable girl puppet in blue felt dress and tiny white wool lamb puppet, both
+with button eyes, looking directly at camera with big smiles, waving at the
+viewer, sitting in green felt meadow with red schoolhouse visible behind them,
+bright cheerful atmosphere, stop-motion animation style, warm cozy lighting,
+craft materials texture, handcrafted miniature set, 4K, Aardman animation
+style, child-friendly, inviting and engaging, direct eye contact
+
+WHAT TO LOOK FOR:
+- Both looking AT the camera
+- Waving or beckoning
+- School visible in background
+- Inviting, cheerful
+SAVE AS: scene_07_cta.png
+
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SCENE 1: Lamb puppet blinks slowly, tilts head cutely, wool texture shifts gently, tiny ear wiggle, stop-motion jerky movement
+SAVE AS: mary_had_a_little_lamb_clips/scene_01_hook.mp4
+
+SCENE 2: Girl puppet gently rocks lamb in arms, lamb nuzzles closer, butterflies flutter in background, subtle stop-motion movement
+SAVE AS: mary_had_a_little_lamb_clips/scene_02_mary.mp4
+
+SCENE 3: Lamb blinks with big button eyes, slight head tilt, wool fleece gently ruffles, soft breathing movement, stop-motion style
+SAVE AS: mary_had_a_little_lamb_clips/scene_03_fleece.mp4
+
+SCENE 4: Girl puppet walks forward on path, lamb bounces along behind her, schoolhouse bell sways, stop-motion walking movement
+SAVE AS: mary_had_a_little_lamb_clips/scene_04_school.mp4
+
+SCENE 5: Lamb peeks further through doorway, children puppets turn heads, giggles and surprised expressions, stop-motion jerky reactions
+SAVE AS: mary_had_a_little_lamb_clips/scene_05_classroom.mp4
+
+SCENE 6: Mary pets the lamb, lamb bounces happily, butterflies circle around them, golden light shifts, heartwarming stop-motion movement
+SAVE AS: mary_had_a_little_lamb_clips/scene_06_together.mp4
+
+SCENE 7: Both wave at camera, lamb bounces excitedly, Mary gestures invitingly, cheerful stop-motion waving
+SAVE AS: mary_had_a_little_lamb_clips/scene_07_cta.mp4
+
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+[ ] All 7 images and videos generated
+[ ] Consistent wool/felt stop-motion style
+[ ] Mary wears blue dress in every scene
+[ ] Lamb is white and fluffy in every scene
+[ ] Both have button eyes throughout
+[ ] Colors: green meadow, red school, blue sky
+[ ] Movements are subtle stop-motion style
+[ ] Each clip is 4-6 seconds, 9:16 format
+
+
+================================================================================
+PART 4: ORGANIZE YOUR FILES
+================================================================================
+
+mary_had_a_little_lamb/
+├── scene_01_hook.png through scene_07_cta.png
+├── audio/ | audio_v2/
+└── mary_had_a_little_lamb_clips/
+    └── scene_01_hook.mp4 through scene_07_cta.mp4
+
+
+================================================================================
+PART 5: WHAT TO DO NEXT
+================================================================================
+
+1. SUNO_SONG_GUIDE.txt → Generate song
+2. Edge-TTS → CTA voiceover
+3. FINAL_EDITING_GUIDE.txt → CapCut assembly
+
+
+================================================================================
+TROUBLESHOOTING TIPS
+================================================================================
+
+PROBLEM: Lamb doesn't look fluffy enough
+SOLUTION: Add "extremely fluffy white wool, soft cotton-like texture"
+
+PROBLEM: Mary doesn't look consistent
+SOLUTION: Always include "blue felt dress, white apron, brown yarn braids, button eyes"
+
+PROBLEM: School looks wrong style
+SOLUTION: Add "classic red felt schoolhouse with bell tower, white trim"
+
+PROBLEM: Not stop-motion enough
+SOLUTION: Add "handcrafted, craft materials, tactile textures, miniature set"
+
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS
+================================================================================
+
+SCENE 1 (HOOK): Adorable tiny white lamb puppet made of fluffy wool and felt, big cute button eyes, tiny pink felt ears, soft and round, looking directly at camera with sweet innocent expression, sitting in a handcrafted miniature green felt meadow with wildflowers, blue felt sky with cotton clouds, stop-motion animation style, warm morning sunshine lighting, craft materials texture, wool and felt textures, 4K, Aardman animation style, child-friendly, irresistibly cute
+
+SCENE 2 (MARY): Adorable girl puppet made of wool and felt, wearing a felt blue dress with white apron, brown yarn braids, big button eyes, gently holding a tiny white fluffy wool lamb puppet with button eyes in her arms, standing in a beautiful handcrafted miniature green felt meadow with daisies and butterflies, bright blue sky, stop-motion animation style, warm cheerful sunshine, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, heartwarming bond between girl and lamb
+
+SCENE 3 (FLEECE): Extreme close-up of adorable white lamb puppet made of fluffy wool and felt, big sparkly button eyes, tiny pink felt nose, incredibly soft white wool fleece texture, gentle smile, surrounded by soft white cotton that looks like snow for comparison, handcrafted miniature meadow in soft focus background, stop-motion animation style, soft warm studio lighting highlighting the white wool texture, craft materials, 4K, Aardman animation style, child-friendly, pure and innocent
+
+SCENE 4 (SCHOOL): Adorable girl puppet in blue felt dress with yarn braids walking along a handcrafted miniature path toward a charming red felt schoolhouse with a bell tower, tiny white wool lamb puppet following closely behind her, green felt meadow, white picket fence, other tiny puppet children visible near the school, stop-motion animation style, bright morning sunshine, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, lamb loyally following
+
+SCENE 5 (CLASSROOM): Inside a handcrafted miniature felt classroom, adorable tiny white wool lamb puppet peeking through the doorway with big curious button eyes, several child puppets made of felt sitting at tiny wooden desks, all turning to look at the lamb with delighted surprised expressions, a felt teacher puppet at the front, warm cozy indoor lighting, stop-motion animation style, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, funny and endearing moment
+
+SCENE 6 (TOGETHER): Adorable girl puppet in blue felt dress sitting in a beautiful handcrafted miniature green felt meadow with her tiny white wool lamb puppet, both with button eyes, playing together happily, lamb nuzzling against Mary, golden afternoon sunshine, felt daisies and butterflies, rolling green hills in background, stop-motion animation style, warm golden hour lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, pure joy and friendship
+
+SCENE 7 (CTA): Adorable girl puppet in blue felt dress and tiny white wool lamb puppet, both with button eyes, looking directly at camera with big smiles, waving at the viewer, sitting in green felt meadow with red schoolhouse visible behind them, bright cheerful atmosphere, stop-motion animation style, warm cozy lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, inviting and engaging, direct eye contact
+
+
+================================================================================
+ANIMATION PROMPTS QUICK REFERENCE
+================================================================================
+
+SCENE 1: Lamb puppet blinks slowly, tilts head cutely, wool texture shifts gently, tiny ear wiggle, stop-motion jerky movement
+SCENE 2: Girl puppet gently rocks lamb in arms, lamb nuzzles closer, butterflies flutter in background, subtle stop-motion movement
+SCENE 3: Lamb blinks with big button eyes, slight head tilt, wool fleece gently ruffles, soft breathing movement, stop-motion style
+SCENE 4: Girl puppet walks forward on path, lamb bounces along behind her, schoolhouse bell sways, stop-motion walking movement
+SCENE 5: Lamb peeks further through doorway, children puppets turn heads, giggles and surprised expressions, stop-motion jerky reactions
+SCENE 6: Mary pets the lamb, lamb bounces happily, butterflies circle around them, golden light shifts, heartwarming stop-motion movement
+SCENE 7: Both wave at camera, lamb bounces excitedly, Mary gestures invitingly, cheerful stop-motion waving

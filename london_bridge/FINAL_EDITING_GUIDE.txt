@@ -1,0 +1,76 @@
+================================================================================
+LONDON BRIDGE IS FALLING DOWN - FINAL EDITING GUIDE
+CapCut Assembly + YouTube Upload
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/london_bridge_sung_version.mp3 (~23-24 seconds)
+- CTA Ending: audio_v2/cta_maisie.mp3 (~4 seconds)
+- Total Duration: ~27-28 seconds
+
+
+================================================================================
+SCENE TIMING BREAKDOWN
+================================================================================
+
+SCENE 1: HOOK — 0:00-0:04 | "London Bridge is falling down"
+Visual: Dramatic bridge establishing shot | Clip: scene_01_hook.mp4
+
+SCENE 2: BRIDGE — 0:04-0:08 | "Falling down, falling down"
+Visual: Beautiful bridge close-up | Clip: scene_02_bridge.mp4
+
+SCENE 3: FALLING — 0:08-0:12 | "London Bridge is falling down"
+Visual: Bridge wobbling and shaking | Clip: scene_03_falling.mp4
+
+SCENE 4: FALLEN — 0:12-0:16 | "My fair lady"
+Visual: Bridge pieces scattered | Clip: scene_04_fallen.mp4
+
+SCENE 5: FAIR_LADY — 0:16-0:20 | (hopeful turn)
+Visual: Elegant lady appears with plan | Clip: scene_05_fair_lady.mp4
+
+SCENE 6: REBUILD — 0:20-0:24 | "Build it up!"
+Visual: Everyone rebuilding together | Clip: scene_06_rebuild.mp4
+
+SCENE 7: CTA — 0:24-0:28 | "What would YOU build? Tell us below!"
+Visual: Everyone on rebuilt bridge, waving | Clip: scene_07_cta.mp4
+
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT → 9:16, 1080x1920, 30fps
+STEP 2: IMPORT all 7 clips + 2 audio files
+STEP 3: BUILD TIMELINE - clips in order, 4 sec each, sync audio
+STEP 4: TRANSITIONS - dramatic shaky for falling scenes, warm dissolve for rebuilding
+STEP 5: CAPTIONS - Bold white, grey stone outline, 40-60pt
+  Scene 1: "London Bridge is falling down!"
+  Scene 2: "Falling down, falling down!"
+  Scene 3: "London Bridge is falling down!"
+  Scene 4: "My fair lady!"
+  Scene 5: "Build it up!"
+  Scene 6: "Together we can do it!"
+  Scene 7: "What would YOU build?"
+STEP 6: SFX - Stone crumbling, river splash, hammering, triumphant bell at end (15-20%)
+STEP 7: COLOR GRADING - Moody grey for Scenes 1-4, warming golden for 5-7 (hope returns!)
+STEP 8: FINAL REVIEW - dramatic arc from falling to rebuilding, hopeful ending
+STEP 9: EXPORT → 1080x1920, 30fps, MP4 H.264
+
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE: London Bridge Is Falling Down | Kids
+
+DESCRIPTION:
+London Bridge is falling down! But everyone works together to build it back up!
+Watch this adorable stop-motion nursery rhyme! What would YOU build?
+
+#Shorts #NurseryRhymes #KidsSongs #LondonBridge #BedtimeStories
+#KidsContent #ChildrensSongs #StopMotion #Preschool #Teamwork
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" (COPPA REQUIRED)
+- Category: Education
+- Thumbnail: Frame from Scene 3 (bridge wobbling dramatically)

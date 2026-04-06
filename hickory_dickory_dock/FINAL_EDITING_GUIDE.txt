@@ -1,0 +1,126 @@
+================================================================================
+HICKORY DICKORY DOCK - FINAL EDITING GUIDE
+CapCut Assembly + YouTube Upload
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/hickory_dock_sung_version.mp3 (~23-24 seconds)
+- CTA Ending: audio_v2/cta_ana.mp3 (~4 seconds)
+- Total Duration: ~27-28 seconds
+
+
+================================================================================
+SCENE TIMING BREAKDOWN
+================================================================================
+
+SCENE 1: HOOK
+---------------------------------------------------------------------
+Timestamp:    0:00 - 0:04 (4 seconds)
+Lyrics:       "Hickory dickory dock"
+Visual:       Mysterious grandfather clock, mouse barely visible at base
+Camera Move:  Slow tilt up the clock
+Clip Name:    scene_01_hook.mp4
+
+SCENE 2: MOUSE
+---------------------------------------------------------------------
+Timestamp:    0:04 - 0:08 (4 seconds)
+Lyrics:       (tick-tock rhythm builds)
+Visual:       Cute mouse appears at the base of the clock
+Camera Move:  Zoom in on mouse looking up
+Clip Name:    scene_02_mouse.mp4
+
+SCENE 3: CLIMBING
+---------------------------------------------------------------------
+Timestamp:    0:08 - 0:12 (4 seconds)
+Lyrics:       "The mouse ran up the clock"
+Visual:       Mouse climbing up the clock
+Camera Move:  Tracking upward with the mouse
+Clip Name:    scene_03_climbing.mp4
+
+SCENE 4: STRUCK_ONE
+---------------------------------------------------------------------
+Timestamp:    0:12 - 0:16 (4 seconds)
+Lyrics:       "The clock struck one!"
+Visual:       Clock face striking one, bells ringing, mouse surprised
+Camera Move:  Quick zoom to clock face, dramatic
+Clip Name:    scene_04_struck_one.mp4
+
+SCENE 5: RAN_DOWN
+---------------------------------------------------------------------
+Timestamp:    0:16 - 0:20 (4 seconds)
+Lyrics:       "The mouse ran down"
+Visual:       Mouse sliding down fast, tail flying
+Camera Move:  Quick pan downward
+Clip Name:    scene_05_ran_down.mp4
+
+SCENE 6: ENDING
+---------------------------------------------------------------------
+Timestamp:    0:20 - 0:24 (4 seconds)
+Lyrics:       "Hickory dickory dock"
+Visual:       Mouse safe at bottom, clock ticking peacefully
+Camera Move:  Slow zoom out, cozy wide shot
+Clip Name:    scene_06_ending.mp4
+
+SCENE 7: CTA
+---------------------------------------------------------------------
+Timestamp:    0:24 - 0:28 (4 seconds)
+Audio:        "What time is it where YOU are? Tell us!"
+Visual:       Mouse waving at camera in front of clock
+Camera Move:  Static or gentle zoom in
+Clip Name:    scene_07_cta.mp4
+
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT → 9:16, 1080x1920, 30fps
+STEP 2: IMPORT all 7 clips + 2 audio files
+STEP 3: BUILD TIMELINE - clips in order, 4 sec each, sync audio
+STEP 4: TRANSITIONS - Scene 3→4 quick cut (dramatic clock strike!), others gentle dissolve
+STEP 5: CAPTIONS - Bold white, black outline, 40-60pt
+  Scene 1: "Hickory Dickory Dock"
+  Scene 2: "Tick... tock..."
+  Scene 3: "The mouse ran up the clock!"
+  Scene 4: "The clock struck ONE!"
+  Scene 5: "The mouse ran down!"
+  Scene 6: "Hickory Dickory Dock"
+  Scene 7: "What time is it?"
+STEP 6: SFX - Clock tick-tock throughout, "BONG" at Scene 4, squeaky mouse sounds (15-20%)
+STEP 7: COLOR GRADING - Warm golden indoor filter, cozy browns, fireplace warmth
+STEP 8: FINAL REVIEW - check sync, drama of clock strike, cozy mood
+STEP 9: EXPORT → 1080x1920, 30fps, MP4 H.264
+
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE: Hickory Dickory Dock | Kids Song
+
+DESCRIPTION:
+Hickory Dickory Dock! Watch the little mouse run up the clock in this adorable
+stop-motion nursery rhyme! What time is it where YOU are? Tell us!
+
+#Shorts #NurseryRhymes #KidsSongs #HickoryDickoryDock #BedtimeStories
+#KidsContent #ChildrensSongs #StopMotion #Preschool
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" (COPPA REQUIRED)
+- Category: Education
+- Thumbnail: Frame from Scene 3 (mouse climbing the clock)
+
+
+================================================================================
+QUICK REFERENCE: FILE LOCATIONS
+================================================================================
+
+hickory_dickory_dock/
+├── YOUR_STEP_BY_STEP_GUIDE.txt
+├── SUNO_SONG_GUIDE.txt
+├── FINAL_EDITING_GUIDE.txt
+├── audio_v2/
+│   ├── hickory_dock_sung_version.mp3
+│   └── cta_ana.mp3
+└── hickory_dickory_dock_clips/
+    └── scene_01 through scene_07 .mp4

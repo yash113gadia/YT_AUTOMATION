@@ -1,0 +1,407 @@
+================================================================================
+HUMPTY DUMPTY - YOUR COMPLETE STEP-BY-STEP GUIDE
+Higgsfield AI Visual Generation Workflow
+================================================================================
+
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open your browser and go to Higgsfield AI
+2. Log into your account
+3. Make sure you have the folder ready:
+   humpty_dumpty/
+   ├── audio/
+   ├── audio_v2/
+   └── humpty_dumpty_clips/
+
+4. You'll be generating 7 images first, then animating each one to video
+
+VISUAL STYLE FOR THIS PROJECT:
+- Medieval castle setting with stone walls
+- Wool/felt stop-motion puppet characters
+- Color palette: Grey stone, royal purple, golden crowns, warm browns
+- Lighting: Warm golden hour, cozy craft studio lighting
+- All characters have button eyes and are made of wool/felt
+- Aardman animation style (like Shaun the Sheep)
+
+
+================================================================================
+PART 1: GENERATING IMAGES (Do this for all 7 scenes first)
+================================================================================
+
+SETTINGS TO USE:
+- Aspect Ratio: 9:16 (Portrait/Vertical)
+- Model: Nano Banana Pro OR Seedream 4.5
+- Quality: High/Best available
+
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable egg-shaped puppet character made of smooth felt and wool, wearing a tiny
+felt top hat and purple felt waistcoat with golden button details, big cute button
+eyes, sitting happily on top of a handcrafted miniature stone castle wall,
+medieval castle courtyard in background with felt flags and banners,
+stop-motion animation style, warm golden hour lighting, craft materials texture,
+wool and felt textures, cozy handcrafted aesthetic, 4K, Aardman animation style,
+child-friendly, warm inviting tones
+
+WHAT TO LOOK FOR:
+- Humpty should look like a cute egg shape (round/oval)
+- Button eyes should be visible and expressive
+- Stone wall should look handcrafted from felt/clay
+- Warm, inviting lighting
+- 9:16 vertical composition
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_01_hook.png
+
+
+-------------------------------------------------------------------------------
+SCENE 2: SITTING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Close-up of adorable egg puppet character made of felt, wearing tiny top hat and
+purple waistcoat, big button eyes looking happy and content, sitting on a
+handcrafted miniature stone wall, dangling small felt legs over the edge,
+blue felt sky with cotton cloud puffs in background, medieval castle towers
+visible behind, stop-motion animation style, soft warm studio lighting,
+craft materials texture, wool and felt textures, 4K, Aardman animation style,
+child-friendly, heartwarming scene
+
+WHAT TO LOOK FOR:
+- Humpty looks happy and content
+- Close-up framing shows detail of felt textures
+- Legs dangling over the wall edge
+- Castle elements visible in background
+- Warm, cheerful mood
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_02_sitting.png
+
+
+-------------------------------------------------------------------------------
+SCENE 3: FALL
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable egg puppet character made of felt, wearing tiny top hat flying off,
+purple waistcoat, big surprised button eyes, tumbling through the air beside
+a handcrafted miniature stone castle wall, motion blur effect, small felt leaves
+floating around, dramatic but child-friendly scene, stop-motion animation style,
+warm golden lighting, craft materials texture, wool and felt textures,
+handcrafted miniature set, 4K, Aardman animation style, child-friendly,
+whimsical and playful tone
+
+WHAT TO LOOK FOR:
+- Humpty looks surprised but not scared (keep it fun!)
+- Top hat flying off adds humor
+- Sense of motion/falling
+- Wall visible in frame
+- Still feels safe and child-friendly
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_03_fall.png
+
+
+-------------------------------------------------------------------------------
+SCENE 4: HORSES
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Three adorable felt horse puppets with button eyes, wearing tiny golden felt
+crowns and royal purple felt blankets, galloping along a handcrafted miniature
+cobblestone path toward a stone castle wall, medieval village in background
+with felt cottages and banners, stop-motion animation style, warm golden hour
+lighting, craft materials texture, wool and felt textures, handcrafted
+miniature set, 4K, Aardman animation style, child-friendly, heroic and
+determined expressions
+
+WHAT TO LOOK FOR:
+- Horses look cute and determined (coming to help!)
+- Royal purple and gold color scheme
+- Medieval setting visible
+- Cobblestone path leading to wall
+- Heroic, hopeful mood
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_04_horses.png
+
+
+-------------------------------------------------------------------------------
+SCENE 5: KINGS_MEN
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Group of adorable felt soldier puppets with button eyes, wearing tiny royal
+purple felt uniforms with golden felt buttons, carrying miniature felt tools
+and bandages, marching together on a handcrafted cobblestone path, stone castle
+wall in background, medieval banners and flags, stop-motion animation style,
+warm cozy lighting, craft materials texture, wool and felt textures,
+handcrafted miniature set, 4K, Aardman animation style, child-friendly,
+determined helpful expressions
+
+WHAT TO LOOK FOR:
+- Soldiers look friendly and helpful (not scary!)
+- Carrying tools/bandages (they want to help)
+- Royal purple uniforms match the theme
+- Castle wall visible in background
+- Warm, hopeful atmosphere
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_05_kings_men.png
+
+
+-------------------------------------------------------------------------------
+SCENE 6: TOGETHER
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Heartwarming scene of adorable egg puppet character made of felt, wearing tiny
+top hat, sitting safely surrounded by felt horse puppets and felt soldier
+puppets, all with button eyes, everyone smiling and happy, the soldiers gently
+holding Humpty with felt bandages and care, handcrafted miniature castle
+courtyard with warm lantern light, stop-motion animation style, warm golden
+cozy lighting, craft materials texture, wool and felt textures, handcrafted
+miniature set, 4K, Aardman animation style, child-friendly, heartwarming
+friendship scene
+
+WHAT TO LOOK FOR:
+- Humpty is safe and happy (hopeful ending!)
+- Friends gathered around helping
+- Warm lantern/golden light
+- Everyone smiling
+- Feels like a happy, caring community
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_06_together.png
+
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA (Call-to-Action)
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+All characters together - adorable egg puppet, felt horse puppets, and felt
+soldier puppets, all with button eyes, looking directly at camera with big
+smiles, waving at the viewer, handcrafted miniature castle courtyard with
+colorful felt banners and warm lantern light, festive atmosphere,
+stop-motion animation style, warm cozy lighting, craft materials texture,
+wool and felt textures, handcrafted miniature set, 4K, Aardman animation
+style, child-friendly, inviting and engaging, direct eye contact with camera
+
+WHAT TO LOOK FOR:
+- Characters looking AT the camera (engaging viewer)
+- Waving or gesturing toward viewer
+- Festive, colorful atmosphere
+- All characters visible in frame
+- Inviting and warm
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_07_cta.png
+
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO (Image-to-Video)
+================================================================================
+
+Now take each saved image and use Higgsfield's Image-to-Video feature.
+Generate 4-6 second clips for each scene.
+
+-------------------------------------------------------------------------------
+SCENE 1 ANIMATION: HOOK
+-------------------------------------------------------------------------------
+COPY THIS PROMPT:
+Egg puppet character blinks slowly, subtle head tilt, felt top hat wobbles
+slightly, gentle breeze moves castle flags in background, stop-motion style
+jerky frame-by-frame movement
+
+SAVE AS: humpty_dumpty_clips/scene_01_hook.mp4
+
+-------------------------------------------------------------------------------
+SCENE 2 ANIMATION: SITTING
+-------------------------------------------------------------------------------
+COPY THIS PROMPT:
+Egg puppet swings felt legs gently back and forth over the wall edge, subtle
+happy expression change, cotton clouds drift slowly in background, stop-motion
+style movement
+
+SAVE AS: humpty_dumpty_clips/scene_02_sitting.mp4
+
+-------------------------------------------------------------------------------
+SCENE 3 ANIMATION: FALL
+-------------------------------------------------------------------------------
+COPY THIS PROMPT:
+Egg puppet tumbles downward in slow motion, top hat floats away, felt leaves
+scatter, subtle camera shake, dramatic but playful stop-motion jerky movement
+
+SAVE AS: humpty_dumpty_clips/scene_03_fall.mp4
+
+-------------------------------------------------------------------------------
+SCENE 4 ANIMATION: HORSES
+-------------------------------------------------------------------------------
+COPY THIS PROMPT:
+Felt horse puppets gallop forward with bouncy stop-motion movement, tiny crowns
+bobbing, hooves tapping on cobblestones, purple blankets fluttering, heroic
+frame-by-frame animation
+
+SAVE AS: humpty_dumpty_clips/scene_04_horses.mp4
+
+-------------------------------------------------------------------------------
+SCENE 5 ANIMATION: KINGS_MEN
+-------------------------------------------------------------------------------
+COPY THIS PROMPT:
+Felt soldier puppets march forward in unison, tools swaying, determined
+expressions, slight head bobbing, stop-motion jerky marching movement,
+banners waving in background
+
+SAVE AS: humpty_dumpty_clips/scene_05_kings_men.mp4
+
+-------------------------------------------------------------------------------
+SCENE 6 ANIMATION: TOGETHER
+-------------------------------------------------------------------------------
+COPY THIS PROMPT:
+Egg puppet smiles and nods, soldier puppets gently pat Humpty, horse puppets
+nuzzle close, warm lantern light flickers, heartwarming subtle stop-motion
+movement, cozy atmosphere
+
+SAVE AS: humpty_dumpty_clips/scene_06_together.mp4
+
+-------------------------------------------------------------------------------
+SCENE 7 ANIMATION: CTA
+-------------------------------------------------------------------------------
+COPY THIS PROMPT:
+All puppet characters wave at camera, egg puppet tilts head side to side,
+horses bob heads, soldiers wave tiny felt hands, festive banners sway,
+inviting stop-motion movement
+
+SAVE AS: humpty_dumpty_clips/scene_07_cta.mp4
+
+
+================================================================================
+PART 3: QUALITY CHECK BEFORE MOVING ON
+================================================================================
+
+Before proceeding, check each clip:
+
+[ ] All 7 images generated and saved as PNG
+[ ] All 7 videos generated and saved as MP4
+[ ] Consistent wool/felt stop-motion style across all scenes
+[ ] Humpty looks the same in every scene (consistent character)
+[ ] Colors match: grey stone, royal purple, golden accents
+[ ] All characters have button eyes
+[ ] Movements are subtle and stop-motion style (not too smooth)
+[ ] Each clip is 4-6 seconds long
+[ ] All clips are 9:16 vertical format
+[ ] Overall mood is warm, child-friendly, and heartwarming
+
+
+================================================================================
+PART 4: ORGANIZE YOUR FILES
+================================================================================
+
+Your folder should now look like this:
+
+humpty_dumpty/
+├── scene_01_hook.png
+├── scene_02_sitting.png
+├── scene_03_fall.png
+├── scene_04_horses.png
+├── scene_05_kings_men.png
+├── scene_06_together.png
+├── scene_07_cta.png
+├── audio/
+├── audio_v2/
+└── humpty_dumpty_clips/
+    ├── scene_01_hook.mp4
+    ├── scene_02_sitting.mp4
+    ├── scene_03_fall.mp4
+    ├── scene_04_horses.mp4
+    ├── scene_05_kings_men.mp4
+    ├── scene_06_together.mp4
+    └── scene_07_cta.mp4
+
+
+================================================================================
+PART 5: WHAT TO DO NEXT
+================================================================================
+
+1. Generate your song using SUNO_SONG_GUIDE.txt
+2. Generate your CTA voiceover using Edge-TTS
+3. Assemble everything in CapCut using FINAL_EDITING_GUIDE.txt
+
+
+================================================================================
+TROUBLESHOOTING TIPS
+================================================================================
+
+PROBLEM: Humpty doesn't look like an egg
+SOLUTION: Add "egg-shaped oval body" to the prompt. Remove any "human" references.
+
+PROBLEM: Style isn't consistent between scenes
+SOLUTION: Always include these keywords: "stop-motion animation style, wool/felt
+puppet, button eyes, handcrafted miniature set, Aardman animation style"
+
+PROBLEM: Image looks too realistic / not stop-motion
+SOLUTION: Add "handcrafted, craft materials, tactile textures, miniature set"
+and remove any "photorealistic" or "hyper-realistic" keywords.
+
+PROBLEM: Animation is too smooth (doesn't look stop-motion)
+SOLUTION: Add "jerky frame-by-frame movement" and "stop-motion style" to your
+animation prompt. Keep movements SUBTLE.
+
+PROBLEM: Wrong aspect ratio
+SOLUTION: Always set to 9:16 PORTRAIT before generating. This is critical for
+YouTube Shorts.
+
+PROBLEM: Characters look scary
+SOLUTION: Add "friendly, cute, adorable, child-friendly" and ensure button eyes
+are big and expressive. Avoid dark shadows.
+
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS IN ONE PLACE
+================================================================================
+
+SCENE 1 (HOOK): Adorable egg-shaped puppet character made of smooth felt and wool, wearing a tiny felt top hat and purple felt waistcoat with golden button details, big cute button eyes, sitting happily on top of a handcrafted miniature stone castle wall, medieval castle courtyard in background with felt flags and banners, stop-motion animation style, warm golden hour lighting, craft materials texture, wool and felt textures, cozy handcrafted aesthetic, 4K, Aardman animation style, child-friendly, warm inviting tones
+
+SCENE 2 (SITTING): Close-up of adorable egg puppet character made of felt, wearing tiny top hat and purple waistcoat, big button eyes looking happy and content, sitting on a handcrafted miniature stone wall, dangling small felt legs over the edge, blue felt sky with cotton cloud puffs in background, medieval castle towers visible behind, stop-motion animation style, soft warm studio lighting, craft materials texture, wool and felt textures, 4K, Aardman animation style, child-friendly, heartwarming scene
+
+SCENE 3 (FALL): Adorable egg puppet character made of felt, wearing tiny top hat flying off, purple waistcoat, big surprised button eyes, tumbling through the air beside a handcrafted miniature stone castle wall, motion blur effect, small felt leaves floating around, dramatic but child-friendly scene, stop-motion animation style, warm golden lighting, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, whimsical and playful tone
+
+SCENE 4 (HORSES): Three adorable felt horse puppets with button eyes, wearing tiny golden felt crowns and royal purple felt blankets, galloping along a handcrafted miniature cobblestone path toward a stone castle wall, medieval village in background with felt cottages and banners, stop-motion animation style, warm golden hour lighting, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, heroic and determined expressions
+
+SCENE 5 (KINGS_MEN): Group of adorable felt soldier puppets with button eyes, wearing tiny royal purple felt uniforms with golden felt buttons, carrying miniature felt tools and bandages, marching together on a handcrafted cobblestone path, stone castle wall in background, medieval banners and flags, stop-motion animation style, warm cozy lighting, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, determined helpful expressions
+
+SCENE 6 (TOGETHER): Heartwarming scene of adorable egg puppet character made of felt, wearing tiny top hat, sitting safely surrounded by felt horse puppets and felt soldier puppets, all with button eyes, everyone smiling and happy, the soldiers gently holding Humpty with felt bandages and care, handcrafted miniature castle courtyard with warm lantern light, stop-motion animation style, warm golden cozy lighting, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, heartwarming friendship scene
+
+SCENE 7 (CTA): All characters together - adorable egg puppet, felt horse puppets, and felt soldier puppets, all with button eyes, looking directly at camera with big smiles, waving at the viewer, handcrafted miniature castle courtyard with colorful felt banners and warm lantern light, festive atmosphere, stop-motion animation style, warm cozy lighting, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, inviting and engaging, direct eye contact with camera
+
+
+================================================================================
+ANIMATION PROMPTS QUICK REFERENCE
+================================================================================
+
+SCENE 1: Egg puppet character blinks slowly, subtle head tilt, felt top hat wobbles slightly, gentle breeze moves castle flags in background, stop-motion style jerky frame-by-frame movement
+
+SCENE 2: Egg puppet swings felt legs gently back and forth over the wall edge, subtle happy expression change, cotton clouds drift slowly in background, stop-motion style movement
+
+SCENE 3: Egg puppet tumbles downward in slow motion, top hat floats away, felt leaves scatter, subtle camera shake, dramatic but playful stop-motion jerky movement
+
+SCENE 4: Felt horse puppets gallop forward with bouncy stop-motion movement, tiny crowns bobbing, hooves tapping on cobblestones, purple blankets fluttering, heroic frame-by-frame animation
+
+SCENE 5: Felt soldier puppets march forward in unison, tools swaying, determined expressions, slight head bobbing, stop-motion jerky marching movement, banners waving in background
+
+SCENE 6: Egg puppet smiles and nods, soldier puppets gently pat Humpty, horse puppets nuzzle close, warm lantern light flickers, heartwarming subtle stop-motion movement, cozy atmosphere
+
+SCENE 7: All puppet characters wave at camera, egg puppet tilts head side to side, horses bob heads, soldiers wave tiny felt hands, festive banners sway, inviting stop-motion movement

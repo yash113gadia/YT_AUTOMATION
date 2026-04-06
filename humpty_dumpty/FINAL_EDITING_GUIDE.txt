@@ -1,0 +1,239 @@
+================================================================================
+HUMPTY DUMPTY - FINAL EDITING GUIDE
+CapCut Assembly + YouTube Upload
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/humpty_dumpty_sung_version.mp3 (~23-24 seconds)
+- CTA Ending: audio_v2/cta_ana.mp3 (~4 seconds)
+- Total Duration: ~27-28 seconds
+
+
+================================================================================
+SCENE TIMING BREAKDOWN (Match visuals to these timestamps)
+================================================================================
+
+SCENE 1: HOOK
+---------------------------------------------------------------------
+Timestamp:    0:00 - 0:04 (4 seconds)
+Lyrics:       "Humpty Dumpty sat on a wall,"
+Visual:       Humpty sitting proudly on the castle wall, looking at camera
+Camera Move:  Slow zoom in on Humpty
+Clip Name:    scene_01_hook.mp4
+
+SCENE 2: SITTING
+---------------------------------------------------------------------
+Timestamp:    0:04 - 0:08 (4 seconds)
+Lyrics:       (instrumental / humming)
+Visual:       Close-up of Humpty swinging legs happily on the wall
+Camera Move:  Gentle push in, close-up framing
+Clip Name:    scene_02_sitting.mp4
+
+SCENE 3: FALL
+---------------------------------------------------------------------
+Timestamp:    0:08 - 0:12 (4 seconds)
+Lyrics:       "Humpty Dumpty had a great fall!"
+Visual:       Humpty tumbling from the wall, top hat flying off
+Camera Move:  Quick pan downward following the fall
+Clip Name:    scene_03_fall.mp4
+
+SCENE 4: HORSES
+---------------------------------------------------------------------
+Timestamp:    0:12 - 0:16 (4 seconds)
+Lyrics:       "All the king's horses"
+Visual:       Royal horses galloping to the rescue
+Camera Move:  Tracking shot, following the horses
+Clip Name:    scene_04_horses.mp4
+
+SCENE 5: KINGS_MEN
+---------------------------------------------------------------------
+Timestamp:    0:16 - 0:20 (4 seconds)
+Lyrics:       "and all the king's men"
+Visual:       Soldiers marching with tools and bandages
+Camera Move:  Wide to medium shot, soldiers approaching
+Clip Name:    scene_05_kings_men.mp4
+
+SCENE 6: TOGETHER
+---------------------------------------------------------------------
+Timestamp:    0:20 - 0:24 (4 seconds)
+Lyrics:       "Couldn't put Humpty together again" (but friends help!)
+Visual:       Everyone gathered around Humpty, helping him, all smiling
+Camera Move:  Slow zoom out to reveal the whole heartwarming group
+Clip Name:    scene_06_together.mp4
+
+SCENE 7: CTA (Call-to-Action)
+---------------------------------------------------------------------
+Timestamp:    0:24 - 0:28 (4 seconds)
+Audio:        CTA voiceover: "Can YOU help Humpty? Tell us below!"
+Visual:       All characters waving at camera, festive atmosphere
+Camera Move:  Static or gentle zoom in
+Clip Name:    scene_07_cta.mp4
+
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT
+-------------------------------------------------------------------------------
+- Open CapCut
+- Create New Project
+- Set aspect ratio to 9:16 (Portrait)
+- Resolution: 1080 x 1920
+- Frame rate: 30fps
+
+STEP 2: IMPORT FILES
+-------------------------------------------------------------------------------
+Import ALL of these files into your project:
+
+Video clips:
+- scene_01_hook.mp4
+- scene_02_sitting.mp4
+- scene_03_fall.mp4
+- scene_04_horses.mp4
+- scene_05_kings_men.mp4
+- scene_06_together.mp4
+- scene_07_cta.mp4
+
+Audio files:
+- humpty_dumpty_sung_version.mp3
+- cta_ana.mp3
+
+STEP 3: BUILD TIMELINE
+-------------------------------------------------------------------------------
+
+Timeline layout:
+
+VIDEO:  [scene_01][scene_02][scene_03][scene_04][scene_05][scene_06][scene_07]
+AUDIO:  [========= humpty_dumpty_sung_version.mp3 =========][cta_ana.mp3]
+        0:00                                            0:24           0:28
+
+1. Drag all 7 video clips to the timeline in order
+2. Trim each clip to exactly 4 seconds
+3. Place the main song audio on Audio Track 1 (0:00 - 0:24)
+4. Place the CTA voiceover on Audio Track 1 right after (0:24 - 0:28)
+5. Make sure video and audio sync up with the lyrics
+
+STEP 4: ADD TRANSITIONS
+-------------------------------------------------------------------------------
+- Add smooth crossfade transitions between scenes (0.3-0.5 seconds)
+- Scene 2→3 (the fall): Use a quick cut for dramatic effect
+- Scene 5→6: Use a gentle dissolve for the heartwarming reveal
+- Keep transitions subtle - don't distract from the story
+
+STEP 5: ADD CAPTIONS
+-------------------------------------------------------------------------------
+- Use CapCut's Auto Caption feature OR add manually
+- Font: Bold, rounded (kid-friendly font)
+- Size: 40-60pt (LARGE so kids can read)
+- Color: White text with black outline (high contrast)
+- Position: Center of screen, in the safe zone
+- Timing: Match each lyric line to the scene
+
+Caption text for each scene:
+Scene 1: "Humpty Dumpty sat on a wall"
+Scene 2: (no caption or "La la la...")
+Scene 3: "Humpty Dumpty had a great fall!"
+Scene 4: "All the king's horses"
+Scene 5: "And all the king's men"
+Scene 6: "His friends helped him up again!"
+Scene 7: "Can YOU help Humpty?"
+
+STEP 6: ADD BACKGROUND MUSIC (Optional)
+-------------------------------------------------------------------------------
+- If the Suno song feels thin, layer in light SFX:
+  - Scene 1: Gentle wind sound
+  - Scene 3: Soft "whoosh" for the fall
+  - Scene 4: Clip-clop horse hooves
+  - Scene 6: Warm "sparkle" sound effect
+- Keep SFX at 15-20% volume (don't overpower the song)
+- Sources: Pixabay, Freesound, YouTube Audio Library
+
+STEP 7: COLOR GRADING
+-------------------------------------------------------------------------------
+- Apply a warm, golden filter across all clips for consistency
+- Increase warmth/saturation slightly
+- Suggested CapCut filters: "Warm" or "Cozy" or "Golden Hour"
+- Make sure colors pop but stay soft and child-friendly
+- Ensure consistent look across all 7 scenes
+
+STEP 8: FINAL REVIEW
+-------------------------------------------------------------------------------
+Watch the entire Short from start to finish and check:
+
+[ ] Total duration is 27-28 seconds (under 60 seconds for Shorts)
+[ ] Audio and visuals are perfectly synced
+[ ] Captions appear at the right time
+[ ] Transitions are smooth
+[ ] No sudden volume changes
+[ ] Colors are consistent across all scenes
+[ ] The mood feels warm, fun, and child-friendly
+[ ] CTA is clear at the end
+[ ] No awkward gaps or jumps between clips
+
+STEP 9: EXPORT
+-------------------------------------------------------------------------------
+- Resolution: 1080 x 1920
+- Frame rate: 30fps
+- Format: MP4 (H.264)
+- Quality: High
+- Save to: humpty_dumpty/output/humpty_dumpty_final.mp4
+
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE: Humpty Dumpty | Kids Nursery Rhyme
+(Under 40 characters)
+
+DESCRIPTION:
+Humpty Dumpty sat on a wall! Watch this adorable stop-motion nursery rhyme
+and sing along! Can YOU help Humpty? Tell us in the comments!
+
+Subscribe for more nursery rhymes every week!
+
+#Shorts #NurseryRhymes #KidsSongs #HumptyDumpty #BedtimeStories
+#KidsContent #ChildrensSongs #StopMotion #Preschool
+
+TAGS:
+Humpty Dumpty, nursery rhyme, kids song, children's music, bedtime story,
+stop motion, preschool, toddler, sing along, nursery rhymes for kids
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" (COPPA REQUIRED - ALWAYS SELECT THIS)
+- Category: Education
+- Language: English
+- Comments: Off (required for kids content)
+- Thumbnail: Use a frame from Scene 1 (Humpty on the wall)
+
+
+================================================================================
+QUICK REFERENCE: FILE LOCATIONS
+================================================================================
+
+humpty_dumpty/
+├── YOUR_STEP_BY_STEP_GUIDE.txt        # This guide (Higgsfield prompts)
+├── SUNO_SONG_GUIDE.txt                # Suno AI song generation
+├── FINAL_EDITING_GUIDE.txt            # This guide (CapCut + YouTube)
+├── scene_01_hook.png                  # Generated images
+├── scene_02_sitting.png
+├── scene_03_fall.png
+├── scene_04_horses.png
+├── scene_05_kings_men.png
+├── scene_06_together.png
+├── scene_07_cta.png
+├── audio/                             # Edge-TTS narration (optional)
+├── audio_v2/
+│   ├── humpty_dumpty_sung_version.mp3  # Main song (~23-24 sec)
+│   └── cta_ana.mp3                    # CTA voiceover (~4 sec)
+├── humpty_dumpty_clips/
+│   ├── scene_01_hook.mp4              # Animated video clips
+│   ├── scene_02_sitting.mp4
+│   ├── scene_03_fall.mp4
+│   ├── scene_04_horses.mp4
+│   ├── scene_05_kings_men.mp4
+│   ├── scene_06_together.mp4
+│   └── scene_07_cta.mp4
+└── output/
+    └── humpty_dumpty_final.mp4         # Final exported Short

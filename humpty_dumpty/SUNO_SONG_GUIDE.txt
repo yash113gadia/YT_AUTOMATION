@@ -1,0 +1,171 @@
+================================================================================
+HUMPTY DUMPTY - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+This guide will help you create a sung version of "Humpty Dumpty" using
+Suno AI (suno.com) for your YouTube Short.
+
+Target duration: ~23-24 seconds for the main song
+CTA voiceover: ~4 seconds (separate file)
+
+
+================================================================================
+STEP 1: GO TO SUNO AI
+================================================================================
+
+1. Open your browser and go to: suno.com
+2. Log in or create a free account
+3. Click "Create" to start making a new song
+
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD (Recommended for beginners)
+-------------------------------------------------------------------------------
+
+Paste this into the song description box:
+
+"A sweet, gentle children's nursery rhyme singing 'Humpty Dumpty sat on a wall'
+in a warm, playful voice. Soft acoustic instruments, xylophone, gentle tempo,
+23 seconds long, stop-motion animation soundtrack feel, child-friendly"
+
+
+OPTION B: CUSTOM LYRICS METHOD (More control)
+-------------------------------------------------------------------------------
+
+Toggle on "Custom" mode, then paste these lyrics:
+
+[Verse]
+Humpty Dumpty sat on a wall
+Humpty Dumpty had a great fall
+All the king's horses and all the king's men
+Couldn't put Humpty together again
+
+[Outro]
+But his friends all gathered round with care
+They helped him up and fixed him there
+Humpty Dumpty smiled so wide
+With all his friends right by his side
+
+STYLE DESCRIPTION (paste in the style box):
+Gentle children's nursery rhyme, warm female vocal, soft acoustic guitar,
+xylophone, light percussion, playful and heartwarming, 90 BPM, major key,
+child-friendly, cozy bedtime feel
+
+
+================================================================================
+STEP 3: STYLE VARIATIONS TO TRY
+================================================================================
+
+If the first generation doesn't sound right, try these style variations:
+
+1. COZY BEDTIME VERSION
+"Soft lullaby nursery rhyme, gentle female voice, music box melody,
+warm and sleepy, calming, 80 BPM, perfect for bedtime"
+
+2. PLAYFUL UPBEAT VERSION
+"Bouncy children's song, cheerful voice, clapping rhythm, tambourine,
+fun and energetic, 110 BPM, makes kids want to clap along"
+
+3. ACOUSTIC FOLK VERSION
+"Folk-style nursery rhyme, acoustic guitar, warm male voice, finger-picking,
+gentle and nostalgic, campfire storytelling feel, 95 BPM"
+
+4. ORCHESTRAL VERSION
+"Orchestral children's nursery rhyme, strings and woodwinds, grand but gentle,
+fairy tale soundtrack feel, warm and magical, 85 BPM"
+
+5. STOP-MOTION STYLE (Matches the video aesthetic!)
+"Quirky stop-motion animation soundtrack, plucked strings, xylophone,
+light pizzicato, whimsical and charming, Aardman animation feel,
+playful bouncy rhythm, 100 BPM"
+
+6. MEDIEVAL FEEL VERSION
+"Medieval-style nursery rhyme, lute and recorder, gentle troubadour voice,
+castle courtyard atmosphere, warm and charming, Renaissance fair feel, 90 BPM"
+
+
+================================================================================
+STEP 4: TIPS FOR BEST RESULTS
+================================================================================
+
+- Generate 3-5 versions and pick the best one
+- Listen for: clear pronunciation, warm tone, right tempo
+- The song should be approximately 23-24 seconds
+- If too long, you can trim in CapCut later
+- If too short, try adding the [Outro] section
+- Make sure the voice sounds child-friendly (not too deep or raspy)
+- Check that instruments don't overpower the vocals
+- The mood should feel warm, safe, and fun
+
+
+================================================================================
+STEP 5: DOWNLOAD YOUR SONG
+================================================================================
+
+1. Once you've picked the best version, click the download button
+2. Download as MP3
+3. Save to: humpty_dumpty/audio_v2/humpty_dumpty_sung_version.mp3
+
+
+================================================================================
+STEP 6: WHAT TO DO NEXT
+================================================================================
+
+1. Create the CTA voiceover (see below)
+2. Move on to FINAL_EDITING_GUIDE.txt for CapCut assembly
+
+
+================================================================================
+ALTERNATIVE: EXTEND THE SONG WITH CTA VOICEOVER
+================================================================================
+
+The CTA (Call-to-Action) is a spoken voiceover at the end, NOT sung.
+Use Edge-TTS to generate it for free.
+
+INSTALL EDGE-TTS (if not already installed):
+pip install edge-tts
+
+GENERATE THE CTA VOICEOVER:
+edge-tts --voice "en-US-AnaNeural" --text "Can YOU help Humpty? Tell us below!" --write-media "audio_v2/cta_ana.mp3" --rate "+10%"
+
+ALTERNATIVE VOICES TO TRY:
+- en-US-AnaNeural (young girl, very child-friendly) <-- RECOMMENDED
+- en-GB-MaisieNeural (British girl voice)
+- en-GB-SoniaNeural (warm British woman)
+- en-US-JennyNeural (friendly American woman)
+
+The CTA audio should be approximately 4 seconds long.
+
+SAVE AS: humpty_dumpty/audio_v2/cta_ana.mp3
+
+
+================================================================================
+YOUR AUDIO FILES SHOULD NOW INCLUDE:
+================================================================================
+
+humpty_dumpty/
+└── audio_v2/
+    ├── humpty_dumpty_sung_version.mp3    (main song, ~23-24 sec)
+    └── cta_ana.mp3                       (CTA voiceover, ~4 sec)
+
+
+================================================================================
+EXAMPLE SUNO PROMPTS THAT WORK WELL
+================================================================================
+
+EXAMPLE 1:
+"Adorable children's nursery rhyme, 'Humpty Dumpty', soft sweet female voice,
+acoustic guitar, glockenspiel, warm and cozy, 23 seconds, major key, gentle"
+
+EXAMPLE 2:
+"Stop-motion animation style nursery rhyme soundtrack, quirky plucked strings,
+xylophone melody, singing 'Humpty Dumpty sat on a wall', whimsical and charming,
+child-friendly, warm, 24 seconds"
+
+EXAMPLE 3:
+"Medieval-themed children's song, lute and gentle recorder, sweet voice singing
+Humpty Dumpty, fairy tale atmosphere, warm and magical, castle courtyard feel,
+23 seconds, kid-friendly"

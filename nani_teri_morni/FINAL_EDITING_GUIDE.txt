@@ -1,0 +1,110 @@
+================================================================================
+NANI TERI MORNI - FINAL EDITING GUIDE
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/nani_morni_sung.mp3 (~22-28 seconds)
+- CTA Ending: audio_v2/cta_voice.mp3 (~4 seconds)
+- Total Duration: ~30 seconds
+
+================================================================================
+SCENE TIMING BREAKDOWN
+================================================================================
+
+SCENE 1: HOOK - 0:00 - 0:05 (5 sec)
+Lyrics:    "Nani teri morni ko..."
+Visual:    Grandma with beautiful peacock in courtyard
+Clip:      scene_01_hook.mp4
+
+SCENE 2: HAPPY DAYS - 0:05 - 0:09 (4 sec)
+Lyrics:    "...mor le gaye"
+Visual:    Grandma feeding peacock in garden
+Clip:      scene_02_happy_days.mp4
+
+SCENE 3: PEACOCK - 0:09 - 0:14 (5 sec)
+Lyrics:    "Nani teri morni ko mor le gaye"
+Visual:    Male peacock with full tail, peahen leaving
+Clip:      scene_03_peacock_arrives.mp4
+
+SCENE 4: THIEVES - 0:14 - 0:19 (5 sec)
+Lyrics:    "Baaki jo bacha tha kaale chor le gaye"
+Visual:    Shadow figures sneaking, grandma discovering
+Clip:      scene_04_taken_away.mp4
+
+SCENE 5: SAD NANI - 0:19 - 0:25 (6 sec)
+Lyrics:    "Nani teri morni..." (soft reprise)
+Visual:    Grandma alone holding feather
+Clip:      scene_05_sad_nani.mp4
+
+SCENE 6: CTA - 0:25 - 0:30 (5 sec)
+Audio:     cta_voice.mp3
+Text:      "Do YOU have a pet you love?"
+Visual:    Happy reunion - grandma and peacock together
+Clip:      scene_06_cta.mp4
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT - 9:16, 1080x1920, 30fps
+
+STEP 2: BUILD TIMELINE
+   [0:00]──[0:05]──[0:09]──[0:14]──[0:19]──[0:25]──[0:30]
+     │       │       │       │       │       │       │
+   HOOK   HAPPY  PEACOCK  THIEVES  SAD    CTA    END
+
+STEP 3: TRANSITIONS
+Slow Cross Dissolve (0.5-0.7 sec) - emotional, smooth transitions
+
+STEP 4: CAPTIONS (BILINGUAL)
+0:00-0:05: "Nani teri morni ko..." / "Grandma, your peacock..."
+0:05-0:09: "...mor le gaye" / "...was taken away"
+0:09-0:14: "Nani teri morni ko mor le gaye" / "The peacock took her away"
+0:14-0:19: "Baaki jo bacha tha kaale chor le gaye" / "Thieves took the rest"
+0:19-0:25: "Nani teri morni..." / "Oh grandma..."
+0:25-0:30: "Do YOU have a pet you love?"
+
+Caption Style: Elegant font, white with soft shadow, centered
+
+STEP 5: SFX
+- Peacock calls (at scene start and when peacock appears)
+- Garden bird ambience
+- Gentle wind for sad scene
+- Celebratory bells for reunion ending
+
+STEP 6: COLOR GRADING
+- Rich, saturated Rajasthani colors (scenes 1-3)
+- Slightly desaturated for sad scenes (4-5)
+- Warm golden glow for reunion (scene 6)
+- CapCut: "Vintage" or "Warm" at 30%
+
+STEP 7: EXPORT
+1080x1920, 30fps, MP4, High Quality
+Save as: nani_teri_morni_FINAL.mp4
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE: Nani Teri Morni | Hindi Folk Rhyme
+
+DESCRIPTION:
+Nani Teri Morni Ko Mor Le Gaye - a beloved Hindi folk song for kids!
+
+Do YOU have a pet you love? Tell us about them!
+
+#Shorts #HindiRhymes #NaniTeriMorni #NurseryRhymes #KidsSongs #IndianFolkSong #HindiPoem #PeacockSong
+
+Subscribe for more Hindi nursery rhymes!
+
+TAGS:
+nani teri morni, hindi nursery rhymes, indian folk song for kids,
+peacock song hindi, nani teri morni ko mor le gaye, hindi poem,
+kids songs hindi, toddler songs hindi, rajasthani folk
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" (COPPA)
+- Category: Education or Entertainment
+- Thumbnail: Scene 1 (grandma with peacock) or Scene 3 (peacock display)
+
+================================================================================

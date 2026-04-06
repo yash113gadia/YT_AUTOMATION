@@ -1,0 +1,257 @@
+================================================================================
+BAA BAA BLACK SHEEP - FINAL EDITING GUIDE
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/baa_baa_missmon.mp3 (23 seconds)
+- CTA Ending: audio_v2/cta_maisie.mp3 (~4 seconds)
+- Total Duration: ~27 seconds
+
+================================================================================
+SCENE TIMING BREAKDOWN (Match visuals to these timestamps)
+================================================================================
+
+SCENE 1: HOOK
+─────────────────────────────────────────────────────────────────────────────
+Timestamp:    0:00 - 0:04 (4 seconds)
+Lyrics:       "Baa, baa, black sheep,"
+Visual:       Close-up of black sheep puppet looking at camera
+Camera Move:  Slow zoom in on sheep's face
+Clip Name:    scene_01_hook.mp4
+
+SCENE 2: QUESTION
+─────────────────────────────────────────────────────────────────────────────
+Timestamp:    0:04 - 0:07 (3 seconds)
+Lyrics:       "have you any wool?"
+Visual:       Farmer approaching the black sheep in meadow
+Camera Move:  Slow pan from farmer to sheep
+Clip Name:    scene_02_question.mp4
+
+SCENE 3: ANSWER
+─────────────────────────────────────────────────────────────────────────────
+Timestamp:    0:07 - 0:12 (5 seconds)
+Lyrics:       "Yes sir, yes sir, three bags full"
+Visual:       Sheep standing proudly next to 3 bags of wool
+Camera Move:  Slight push-in toward sheep and wool bags
+Clip Name:    scene_03_answer.mp4
+
+SCENE 4: MASTER
+─────────────────────────────────────────────────────────────────────────────
+Timestamp:    0:12 - 0:15 (3 seconds)
+Lyrics:       "One for the master,"
+Visual:       Gentleman receiving wool bag from sheep
+Camera Move:  Dolly in on the exchange
+Clip Name:    scene_04_master.mp4
+
+SCENE 5: DAME
+─────────────────────────────────────────────────────────────────────────────
+Timestamp:    0:15 - 0:18 (3 seconds)
+Lyrics:       "one for the dame,"
+Visual:       Woman at cottage door accepting wool
+Camera Move:  Gentle zoom in on her grateful smile
+Clip Name:    scene_05_dame.mp4
+
+SCENE 6: LITTLE BOY
+─────────────────────────────────────────────────────────────────────────────
+Timestamp:    0:18 - 0:23 (5 seconds)
+Lyrics:       "and one for the little boy who lives down the lane"
+Visual:       Boy hugging wool bag, sheep beside him
+Camera Move:  Slow crane up or dolly out
+Clip Name:    scene_06_littleboy.mp4
+
+SCENE 7: CTA (Call-to-Action)
+─────────────────────────────────────────────────────────────────────────────
+Timestamp:    0:23 - 0:27 (4 seconds)
+Audio:        cta_maisie.mp3 (separate file, add after song)
+Lyrics:       "Who would YOU share with? Tell us below!"
+Visual:       Group scene OR text overlay asking the question
+Camera Move:  Static or gentle zoom out
+Clip Name:    scene_07_cta.mp4
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT
+─────────────────────────────────────────────────────────────────────────────
+1. Open CapCut
+2. Create New Project
+3. Set aspect ratio: 9:16 (Portrait)
+4. Set resolution: 1080 x 1920
+5. Set frame rate: 30fps
+
+STEP 2: IMPORT FILES
+─────────────────────────────────────────────────────────────────────────────
+Import these files:
+
+Audio:
+├── baa_baa_missmon.mp3    (main song)
+└── cta_maisie.mp3         (ending CTA)
+
+Video Clips (from Higgsfield):
+├── scene_01_hook.mp4
+├── scene_02_question.mp4
+├── scene_03_answer.mp4
+├── scene_04_master.mp4
+├── scene_05_dame.mp4
+├── scene_06_littleboy.mp4
+└── scene_07_cta.mp4
+
+STEP 3: BUILD TIMELINE
+─────────────────────────────────────────────────────────────────────────────
+1. Drag baa_baa_missmon.mp3 to the audio track
+2. Drag cta_maisie.mp3 right after (at 0:23)
+3. Now add video clips on top, matching these times:
+
+   [0:00]─────[0:04]─────[0:07]─────[0:12]─────[0:15]─────[0:18]─────[0:23]─────[0:27]
+      │         │         │         │         │         │         │         │
+    HOOK    QUESTION   ANSWER    MASTER     DAME    LITTLEBOY    CTA      END
+
+4. Trim each video clip to match the exact duration:
+   - Scene 1: Trim to 4 seconds
+   - Scene 2: Trim to 3 seconds
+   - Scene 3: Trim to 5 seconds
+   - Scene 4: Trim to 3 seconds
+   - Scene 5: Trim to 3 seconds
+   - Scene 6: Trim to 5 seconds
+   - Scene 7: Trim to 4 seconds
+
+STEP 4: ADD TRANSITIONS
+─────────────────────────────────────────────────────────────────────────────
+Between each scene, add a simple transition:
+- Recommended: Cross Dissolve (0.3 - 0.5 seconds)
+- Alternative: Simple Cut (no transition, just hard cuts)
+
+DO NOT use flashy/distracting transitions - keep it smooth for kids
+
+STEP 5: ADD CAPTIONS
+─────────────────────────────────────────────────────────────────────────────
+1. Click on "Text" → "Auto Captions"
+2. CapCut will generate captions from the audio
+3. Customize the captions:
+   - Font: Bold, rounded (kid-friendly)
+   - Size: 40-60pt (LARGE for kids)
+   - Color: White with black outline/shadow
+   - Position: Center, middle of screen (safe zone)
+
+MANUAL CAPTION TIMING (if auto doesn't work well):
+0:00 - 0:04: "Baa, baa, black sheep,"
+0:04 - 0:07: "have you any wool?"
+0:07 - 0:12: "Yes sir, yes sir, three bags full!"
+0:12 - 0:15: "One for the master,"
+0:15 - 0:18: "one for the dame,"
+0:18 - 0:23: "and one for the little boy who lives down the lane"
+0:23 - 0:27: "Who would YOU share with?"
+
+STEP 6: ADD BACKGROUND MUSIC (Optional)
+─────────────────────────────────────────────────────────────────────────────
+Since Miss Mon's version already has music, you may NOT need extra background.
+
+BUT if you want ambient sounds, add:
+- Soft birds chirping
+- Gentle wind
+- Countryside ambience
+
+Volume: Keep at 5-10% (very subtle, don't overpower the song)
+
+Free SFX sources:
+- Pixabay.com/sound-effects
+- Freesound.org
+- CapCut's built-in sound library
+
+STEP 7: COLOR GRADING
+─────────────────────────────────────────────────────────────────────────────
+Apply a warm, cozy color grade:
+- Slightly boost warmth/temperature
+- Gentle saturation boost
+- Soft contrast
+- Keep it bright and inviting
+
+CapCut Filter Suggestions:
+- "Warm" filter at 30-50%
+- Or "Cozy" / "Soft" preset
+
+STEP 8: FINAL REVIEW
+─────────────────────────────────────────────────────────────────────────────
+Before exporting, check:
+
+[ ] Total duration is under 60 seconds (aim for 27 sec)
+[ ] Video is 9:16 vertical format
+[ ] All clips sync with the audio
+[ ] Captions are readable and centered
+[ ] No jarring transitions
+[ ] Colors are warm and consistent
+[ ] Audio levels are balanced
+
+STEP 9: EXPORT
+─────────────────────────────────────────────────────────────────────────────
+Export Settings:
+- Resolution: 1080 x 1920
+- Frame Rate: 30fps
+- Format: MP4 (H.264)
+- Quality: High / Best
+
+Save as: baa_baa_black_sheep_FINAL.mp4
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE (under 40 characters):
+Baa Baa Black Sheep | Kids Song
+
+DESCRIPTION:
+🐑 Baa Baa Black Sheep - a classic nursery rhyme for kids!
+
+Who would YOU share with? Comment below! 👇
+
+#Shorts #NurseryRhymes #KidsSongs #BaaBaaBlackSheep #BedtimeStories #KidsContent #ChildrensSongs
+
+───────────────────
+Subscribe for more nursery rhymes!
+
+TAGS:
+baa baa black sheep, nursery rhymes, kids songs, children's music,
+bedtime songs, toddler songs, baby songs, preschool songs,
+nursery rhyme for kids, black sheep song
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" ← REQUIRED (COPPA)
+- Category: Education or Entertainment
+- Thumbnail: Let YouTube auto-select OR upload Scene 1 image
+
+================================================================================
+QUICK REFERENCE: FILE LOCATIONS
+================================================================================
+
+Project Folder:
+/Users/squanchy/Projects/YT_AUTOMATION/baa_baa_black_sheep/
+
+Audio Files:
+├── audio_v2/baa_baa_missmon.mp3      (main song - 23 sec)
+├── audio_v2/cta_maisie.mp3           (CTA ending - 4 sec)
+
+Guides:
+├── YOUR_STEP_BY_STEP_GUIDE.txt       (Higgsfield visual guide)
+├── higgsfield_prompts_wool_stopmotion.txt
+└── FINAL_EDITING_GUIDE.txt           (THIS FILE)
+
+Video Clips (after you create them):
+└── clips/
+    ├── scene_01_hook.mp4
+    ├── scene_02_question.mp4
+    ├── scene_03_answer.mp4
+    ├── scene_04_master.mp4
+    ├── scene_05_dame.mp4
+    ├── scene_06_littleboy.mp4
+    └── scene_07_cta.mp4
+
+================================================================================
+                           YOU'RE ALMOST THERE!
+================================================================================
+
+1. Generate your video clips in Higgsfield (see YOUR_STEP_BY_STEP_GUIDE.txt)
+2. Follow this editing guide in CapCut
+3. Export and upload to YouTube!
+
+Good luck! 🐑

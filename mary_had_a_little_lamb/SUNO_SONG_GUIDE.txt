@@ -1,0 +1,97 @@
+================================================================================
+MARY HAD A LITTLE LAMB - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+Target duration: ~23-24 seconds | CTA voiceover: ~4 seconds (separate)
+
+
+================================================================================
+STEP 1: GO TO SUNO AI
+================================================================================
+1. Go to suno.com → Log in → Click "Create"
+
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD
+-------------------------------------------------------------------------------
+"A sweet gentle children's nursery rhyme singing 'Mary had a little lamb' in a
+warm innocent voice. Soft acoustic guitar, glockenspiel, gentle rhythm,
+23 seconds long, child-friendly, sunny meadow feel"
+
+OPTION B: CUSTOM LYRICS METHOD
+-------------------------------------------------------------------------------
+
+[Verse]
+Mary had a little lamb
+Little lamb, little lamb
+Mary had a little lamb
+Its fleece was white as snow
+
+[Verse]
+Everywhere that Mary went
+Mary went, Mary went
+Everywhere that Mary went
+The lamb was sure to go
+
+STYLE DESCRIPTION:
+Sweet gentle children's nursery rhyme, warm innocent female vocal, acoustic
+guitar, glockenspiel, light recorder, 95 BPM, major key, child-friendly,
+meadow sunshine feel, pure and heartwarming
+
+
+================================================================================
+STEP 3: STYLE VARIATIONS
+================================================================================
+
+1. COZY BEDTIME: "Soft lullaby, music box melody, warm sleepy voice, 80 BPM"
+2. PLAYFUL UPBEAT: "Bouncy clapping song, cheerful voice, tambourine, 110 BPM"
+3. ACOUSTIC FOLK: "Folk guitar, finger-picking, warm nostalgic, 90 BPM"
+4. ORCHESTRAL: "Strings and flute, gentle storybook feel, 85 BPM"
+5. STOP-MOTION STYLE: "Quirky plucked strings, xylophone, pizzicato, whimsical, 100 BPM"
+6. MUSIC BOX: "Delicate music box melody, tinkling bells, dreamy, 85 BPM"
+
+
+================================================================================
+STEP 4: TIPS
+================================================================================
+- Generate 3-5 versions, pick the best
+- Listen for clear pronunciation, innocent warm tone
+- Should be ~23-24 seconds
+- Voice should sound sweet and child-friendly
+
+
+================================================================================
+STEP 5: DOWNLOAD
+================================================================================
+Save to: mary_had_a_little_lamb/audio_v2/mary_lamb_sung_version.mp3
+
+
+================================================================================
+STEP 6: CTA VOICEOVER
+================================================================================
+
+edge-tts --voice "en-US-AnaNeural" --text "Do YOU have a pet that follows you? Tell us!" --write-media "audio_v2/cta_ana.mp3" --rate "+10%"
+
+Save to: mary_had_a_little_lamb/audio_v2/cta_ana.mp3
+
+
+================================================================================
+AUDIO FILES:
+================================================================================
+audio_v2/
+├── mary_lamb_sung_version.mp3    (~23-24 sec)
+└── cta_ana.mp3                    (~4 sec)
+
+
+================================================================================
+EXAMPLE SUNO PROMPTS
+================================================================================
+
+EXAMPLE 1: "Sweet children's nursery rhyme, 'Mary had a little lamb', gentle female voice, acoustic guitar, glockenspiel, innocent and warm, 23 seconds"
+
+EXAMPLE 2: "Stop-motion animation nursery rhyme, plucked strings, xylophone, 'Mary had a little lamb', whimsical charming, 24 seconds"
+
+EXAMPLE 3: "Music box style nursery rhyme, tinkling bells, soft voice singing Mary had a little lamb, dreamy innocent, 23 seconds"

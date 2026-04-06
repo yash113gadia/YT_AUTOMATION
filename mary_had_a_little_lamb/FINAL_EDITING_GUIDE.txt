@@ -1,0 +1,128 @@
+================================================================================
+MARY HAD A LITTLE LAMB - FINAL EDITING GUIDE
+CapCut Assembly + YouTube Upload
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/mary_lamb_sung_version.mp3 (~23-24 seconds)
+- CTA Ending: audio_v2/cta_ana.mp3 (~4 seconds)
+- Total Duration: ~27-28 seconds
+
+
+================================================================================
+SCENE TIMING BREAKDOWN
+================================================================================
+
+SCENE 1: HOOK
+---------------------------------------------------------------------
+Timestamp:    0:00 - 0:04 (4 seconds)
+Lyrics:       "Mary had a little lamb"
+Visual:       Close-up of adorable fluffy white lamb looking at camera
+Camera Move:  Slow zoom in on lamb's face
+Clip Name:    scene_01_hook.mp4
+
+SCENE 2: MARY
+---------------------------------------------------------------------
+Timestamp:    0:04 - 0:08 (4 seconds)
+Lyrics:       "Little lamb, little lamb"
+Visual:       Mary holding lamb lovingly in the meadow
+Camera Move:  Medium shot, gentle sway
+Clip Name:    scene_02_mary.mp4
+
+SCENE 3: FLEECE
+---------------------------------------------------------------------
+Timestamp:    0:08 - 0:12 (4 seconds)
+Lyrics:       "Its fleece was white as snow"
+Visual:       Extreme close-up of fluffy white wool
+Camera Move:  Slow push in on fleece texture
+Clip Name:    scene_03_fleece.mp4
+
+SCENE 4: SCHOOL
+---------------------------------------------------------------------
+Timestamp:    0:12 - 0:16 (4 seconds)
+Lyrics:       "Everywhere that Mary went"
+Visual:       Lamb following Mary to school
+Camera Move:  Tracking shot following them along the path
+Clip Name:    scene_04_school.mp4
+
+SCENE 5: CLASSROOM
+---------------------------------------------------------------------
+Timestamp:    0:16 - 0:20 (4 seconds)
+Lyrics:       "The lamb was sure to go"
+Visual:       Lamb peeking into classroom, kids delighted
+Camera Move:  Push in through doorway
+Clip Name:    scene_05_classroom.mp4
+
+SCENE 6: TOGETHER
+---------------------------------------------------------------------
+Timestamp:    0:20 - 0:24 (4 seconds)
+Lyrics:       (instrumental/humming)
+Visual:       Mary and lamb playing happily in golden meadow
+Camera Move:  Slow zoom out, warm golden light
+Clip Name:    scene_06_together.mp4
+
+SCENE 7: CTA
+---------------------------------------------------------------------
+Timestamp:    0:24 - 0:28 (4 seconds)
+Audio:        "Do YOU have a pet that follows you? Tell us!"
+Visual:       Mary and lamb waving at camera
+Camera Move:  Static or gentle zoom in
+Clip Name:    scene_07_cta.mp4
+
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT → 9:16, 1080x1920, 30fps
+STEP 2: IMPORT all 7 clips + 2 audio files
+STEP 3: BUILD TIMELINE - clips in order, 4 sec each, sync audio
+STEP 4: TRANSITIONS - soft crossfades, gentle dissolves
+STEP 5: CAPTIONS - Bold white, black outline, 40-60pt, centered
+  Scene 1: "Mary had a little lamb"
+  Scene 2: "Little lamb, little lamb"
+  Scene 3: "Its fleece was white as snow"
+  Scene 4: "Everywhere that Mary went"
+  Scene 5: "The lamb was sure to go!"
+  Scene 6: (no caption)
+  Scene 7: "Do YOU have a pet?"
+STEP 6: SFX - Soft "baa" sound, meadow birds, school bell ring (15-20% vol)
+STEP 7: COLOR GRADING - Bright, warm, sunny filter. Boost greens.
+STEP 8: FINAL REVIEW - check sync, transitions, duration
+STEP 9: EXPORT → 1080x1920, 30fps, MP4 H.264
+
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE: Mary Had a Little Lamb | Kids Song
+
+DESCRIPTION:
+Mary had a little lamb, its fleece was white as snow! Watch this adorable
+stop-motion nursery rhyme and sing along! Do YOU have a pet that follows you?
+
+Subscribe for more nursery rhymes every week!
+
+#Shorts #NurseryRhymes #KidsSongs #MaryHadALittleLamb #BedtimeStories
+#KidsContent #ChildrensSongs #StopMotion #Preschool
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" (COPPA REQUIRED)
+- Category: Education
+- Thumbnail: Frame from Scene 1 (cute lamb close-up)
+
+
+================================================================================
+QUICK REFERENCE: FILE LOCATIONS
+================================================================================
+
+mary_had_a_little_lamb/
+├── YOUR_STEP_BY_STEP_GUIDE.txt
+├── SUNO_SONG_GUIDE.txt
+├── FINAL_EDITING_GUIDE.txt
+├── audio_v2/
+│   ├── mary_lamb_sung_version.mp3
+│   └── cta_ana.mp3
+└── mary_had_a_little_lamb_clips/
+    └── scene_01 through scene_07 .mp4

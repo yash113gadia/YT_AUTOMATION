@@ -1,0 +1,170 @@
+================================================================================
+EK CHIDIYA KE BACCHE CHAR - SUNO AI SINGING VERSION GUIDE
+(One Bird Had Four Babies - Home Is The Best)
+================================================================================
+
+STEP 1: GO TO SUNO AI
+================================================================================
+
+1. Open https://suno.com in your browser
+2. Sign up for a free account (you get 50 free credits/day)
+3. Click "Create" to start a new song
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD (Recommended)
+-------------------------------------
+In the prompt box, type:
+
+A sweet, melodic Hindi children's poem singing "Ek Chidiya Ke Bacche Char" about baby birds who explore the world and realize home is the best, warm Indian female voice, gentle flute and soft acoustic guitar, storytelling lullaby with adventure feel, innocent and pure, suitable for toddlers, traditional Hindi children's poem melody
+
+Then click "Create" and let Suno generate it.
+
+
+OPTION B: CUSTOM LYRICS METHOD (Best for this poem!)
+-------------------------------------
+1. Toggle ON "Custom" mode
+2. In the LYRICS box, paste:
+
+[Verse 1]
+Ek chidiya ke bacche char
+Ghar se nikle pankh pasaar
+
+[Verse 2]
+Poorab se paschim ko jaayein
+Uttar se dakshin ko aayein
+
+[Verse 3]
+Ghoom-ghaam jab ghar ko aayein
+Mummy ko ek baat sunaayein
+
+[Verse 4 - Emotional Climax]
+Dekh liya humne jag saara
+Apna ghar hai sabse pyaara
+
+3. In the STYLE box, type:
+
+Sweet melodic Hindi children's poem, warm Indian female vocal, storytelling style, gentle bansuri flute, soft acoustic guitar, adventure building to emotional homecoming, innocent, traditional Hindi melody, suitable for kids age 3-8, lullaby with gentle crescendo
+
+4. Click "Create"
+
+================================================================================
+STEP 3: STYLE VARIATIONS TO TRY
+================================================================================
+
+STORYTELLING ADVENTURE (BEST FOR THIS POEM):
+Hindi children's storytelling song, warm female narrator who sings, adventure feel in middle verses, emotional homecoming at the end, gentle flute, soft guitar, Indian folk melody, building emotion, journey to home
+
+GENTLE LULLABY VERSION:
+Soft Hindi lullaby poem, warm motherly voice, gentle sitar and flute, dreamy travel imagery through music, peaceful and soothing, ending with warmest coziest feeling, bedtime poem
+
+FOLK ADVENTURE VERSION:
+Indian folk children's adventure song, warm voice with excitement for travel parts, soft harmonium and dholak, building wonder as birds explore, tender and emotional for homecoming, folk storytelling tradition
+
+EMOTIONAL CRESCENDO VERSION:
+Hindi children's poem with emotional build, starts gentle at home, grows with wonder during travel, peaks with joyful emotion at "apna ghar hai sabse pyaara", warm female voice, flute and strings, cinematic children's song
+
+STOP-MOTION MATCH:
+Whimsical Indian children's poem, gentle female voice, toy flute and music box, adventure sounds for travel scenes, warmest coziest tone for home scenes, handcrafted feel, stop-motion animation soundtrack
+
+================================================================================
+STEP 4: TIPS FOR BEST RESULTS
+================================================================================
+
+1. GENERATE 3-4 VERSIONS - pick the one with the best emotional arc
+
+2. CHECK THE LENGTH - You want about 35-45 seconds
+   - This poem has clear story structure (home > adventure > home)
+   - The ending line "Apna ghar hai sabse pyaara" should feel like
+     the emotional payoff - it should be the warmest, most beautiful
+     moment in the song
+
+3. LISTEN FOR:
+   - Clear Hindi pronunciation throughout
+   - EMOTIONAL ARC in the singing:
+     * Verse 1: Warm and gentle (home setting)
+     * Verse 2: Adventurous and excited (exploring)
+     * Verse 3: Slightly tired but happy (returning)
+     * Verse 4: WARMEST, most emotional (home is best)
+   - The last line should feel like a hug
+   - Indian instruments subtle but present
+
+4. AVOID these style words:
+   - "Bollywood" (too dramatic/filmy)
+   - "rock" or "EDM"
+   - "sad" or "melancholy" (it's nostalgic, not sad)
+   - "fast" or "party" (needs storytelling pace)
+
+5. SPECIAL TIP: The line "Apna ghar hai sabse pyaara" is the
+   HEART of the entire poem. It should sound like the most
+   loving, warm, contented line - like a child hugging their
+   mother after a long day.
+
+================================================================================
+STEP 5: DOWNLOAD YOUR SONG
+================================================================================
+
+1. Pick your favorite version
+2. Download as MP3
+3. Save to: ek_chidiya_ke_bacche_char/audio_v2/
+4. Rename to: ek_chidiya_sung.mp3
+
+================================================================================
+STEP 6: CTA VOICE (Call-to-Action ending)
+================================================================================
+
+Use Edge-TTS to generate a CTA voice line:
+
+ENGLISH CTA:
+edge-tts --voice "en-US-AnaNeural" --text "What do YOU love most about your home? Tell us below!" --write-media audio_v2/cta_voice.mp3
+
+HINDI CTA:
+edge-tts --voice "hi-IN-SwaraNeural" --text "Aapko apne ghar mein sabse zyaada kya pasand hai? Neeche batao!" --write-media audio_v2/cta_hindi.mp3
+
+================================================================================
+AUDIO SOURCING - COPYRIGHT FREE
+================================================================================
+
+This poem is a TRADITIONAL HINDI CHILDREN'S POEM - public domain.
+
+WHERE TO FIND FREE AUDIO:
+1. Suno AI - Generate your own version (recommended)
+2. Pixabay Music - Search "ek chidiya" or "Hindi children's poem"
+3. YouTube Audio Library - Search for Hindi children's poems
+4. Freesound.org - For bird and nature SFX
+5. Edge-TTS - For narrated version (hi-IN-SwaraNeural voice)
+
+SFX TO DOWNLOAD (from Freesound/Pixabay):
+- Baby bird chirping sounds
+- Wing flapping / flying sounds
+- Sunrise ambience
+- Ocean waves (for west/coast scene)
+- Mountain wind (for north scene)
+- Tropical birds (for south scene)
+- Evening crickets (homecoming)
+- Cozy night sounds (home scene)
+- Heartbeat sound (subtle, for emotional climax)
+
+================================================================================
+EXAMPLE SUNO PROMPTS THAT WORK WELL
+================================================================================
+
+PROMPT 1 (Simple):
+Sweet Hindi children's poem, "Ek Chidiya Ke Bacche Char", warm gentle Indian female voice, soft flute and guitar, baby birds explore the world then come home, emotional storytelling, innocent and loving
+
+PROMPT 2 (Detailed):
+Traditional Hindi "Ek Chidiya Ke Bacche Char" children's poem with adventure-to-home arc, sung by warm motherly Indian female voice, gentle bansuri flute, soft acoustic guitar, starts cozy builds to wonder then returns to warmest emotional ending at "apna ghar hai sabse pyaara", suitable for toddlers, storytelling lullaby
+
+PROMPT 3 (Stop-motion match):
+Whimsical handcrafted Indian children's poem, "Ek Chidiya Ke Bacche Char", gentle female voice like a mother telling a bedtime story, toy flute, music box notes, adventure melody for travel parts, warmest coziest melody for home parts, stop-motion animation soundtrack feel
+
+PROMPT 4 (Emotional):
+Emotionally rich Hindi children's poem, "Ek Chidiya Ke Bacche Char", warm female voice building from gentle start through exciting adventure to the most heartwarming ending, Indian folk instruments, the final line should feel like coming home after a long journey, tears-of-joy beautiful
+
+================================================================================
+                              GOOD LUCK!
+================================================================================
+
+Save your favorite version and come back when ready!

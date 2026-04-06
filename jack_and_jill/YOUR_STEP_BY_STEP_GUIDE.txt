@@ -1,0 +1,375 @@
+================================================================================
+JACK AND JILL - YOUR COMPLETE STEP-BY-STEP GUIDE
+Higgsfield AI Visual Generation Workflow
+================================================================================
+
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open your browser and go to Higgsfield AI
+2. Log into your account
+3. Make sure you have the folder ready:
+   jack_and_jill/
+   ├── audio/
+   ├── audio_v2/
+   └── jack_and_jill_clips/
+
+VISUAL STYLE FOR THIS PROJECT:
+- Green countryside hillside with a stone water well
+- Wool/felt stop-motion puppet characters
+- Color palette: Lush green grass, bright blue sky, brown earth, golden sunlight
+- Lighting: Bright sunny day, warm golden hour
+- All characters have button eyes and are made of wool/felt
+- Aardman animation style (like Shaun the Sheep)
+
+
+================================================================================
+PART 1: GENERATING IMAGES (Do this for all 7 scenes first)
+================================================================================
+
+SETTINGS TO USE:
+- Aspect Ratio: 9:16 (Portrait/Vertical)
+- Model: Nano Banana Pro OR Seedream 4.5
+- Quality: High/Best available
+
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Two adorable child puppets made of wool and felt, a boy in felt blue overalls
+with brown yarn hair and a girl in a felt pink dress with yarn pigtails, both
+with big cute button eyes, standing at the bottom of a lush green felt hillside,
+looking up excitedly, handcrafted miniature countryside set with wildflowers
+and a winding path, bright blue felt sky with cotton clouds, stop-motion
+animation style, warm golden sunshine lighting, craft materials texture,
+4K, Aardman animation style, child-friendly, cheerful adventurous mood
+
+WHAT TO LOOK FOR:
+- Both Jack and Jill clearly visible
+- Green hillside dominates the background
+- Bright, cheerful sunny day
+- Characters look excited and ready for adventure
+- 9:16 vertical composition
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_01_hook.png
+
+
+-------------------------------------------------------------------------------
+SCENE 2: CLIMBING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Two adorable child puppets made of wool and felt, boy in blue overalls and girl
+in pink dress, both with button eyes, climbing up a steep green felt hillside
+together hand in hand, carrying a small wooden felt bucket between them,
+wildflowers dotting the hill, winding dirt path, bright sunny sky with cotton
+clouds, stop-motion animation style, warm golden sunlight from behind,
+craft materials texture, handcrafted miniature set, wool and felt textures,
+4K, Aardman animation style, child-friendly, joyful determination
+
+WHAT TO LOOK FOR:
+- Both children climbing uphill together
+- Bucket visible between them
+- Steep green hillside
+- Sense of effort and teamwork
+- Bright, happy lighting
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_02_climbing.png
+
+
+-------------------------------------------------------------------------------
+SCENE 3: WELL
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Two adorable child puppets made of wool and felt at the top of a green felt hill,
+boy in blue overalls and girl in pink dress, both with button eyes, standing
+beside a charming handcrafted miniature stone water well with a tiny rope and
+wooden bucket, beautiful panoramic felt countryside visible below, cotton clouds
+in bright blue sky, stop-motion animation style, warm golden hour lighting,
+craft materials texture, handcrafted miniature set, wool and felt textures,
+4K, Aardman animation style, child-friendly, triumphant happy moment
+
+WHAT TO LOOK FOR:
+- Stone well is the focal point
+- Children look happy to have reached the top
+- Beautiful countryside view behind/below
+- Bucket and rope visible on the well
+- Sense of achievement
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_03_well.png
+
+
+-------------------------------------------------------------------------------
+SCENE 4: FALL
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable boy puppet made of wool and felt, blue overalls, brown yarn hair,
+button eyes looking surprised, tumbling playfully down a green felt hillside,
+small felt crown/bandage on head, wooden bucket bouncing alongside, water
+splashing from bucket in felt droplets, girl puppet watching with surprised
+expression above, stop-motion animation style, warm golden lighting,
+craft materials texture, handcrafted miniature set, wool and felt textures,
+4K, Aardman animation style, child-friendly, playful and funny not scary
+
+WHAT TO LOOK FOR:
+- Jack tumbling looks FUNNY not scary
+- Expression is surprised, not hurt
+- Water droplets from bucket add humor
+- Jill visible watching from above
+- Playful, slapstick comedy mood
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_04_fall.png
+
+
+-------------------------------------------------------------------------------
+SCENE 5: TUMBLE
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable girl puppet made of wool and felt, pink dress, yarn pigtails flying,
+button eyes wide with surprise, tumbling playfully down a green felt hillside
+after boy puppet, both rolling through felt wildflowers and soft grass,
+wooden bucket and water droplets scattered around, stop-motion animation style,
+warm golden sunshine, craft materials texture, handcrafted miniature set,
+wool and felt textures, 4K, Aardman animation style, child-friendly,
+silly and humorous, both children looking amused
+
+WHAT TO LOOK FOR:
+- Jill tumbling after Jack (funny domino effect)
+- Both kids look amused, not hurt
+- Pigtails flying adds humor
+- Wildflowers and soft landing
+- Slapstick comedy, very child-safe
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_05_tumble.png
+
+
+-------------------------------------------------------------------------------
+SCENE 6: TOGETHER
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Two adorable child puppets made of wool and felt, boy in blue overalls and girl
+in pink dress, sitting together at the bottom of a green felt hillside,
+both with button eyes, laughing and giggling, grass in their hair, slightly
+messy but happy, wooden bucket nearby, warm golden sunset light, felt
+wildflowers all around them, stop-motion animation style, warm cozy lighting,
+craft materials texture, handcrafted miniature set, wool and felt textures,
+4K, Aardman animation style, child-friendly, heartwarming friendship,
+best friends laughing together
+
+WHAT TO LOOK FOR:
+- Both kids laughing together (happy ending!)
+- Sitting at the bottom of the hill
+- Messy but happy (grass in hair, rumpled clothes)
+- Warm sunset golden light
+- Heartwarming friendship moment
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_06_together.png
+
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA (Call-to-Action)
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Two adorable child puppets made of wool and felt, boy in blue overalls and girl
+in pink dress, both with button eyes, looking directly at camera with big
+smiles, waving at the viewer, sitting on a green felt hillside with the well
+visible behind them, golden sunset light, colorful wildflowers, festive happy
+atmosphere, stop-motion animation style, warm cozy lighting, craft materials
+texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly,
+inviting and engaging, direct eye contact with camera
+
+WHAT TO LOOK FOR:
+- Characters looking AT the camera
+- Waving or beckoning to viewer
+- Cheerful, inviting atmosphere
+- Hill and well visible in background
+- Feels like they're talking to the viewer
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_07_cta.png
+
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO (Image-to-Video)
+================================================================================
+
+Generate 4-6 second clips for each scene.
+
+-------------------------------------------------------------------------------
+SCENE 1 ANIMATION: HOOK
+-------------------------------------------------------------------------------
+Puppet characters look at each other excitedly, subtle head nods, girl's pigtails
+bounce slightly, gentle breeze moves felt wildflowers, stop-motion jerky movement
+SAVE AS: jack_and_jill_clips/scene_01_hook.mp4
+
+-------------------------------------------------------------------------------
+SCENE 2 ANIMATION: CLIMBING
+-------------------------------------------------------------------------------
+Both puppets take small climbing steps uphill, bucket swings gently between them,
+subtle effort in movement, grass sways, stop-motion frame-by-frame walking
+SAVE AS: jack_and_jill_clips/scene_02_climbing.mp4
+
+-------------------------------------------------------------------------------
+SCENE 3 ANIMATION: WELL
+-------------------------------------------------------------------------------
+Puppets pull bucket from well, rope moves, water glints, happy expressions,
+cotton clouds drift slowly, triumphant subtle stop-motion movement
+SAVE AS: jack_and_jill_clips/scene_03_well.mp4
+
+-------------------------------------------------------------------------------
+SCENE 4 ANIMATION: FALL
+-------------------------------------------------------------------------------
+Boy puppet tumbles in playful slow motion, bucket bounces, water droplets fly,
+girl puppet gasps above, humorous jerky stop-motion tumbling movement
+SAVE AS: jack_and_jill_clips/scene_04_fall.mp4
+
+-------------------------------------------------------------------------------
+SCENE 5 ANIMATION: TUMBLE
+-------------------------------------------------------------------------------
+Girl puppet tumbles after boy, pigtails fly, both rolling through flowers,
+funny bouncing movement, playful stop-motion tumble animation
+SAVE AS: jack_and_jill_clips/scene_05_tumble.mp4
+
+-------------------------------------------------------------------------------
+SCENE 6 ANIMATION: TOGETHER
+-------------------------------------------------------------------------------
+Both puppets laugh together, shoulders shaking with giggles, boy picks grass
+from hair, warm sunset light shifts, heartwarming subtle stop-motion movement
+SAVE AS: jack_and_jill_clips/scene_06_together.mp4
+
+-------------------------------------------------------------------------------
+SCENE 7 ANIMATION: CTA
+-------------------------------------------------------------------------------
+Both puppets wave at camera enthusiastically, heads bobbing, pigtails bouncing,
+inviting gestures, cheerful stop-motion waving movement
+SAVE AS: jack_and_jill_clips/scene_07_cta.mp4
+
+
+================================================================================
+PART 3: QUALITY CHECK BEFORE MOVING ON
+================================================================================
+
+[ ] All 7 images generated and saved as PNG
+[ ] All 7 videos generated and saved as MP4
+[ ] Consistent wool/felt stop-motion style across all scenes
+[ ] Jack and Jill look the same in every scene (consistent characters)
+[ ] Colors match: green hill, blue sky, bright sunny
+[ ] All characters have button eyes
+[ ] Movements are subtle and stop-motion style
+[ ] Each clip is 4-6 seconds long
+[ ] All clips are 9:16 vertical format
+[ ] Mood is cheerful, funny, and heartwarming
+
+
+================================================================================
+PART 4: ORGANIZE YOUR FILES
+================================================================================
+
+jack_and_jill/
+├── scene_01_hook.png
+├── scene_02_climbing.png
+├── scene_03_well.png
+├── scene_04_fall.png
+├── scene_05_tumble.png
+├── scene_06_together.png
+├── scene_07_cta.png
+├── audio/
+├── audio_v2/
+└── jack_and_jill_clips/
+    ├── scene_01_hook.mp4
+    ├── scene_02_climbing.mp4
+    ├── scene_03_well.mp4
+    ├── scene_04_fall.mp4
+    ├── scene_05_tumble.mp4
+    ├── scene_06_together.mp4
+    └── scene_07_cta.mp4
+
+
+================================================================================
+PART 5: WHAT TO DO NEXT
+================================================================================
+
+1. Generate your song using SUNO_SONG_GUIDE.txt
+2. Generate your CTA voiceover using Edge-TTS
+3. Assemble everything in CapCut using FINAL_EDITING_GUIDE.txt
+
+
+================================================================================
+TROUBLESHOOTING TIPS
+================================================================================
+
+PROBLEM: Characters don't look consistent between scenes
+SOLUTION: Always include "boy in blue overalls, brown yarn hair, button eyes"
+and "girl in pink dress, yarn pigtails, button eyes" in every prompt.
+
+PROBLEM: Hill doesn't look steep enough
+SOLUTION: Add "steep rolling hillside" and ensure camera angle shows height.
+
+PROBLEM: Fall scenes look scary instead of funny
+SOLUTION: Add "playful, slapstick, humorous, child-friendly" and make sure
+expressions are surprised/amused, not scared.
+
+PROBLEM: Style isn't consistent
+SOLUTION: Always include: "stop-motion animation style, wool/felt puppet,
+button eyes, handcrafted miniature set, Aardman animation style"
+
+PROBLEM: Wrong aspect ratio
+SOLUTION: Always set to 9:16 PORTRAIT before generating.
+
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS IN ONE PLACE
+================================================================================
+
+SCENE 1 (HOOK): Two adorable child puppets made of wool and felt, a boy in felt blue overalls with brown yarn hair and a girl in a felt pink dress with yarn pigtails, both with big cute button eyes, standing at the bottom of a lush green felt hillside, looking up excitedly, handcrafted miniature countryside set with wildflowers and a winding path, bright blue felt sky with cotton clouds, stop-motion animation style, warm golden sunshine lighting, craft materials texture, 4K, Aardman animation style, child-friendly, cheerful adventurous mood
+
+SCENE 2 (CLIMBING): Two adorable child puppets made of wool and felt, boy in blue overalls and girl in pink dress, both with button eyes, climbing up a steep green felt hillside together hand in hand, carrying a small wooden felt bucket between them, wildflowers dotting the hill, winding dirt path, bright sunny sky with cotton clouds, stop-motion animation style, warm golden sunlight from behind, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, joyful determination
+
+SCENE 3 (WELL): Two adorable child puppets made of wool and felt at the top of a green felt hill, boy in blue overalls and girl in pink dress, both with button eyes, standing beside a charming handcrafted miniature stone water well with a tiny rope and wooden bucket, beautiful panoramic felt countryside visible below, cotton clouds in bright blue sky, stop-motion animation style, warm golden hour lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, triumphant happy moment
+
+SCENE 4 (FALL): Adorable boy puppet made of wool and felt, blue overalls, brown yarn hair, button eyes looking surprised, tumbling playfully down a green felt hillside, small felt crown/bandage on head, wooden bucket bouncing alongside, water splashing from bucket in felt droplets, girl puppet watching with surprised expression above, stop-motion animation style, warm golden lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, playful and funny not scary
+
+SCENE 5 (TUMBLE): Adorable girl puppet made of wool and felt, pink dress, yarn pigtails flying, button eyes wide with surprise, tumbling playfully down a green felt hillside after boy puppet, both rolling through felt wildflowers and soft grass, wooden bucket and water droplets scattered around, stop-motion animation style, warm golden sunshine, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, silly and humorous, both children looking amused
+
+SCENE 6 (TOGETHER): Two adorable child puppets made of wool and felt, boy in blue overalls and girl in pink dress, sitting together at the bottom of a green felt hillside, both with button eyes, laughing and giggling, grass in their hair, slightly messy but happy, wooden bucket nearby, warm golden sunset light, felt wildflowers all around them, stop-motion animation style, warm cozy lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, heartwarming friendship, best friends laughing together
+
+SCENE 7 (CTA): Two adorable child puppets made of wool and felt, boy in blue overalls and girl in pink dress, both with button eyes, looking directly at camera with big smiles, waving at the viewer, sitting on a green felt hillside with the well visible behind them, golden sunset light, colorful wildflowers, festive happy atmosphere, stop-motion animation style, warm cozy lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, inviting and engaging, direct eye contact with camera
+
+
+================================================================================
+ANIMATION PROMPTS QUICK REFERENCE
+================================================================================
+
+SCENE 1: Puppet characters look at each other excitedly, subtle head nods, girl's pigtails bounce slightly, gentle breeze moves felt wildflowers, stop-motion jerky movement
+
+SCENE 2: Both puppets take small climbing steps uphill, bucket swings gently between them, subtle effort in movement, grass sways, stop-motion frame-by-frame walking
+
+SCENE 3: Puppets pull bucket from well, rope moves, water glints, happy expressions, cotton clouds drift slowly, triumphant subtle stop-motion movement
+
+SCENE 4: Boy puppet tumbles in playful slow motion, bucket bounces, water droplets fly, girl puppet gasps above, humorous jerky stop-motion tumbling movement
+
+SCENE 5: Girl puppet tumbles after boy, pigtails fly, both rolling through flowers, funny bouncing movement, playful stop-motion tumble animation
+
+SCENE 6: Both puppets laugh together, shoulders shaking with giggles, boy picks grass from hair, warm sunset light shifts, heartwarming subtle stop-motion movement
+
+SCENE 7: Both puppets wave at camera enthusiastically, heads bobbing, pigtails bouncing, inviting gestures, cheerful stop-motion waving movement

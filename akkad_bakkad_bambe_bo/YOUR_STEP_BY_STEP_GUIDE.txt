@@ -1,0 +1,171 @@
+================================================================================
+AKKAD BAKKAD BAMBE BO - YOUR COMPLETE STEP-BY-STEP GUIDE
+(Indian Counting Rhyme)
+================================================================================
+
+Traditional Indian counting rhyme - PUBLIC DOMAIN (no copyright)
+Visual Style: Indian folk art puppet / wool felt stop-motion, fast and fun
+
+Total scenes to create: 6
+Estimated time: 30-60 minutes
+
+================================================================================
+LYRICS (Hindi + English Translation)
+================================================================================
+
+अक्कड़ बक्कड़ बम्बे बो        Akkad bakkad bambe bo
+(Counting rhyme sounds)
+
+अस्सी नब्बे पूरे सौ          Assi nabbe poore sau
+(Eighty, ninety, full hundred)
+
+सौ में लगा धागा               Sau mein laga dhaaga
+(Thread got stuck at hundred)
+
+चोर निकल के भागा             Chor nikal ke bhaaga
+(The thief came out and ran!)
+
+================================================================================
+PART 1: GENERATING IMAGES (Do all 6 scenes first)
+================================================================================
+
+SETTINGS:
+- Aspect Ratio: 9:16 (Portrait/Vertical)
+- Model: Nano Banana Pro OR Seedream 4.5
+- Quality: High/Best
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK - "Akkad bakkad bambe bo"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Group of colorful Indian children felt puppets sitting in a circle playing a counting game, miniature Indian school playground set with chalk drawings on ground, one child pointing at others while counting, vibrant colors, stop-motion animation style, warm bright afternoon lighting, handcrafted wool felt textures, 4K, child-friendly, playful and energetic
+
+WHAT TO LOOK FOR:
+- Group of 4-5 child puppets in a circle
+- Indian school/playground setting
+- One child counting/pointing
+- Bright, playful, energetic mood
+- Diverse colorful Indian clothes
+
+SAVE AS: scene_01_hook.png
+
+-------------------------------------------------------------------------------
+SCENE 2: COUNTING - "Assi nabbe poore sau"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Close-up of small felt hands pointing at each Indian child felt puppet one by one as they count, felt number balloons floating above showing 80 90 100, miniature school playground, exciting counting moment, stop-motion animation style, warm bright lighting, handcrafted textures, 4K, child-friendly, building excitement
+
+WHAT TO LOOK FOR:
+- Finger pointing/counting at each child
+- Numbers visible (80, 90, 100)
+- Building excitement on faces
+- Close-up of the counting action
+- Kids looking excited/nervous
+
+SAVE AS: scene_02_counting.png
+
+-------------------------------------------------------------------------------
+SCENE 3: THREAD - "Sau mein laga dhaaga"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Dramatic fun moment showing a colorful felt thread tangling around the group of Indian children felt puppets, giant felt number 100 in background, children looking surprised and tangled, miniature Indian playground, comedic tangle scene, stop-motion animation style, bright colorful lighting, handcrafted textures, 4K, child-friendly, funny surprise moment
+
+WHAT TO LOOK FOR:
+- Colorful thread wrapping around kids
+- Giant "100" visible
+- Surprised/funny expressions
+- Comedic chaos scene
+- Colorful and chaotic (in a fun way)
+
+SAVE AS: scene_03_thread.png
+
+-------------------------------------------------------------------------------
+SCENE 4: THIEF REVEALED - "Chor nikal ke..."
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Funny moment of one Indian child felt puppet being revealed as the "thief" in the game, other felt puppet children pointing and laughing, miniature Indian playground set, the "thief" child looking sheepish but smiling, comedic spotlight effect, stop-motion animation style, warm bright lighting, handcrafted textures, 4K, child-friendly, hilarious game moment
+
+WHAT TO LOOK FOR:
+- One child singled out (the "chor"/thief)
+- Others pointing playfully
+- "Thief" looks funny/sheepish
+- Playful, not mean-spirited
+- Game/sport atmosphere
+
+SAVE AS: scene_04_thief_revealed.png
+
+-------------------------------------------------------------------------------
+SCENE 5: CHASE - "...bhaaga!"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Hilarious chase scene with one Indian child felt puppet running away laughing while other children felt puppets chase playfully, miniature Indian village street with colorful houses, dust clouds from running, everyone laughing and having fun, stop-motion animation style, dynamic warm lighting, handcrafted textures, 4K, child-friendly, energetic and joyful chase
+
+WHAT TO LOOK FOR:
+- One kid running, others chasing
+- Everyone LAUGHING (it's a game!)
+- Indian village street setting
+- Energetic, dynamic composition
+- Fun dust clouds or motion blur
+
+THIS IS THE ACTION CLIMAX - MAKE IT LOOK EXCITING AND FUN!
+SAVE AS: scene_05_chase.png
+
+-------------------------------------------------------------------------------
+SCENE 6: CTA / ENDING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Joyful group of Indian children felt puppets all collapsed in a laughing pile together after their game, miniature Indian playground with colorful chalk drawings, everyone breathless and happy, stop-motion animation style, warm golden afternoon lighting, handcrafted wool felt textures, 4K, joyful ending, child-friendly, friendship and fun
+
+WHAT TO LOOK FOR:
+- All kids together in a happy pile
+- Everyone laughing/breathless
+- Playground setting
+- Warm friendship feeling
+- Complete, happy ending
+
+SAVE AS: scene_06_cta.png
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SCENE 1: Children puppets bounce in circle, finger points at each one, playful stop-motion movement
+SCENE 2: Pointing finger moves from child to child, numbers bounce, building excitement, stop-motion counting
+SCENE 3: Thread wraps around in funny spiral, kids react with surprise, comedic stop-motion tangle
+SCENE 4: Other kids point and laugh, "thief" looks around sheepishly, funny stop-motion reveal
+SCENE 5: One puppet runs, others chase, bouncy energetic stop-motion, dust puffs behind runners
+SCENE 6: All puppets look at camera laughing, gentle happy wobbling, warm stop-motion ending
+
+================================================================================
+QUALITY CHECK
+================================================================================
+
+[ ] All 6 video clips downloaded?
+[ ] All clips are vertical (9:16)?
+[ ] Children look consistent across scenes?
+[ ] Stop-motion felt style maintained?
+[ ] Indian elements visible (clothes, setting)?
+[ ] Fun/energetic tone maintained?
+[ ] Chase scene feels dynamic?
+
+================================================================================
+ORGANIZE FILES
+================================================================================
+
+clips/
+├── scene_01_hook.mp4
+├── scene_02_counting.mp4
+├── scene_03_thread.mp4
+├── scene_04_thief_revealed.mp4
+├── scene_05_chase.mp4
+└── scene_06_cta.mp4
+
+================================================================================
+                    THIS ONE IS HIGH ENERGY AND FUN!
+================================================================================

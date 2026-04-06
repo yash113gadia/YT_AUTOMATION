@@ -1,0 +1,209 @@
+================================================================================
+ITSY BITSY SPIDER - YOUR COMPLETE STEP-BY-STEP GUIDE
+Higgsfield AI Visual Generation Workflow
+================================================================================
+
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open Higgsfield AI → Log in
+2. Folder: itsy_bitsy_spider/ with audio/, audio_v2/, itsy_bitsy_spider_clips/
+
+VISUAL STYLE:
+- Garden close-up, waterspout, rain and sunshine
+- Color palette: Green leaves, grey rainclouds, golden sunshine, silver waterspout
+- Lighting: Changing weather - cloudy grey to bright golden sunshine
+- Aardman animation style, button eyes, handcrafted wool/felt
+
+
+================================================================================
+PART 1: GENERATING IMAGES
+================================================================================
+
+SETTINGS: Aspect Ratio 9:16 | Model: Nano Banana Pro / Seedream 4.5 | Quality: High
+
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable tiny black felt spider puppet with eight small felt legs, two big
+round cute button eyes, friendly happy expression, sitting on a green felt
+leaf in a handcrafted miniature garden set, a silver felt waterspout/drain pipe
+visible beside it, bright green felt leaves and felt flowers surrounding,
+morning dew droplets made of tiny clear beads, stop-motion animation style,
+warm morning garden light, craft materials texture, wool and felt textures,
+4K, Aardman animation style, child-friendly, cute and friendly not scary
+
+SAVE AS: scene_01_hook.png
+
+
+-------------------------------------------------------------------------------
+SCENE 2: CLIMBING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable tiny black felt spider puppet with button eyes climbing up a silver
+felt waterspout/drain pipe, eight tiny felt legs gripping the pipe, determined
+happy expression, handcrafted miniature garden set with green felt leaves
+and vines around the pipe, blue sky above, stop-motion animation style,
+bright morning sunlight, craft materials texture, handcrafted miniature set,
+wool and felt textures, 4K, Aardman animation style, child-friendly,
+adventurous and determined, climbing upward
+
+SAVE AS: scene_02_climbing.png
+
+
+-------------------------------------------------------------------------------
+SCENE 3: RAIN
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Handcrafted miniature garden scene with dark grey felt rain clouds rolling in
+above, felt raindrops falling from the sky, the silver waterspout with the tiny
+black felt spider puppet visible clinging to it, green felt leaves getting wet,
+felt puddles forming below, dramatic but gentle weather change, stop-motion
+animation style, moody grey rainy lighting, craft materials texture,
+handcrafted miniature set, wool and felt textures, 4K, Aardman animation
+style, child-friendly, dramatic rain arrival
+
+SAVE AS: scene_03_rain.png
+
+
+-------------------------------------------------------------------------------
+SCENE 4: WASHED_OUT
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable tiny black felt spider puppet with button eyes being gently washed
+down by felt water stream from the silver waterspout, tumbling playfully
+through felt raindrops, surprised but not scared expression, splashing into
+a felt puddle at the bottom, grey rainy garden setting, felt leaves dripping,
+stop-motion animation style, grey rainy lighting, craft materials texture,
+handcrafted miniature set, wool and felt textures, 4K, Aardman animation
+style, child-friendly, playful tumble not scary
+
+SAVE AS: scene_04_washed_out.png
+
+
+-------------------------------------------------------------------------------
+SCENE 5: SUNSHINE
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Dramatic weather change - a large golden wool and felt sun puppet with a happy face
+and yarn rays bursting through parting grey felt clouds, bright warm golden
+light flooding the handcrafted miniature garden, raindrops sparkling like
+diamonds, felt rainbow beginning to form, green felt leaves glistening,
+puddles reflecting golden light, stop-motion animation style, bright warm
+golden sunshine, craft materials texture, handcrafted miniature set, 4K,
+Aardman animation style, child-friendly, triumphant sunshine arrival, hope
+
+SAVE AS: scene_05_sunshine.png
+
+
+-------------------------------------------------------------------------------
+SCENE 6: AGAIN
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable tiny black felt spider puppet with button eyes determinedly climbing
+back up the silver felt waterspout again, eight legs gripping firmly,
+confident determined expression, bright golden sunshine, blue felt sky, the
+garden now sparkling with post-rain freshness, felt flowers blooming brighter,
+a felt rainbow visible in the background, stop-motion animation style,
+warm bright golden sunshine, craft materials texture, handcrafted miniature
+set, wool and felt textures, 4K, Aardman animation style, child-friendly,
+triumphant perseverance, never give up spirit
+
+SAVE AS: scene_06_again.png
+
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable tiny black wool and felt spider puppet with button eyes at the top of the
+silver waterspout, looking directly at camera with a proud happy expression,
+waving tiny felt leg at the viewer, bright sunshine, blue sky, golden felt
+sun with happy face above, sparkling garden below, felt rainbow in background,
+stop-motion animation style, warm bright lighting, craft materials texture,
+handcrafted miniature set, 4K, Aardman animation style, child-friendly,
+proud and inviting, direct eye contact
+
+SAVE AS: scene_07_cta.png
+
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SCENE 1: Spider wiggles tiny legs, blinks button eyes, leaf bounces gently, morning dew sparkles, cute stop-motion fidgeting
+SAVE AS: itsy_bitsy_spider_clips/scene_01_hook.mp4
+
+SCENE 2: Spider climbs upward with jerky stop-motion movement, legs reaching and gripping, determined frame-by-frame climbing
+SAVE AS: itsy_bitsy_spider_clips/scene_02_climbing.mp4
+
+SCENE 3: Clouds roll in, raindrops begin falling, leaves sway in wind, spider clings tighter, dramatic weather stop-motion
+SAVE AS: itsy_bitsy_spider_clips/scene_03_rain.mp4
+
+SCENE 4: Water rushes down pipe, spider tumbles and splashes into puddle, playful bouncing, comedic stop-motion tumble
+SAVE AS: itsy_bitsy_spider_clips/scene_04_washed_out.mp4
+
+SCENE 5: Sun bursts through clouds, golden light floods scene, raindrops sparkle, rainbow appears, triumphant stop-motion reveal
+SAVE AS: itsy_bitsy_spider_clips/scene_05_sunshine.mp4
+
+SCENE 6: Spider climbs back up with renewed determination, confident movement, sunshine sparkles, heroic stop-motion climbing
+SAVE AS: itsy_bitsy_spider_clips/scene_06_again.mp4
+
+SCENE 7: Spider waves from top, proud expression, sun beams, rainbow glows, celebratory stop-motion wave
+SAVE AS: itsy_bitsy_spider_clips/scene_07_cta.mp4
+
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+[ ] All 7 images and videos generated
+[ ] Spider consistent: tiny, black felt, button eyes, 8 legs, friendly
+[ ] Weather transition visible: sunny → rain → sunshine
+[ ] Garden setting consistent
+[ ] Stop-motion style, 4-6 seconds each, 9:16 format
+
+
+================================================================================
+TROUBLESHOOTING TIPS
+================================================================================
+
+PROBLEM: Spider looks scary → Add "cute, adorable, friendly, cartoon-like, big round button eyes, tiny, child-safe"
+PROBLEM: Weather change not dramatic enough → Make rain scene notably darker, sunshine scene notably brighter
+PROBLEM: Waterspout not visible → Add "prominent silver waterspout/drain pipe, central in frame"
+PROBLEM: Spider too big → Add "tiny, miniature, small compared to waterspout"
+
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS
+================================================================================
+
+SCENE 1 (HOOK): Adorable tiny black felt spider puppet with eight small felt legs, two big round cute button eyes, friendly happy expression, sitting on a green felt leaf in a handcrafted miniature garden set, a silver felt waterspout/drain pipe visible beside it, bright green felt leaves and felt flowers surrounding, morning dew droplets made of tiny clear beads, stop-motion animation style, warm morning garden light, craft materials texture, wool and felt textures, 4K, Aardman animation style, child-friendly, cute and friendly not scary
+
+SCENE 2 (CLIMBING): Adorable tiny black felt spider puppet with button eyes climbing up a silver felt waterspout/drain pipe, eight tiny felt legs gripping the pipe, determined happy expression, handcrafted miniature garden set with green felt leaves and vines around the pipe, blue sky above, stop-motion animation style, bright morning sunlight, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, adventurous and determined, climbing upward
+
+SCENE 3 (RAIN): Handcrafted miniature garden scene with dark grey felt rain clouds rolling in above, felt raindrops falling from the sky, the silver waterspout with the tiny black felt spider puppet visible clinging to it, green felt leaves getting wet, felt puddles forming below, dramatic but gentle weather change, stop-motion animation style, moody grey rainy lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, dramatic rain arrival
+
+SCENE 4 (WASHED_OUT): Adorable tiny black felt spider puppet with button eyes being gently washed down by felt water stream from the silver waterspout, tumbling playfully through felt raindrops, surprised but not scared expression, splashing into a felt puddle at the bottom, grey rainy garden setting, felt leaves dripping, stop-motion animation style, grey rainy lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, playful tumble not scary
+
+SCENE 5 (SUNSHINE): Dramatic weather change - a large golden wool and felt sun puppet with a happy face and yarn rays bursting through parting grey felt clouds, bright warm golden light flooding the handcrafted miniature garden, raindrops sparkling like diamonds, felt rainbow beginning to form, green felt leaves glistening, puddles reflecting golden light, stop-motion animation style, bright warm golden sunshine, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, triumphant sunshine arrival, hope
+
+SCENE 6 (AGAIN): Adorable tiny black felt spider puppet with button eyes determinedly climbing back up the silver felt waterspout again, eight legs gripping firmly, confident determined expression, bright golden sunshine, blue felt sky, the garden now sparkling with post-rain freshness, felt flowers blooming brighter, a felt rainbow visible in the background, stop-motion animation style, warm bright golden sunshine, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, triumphant perseverance, never give up spirit
+
+SCENE 7 (CTA): Adorable tiny black wool and felt spider puppet with button eyes at the top of the silver waterspout, looking directly at camera with a proud happy expression, waving tiny felt leg at the viewer, bright sunshine, blue sky, golden felt sun with happy face above, sparkling garden below, felt rainbow in background, stop-motion animation style, warm bright lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, proud and inviting, direct eye contact

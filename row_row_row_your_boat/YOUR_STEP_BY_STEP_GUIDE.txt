@@ -1,0 +1,212 @@
+================================================================================
+ROW ROW ROW YOUR BOAT - YOUR COMPLETE STEP-BY-STEP GUIDE
+Higgsfield AI Visual Generation Workflow
+================================================================================
+
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open Higgsfield AI → Log in
+2. Folder: row_row_row_your_boat/ with audio/, audio_v2/, row_row_row_your_boat_clips/
+
+VISUAL STYLE:
+- Gentle woodland stream, small wooden boat, forest scenery
+- Color palette: Blue sparkling water, green riverbanks, warm brown boat, golden dappled sunlight
+- Lighting: Dappled forest sunlight through trees, golden reflections on water
+- Aardman animation style, button eyes, handcrafted wool/felt
+
+
+================================================================================
+PART 1: GENERATING IMAGES
+================================================================================
+
+SETTINGS: Aspect Ratio 9:16 | Model: Nano Banana Pro / Seedream 4.5 | Quality: High
+
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable child puppet made of wool and felt with button eyes, wearing a tiny
+felt life jacket and sailor hat, sitting in a charming small handcrafted wooden
+felt boat on a sparkling blue felt river, holding tiny felt oars, surrounded by
+lush green felt forest with overhanging felt trees, golden dappled sunlight
+filtering through leaves reflecting on the water, stop-motion animation style,
+warm golden forest light, craft materials texture, wool and felt textures,
+handcrafted miniature set, 4K, Aardman animation style, child-friendly,
+peaceful adventure beginning
+
+SAVE AS: scene_01_hook.png
+
+
+-------------------------------------------------------------------------------
+SCENE 2: ROWING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable child puppet in felt life jacket sitting in handcrafted wooden boat,
+actively rowing with tiny felt oars, felt water splashing gently on each stroke,
+sparkling blue felt river, green felt riverbanks with wildflowers and ferns,
+tiny felt fish jumping from the water, golden sunlight, peaceful woodland
+stream, stop-motion animation style, warm dappled sunshine, craft materials
+texture, handcrafted miniature set, wool and felt textures, 4K, Aardman
+animation style, child-friendly, joyful rowing adventure
+
+SAVE AS: scene_02_rowing.png
+
+
+-------------------------------------------------------------------------------
+SCENE 3: STREAM
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Beautiful wide shot of a gentle handcrafted miniature forest stream, sparkling
+blue wool and felt water flowing smoothly, lush green felt trees arching over the river
+creating a magical tunnel of leaves, golden dappled sunlight streaming through,
+tiny handcrafted wooden boat with child puppet visible floating gently downstream,
+felt dragonflies and butterflies, stop-motion animation style, dreamy golden
+forest light, craft materials texture, handcrafted miniature set, 4K, Aardman
+animation style, child-friendly, gently down the stream, peaceful and magical
+
+SAVE AS: scene_03_stream.png
+
+
+-------------------------------------------------------------------------------
+SCENE 4: MERRILY
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Handcrafted miniature forest riverbank scene, adorable felt woodland animal
+puppets with button eyes - a felt deer, felt rabbit, and felt bluebird -
+watching from the green felt riverbank as a small wooden boat with child puppet
+drifts by, animals smiling and waving, wildflowers and mushrooms on the bank,
+golden sunshine through felt trees, stop-motion animation style, warm dappled
+forest light, craft materials texture, handcrafted miniature set, wool and
+felt textures, 4K, Aardman animation style, child-friendly, friendly woodland
+creatures, merrily merrily
+
+SAVE AS: scene_04_merrily.png
+
+
+-------------------------------------------------------------------------------
+SCENE 5: DREAM
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Dreamy magical scene of handcrafted wooden boat with adorable child puppet
+floating on sparkling wool and felt water at golden sunset, the river opening into a
+wide gentle felt lake, magnificent golden and pink felt sunset sky, reflections
+shimmering on the water, felt lily pads with tiny felt flowers, a few gentle
+felt fireflies beginning to glow, stop-motion animation style, warm magical
+golden sunset lighting, craft materials texture, handcrafted miniature set,
+4K, Aardman animation style, child-friendly, life is but a dream, magical
+and serene
+
+SAVE AS: scene_05_dream.png
+
+
+-------------------------------------------------------------------------------
+SCENE 6: PEACEFUL
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Handcrafted wooden boat drifting peacefully on still felt water, adorable child
+puppet resting contentedly, felt butterflies circling around, golden magical
+light everywhere, felt fireflies glowing softly, a gentle felt rainbow in the
+distance, lush green felt forest reflected in the water, dreamy tranquil
+atmosphere, stop-motion animation style, warm golden magical lighting, craft
+materials texture, handcrafted miniature set, wool and felt textures, 4K,
+Aardman animation style, child-friendly, pure peace and contentment
+
+SAVE AS: scene_06_peaceful.png
+
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable child puppet in wool and felt life jacket standing in handcrafted wooden boat,
+looking directly at camera with big smile, waving at the viewer, beautiful
+golden sunset river behind, felt forest, glowing warm atmosphere, stop-motion
+animation style, warm golden lighting, craft materials texture, handcrafted
+miniature set, 4K, Aardman animation style, child-friendly, inviting and
+engaging, direct eye contact with camera
+
+SAVE AS: scene_07_cta.png
+
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SCENE 1: Child puppet looks around excitedly, grips oars, water sparkles, leaves rustle gently, stop-motion anticipation
+SAVE AS: row_row_row_your_boat_clips/scene_01_hook.mp4
+
+SCENE 2: Puppet rows with jerky stop-motion strokes, oars dip in water, splashes, boat moves forward, rhythmic rowing motion
+SAVE AS: row_row_row_your_boat_clips/scene_02_rowing.mp4
+
+SCENE 3: Boat drifts gently through tree tunnel, dappled light shifts, water sparkles, dragonflies flutter, peaceful stop-motion floating
+SAVE AS: row_row_row_your_boat_clips/scene_03_stream.mp4
+
+SCENE 4: Woodland animals wave and nod, deer tilts head, rabbit hops, bird flutters, boat passes by, friendly stop-motion reactions
+SAVE AS: row_row_row_your_boat_clips/scene_04_merrily.mp4
+
+SCENE 5: Sunset colors shift, water shimmers, boat drifts into golden light, fireflies appear, dreamy stop-motion magic
+SAVE AS: row_row_row_your_boat_clips/scene_05_dream.mp4
+
+SCENE 6: Boat gently rocks, butterflies circle, fireflies glow, child puppet sighs contentedly, peaceful stop-motion drifting
+SAVE AS: row_row_row_your_boat_clips/scene_06_peaceful.mp4
+
+SCENE 7: Child waves at camera, boat gently rocks, sunset glows, warm inviting stop-motion waving
+SAVE AS: row_row_row_your_boat_clips/scene_07_cta.mp4
+
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+[ ] All 7 images and videos generated
+[ ] Child puppet consistent: life jacket, sailor hat, button eyes
+[ ] Boat consistent across scenes
+[ ] Forest/river setting maintained
+[ ] Lighting progresses: morning → afternoon → sunset
+[ ] Water looks like sparkling felt/fabric
+[ ] Stop-motion style, 4-6 seconds each, 9:16 format
+
+
+================================================================================
+TROUBLESHOOTING TIPS
+================================================================================
+
+PROBLEM: Water doesn't look like felt → Add "felt water, fabric texture, craft materials"
+PROBLEM: Forest not lush enough → Add "dense green felt forest, overhanging branches, ferns, moss"
+PROBLEM: Not dreamy enough → Add "magical, ethereal, dreamy, soft focus, golden glow"
+PROBLEM: Boat looks too realistic → Add "handcrafted wooden toy boat, miniature, craft-made"
+
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS
+================================================================================
+
+SCENE 1 (HOOK): Adorable child puppet made of wool and felt with button eyes, wearing a tiny felt life jacket and sailor hat, sitting in a charming small handcrafted wooden felt boat on a sparkling blue felt river, holding tiny felt oars, surrounded by lush green felt forest with overhanging felt trees, golden dappled sunlight filtering through leaves reflecting on the water, stop-motion animation style, warm golden forest light, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, peaceful adventure beginning
+
+SCENE 2 (ROWING): Adorable child puppet in felt life jacket sitting in handcrafted wooden boat, actively rowing with tiny felt oars, felt water splashing gently on each stroke, sparkling blue felt river, green felt riverbanks with wildflowers and ferns, tiny felt fish jumping from the water, golden sunlight, peaceful woodland stream, stop-motion animation style, warm dappled sunshine, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, joyful rowing adventure
+
+SCENE 3 (STREAM): Beautiful wide shot of a gentle handcrafted miniature forest stream, sparkling blue wool and felt water flowing smoothly, lush green felt trees arching over the river creating a magical tunnel of leaves, golden dappled sunlight streaming through, tiny handcrafted wooden boat with child puppet visible floating gently downstream, felt dragonflies and butterflies, stop-motion animation style, dreamy golden forest light, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, gently down the stream, peaceful and magical
+
+SCENE 4 (MERRILY): Handcrafted miniature forest riverbank scene, adorable felt woodland animal puppets with button eyes - a felt deer, felt rabbit, and felt bluebird - watching from the green felt riverbank as a small wooden boat with child puppet drifts by, animals smiling and waving, wildflowers and mushrooms on the bank, golden sunshine through felt trees, stop-motion animation style, warm dappled forest light, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, friendly woodland creatures, merrily merrily
+
+SCENE 5 (DREAM): Dreamy magical scene of handcrafted wooden boat with adorable child puppet floating on sparkling wool and felt water at golden sunset, the river opening into a wide gentle felt lake, magnificent golden and pink felt sunset sky, reflections shimmering on the water, felt lily pads with tiny felt flowers, a few gentle felt fireflies beginning to glow, stop-motion animation style, warm magical golden sunset lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, life is but a dream, magical and serene
+
+SCENE 6 (PEACEFUL): Handcrafted wooden boat drifting peacefully on still felt water, adorable child puppet resting contentedly, felt butterflies circling around, golden magical light everywhere, felt fireflies glowing softly, a gentle felt rainbow in the distance, lush green felt forest reflected in the water, dreamy tranquil atmosphere, stop-motion animation style, warm golden magical lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, pure peace and contentment
+
+SCENE 7 (CTA): Adorable child puppet in wool and felt life jacket standing in handcrafted wooden boat, looking directly at camera with big smile, waving at the viewer, beautiful golden sunset river behind, felt forest, glowing warm atmosphere, stop-motion animation style, warm golden lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, inviting and engaging, direct eye contact with camera

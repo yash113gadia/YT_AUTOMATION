@@ -1,0 +1,190 @@
+================================================================================
+JACK AND JILL - FINAL EDITING GUIDE
+CapCut Assembly + YouTube Upload
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/jack_and_jill_sung_version.mp3 (~23-24 seconds)
+- CTA Ending: audio_v2/cta_ana.mp3 (~4 seconds)
+- Total Duration: ~27-28 seconds
+
+
+================================================================================
+SCENE TIMING BREAKDOWN
+================================================================================
+
+SCENE 1: HOOK
+---------------------------------------------------------------------
+Timestamp:    0:00 - 0:04 (4 seconds)
+Lyrics:       "Jack and Jill went up the hill"
+Visual:       Jack and Jill at the bottom of hill, looking up excitedly
+Camera Move:  Slow zoom in, tilt up toward the hill
+Clip Name:    scene_01_hook.mp4
+
+SCENE 2: CLIMBING
+---------------------------------------------------------------------
+Timestamp:    0:04 - 0:08 (4 seconds)
+Lyrics:       "To fetch a pail of water"
+Visual:       Both children climbing up the hill together with bucket
+Camera Move:  Tracking upward, following them up the hill
+Clip Name:    scene_02_climbing.mp4
+
+SCENE 3: WELL
+---------------------------------------------------------------------
+Timestamp:    0:08 - 0:12 (4 seconds)
+Lyrics:       (reaching the well, filling bucket)
+Visual:       At the top, pulling water from the stone well
+Camera Move:  Medium shot, well as focal point
+Clip Name:    scene_03_well.mp4
+
+SCENE 4: FALL
+---------------------------------------------------------------------
+Timestamp:    0:12 - 0:16 (4 seconds)
+Lyrics:       "Jack fell down and broke his crown"
+Visual:       Jack tumbling playfully down the hill
+Camera Move:  Quick pan downward, following the fall
+Clip Name:    scene_04_fall.mp4
+
+SCENE 5: TUMBLE
+---------------------------------------------------------------------
+Timestamp:    0:16 - 0:20 (4 seconds)
+Lyrics:       "And Jill came tumbling after"
+Visual:       Jill tumbling after Jack, both rolling through flowers
+Camera Move:  Pan following the tumble
+Clip Name:    scene_05_tumble.mp4
+
+SCENE 6: TOGETHER
+---------------------------------------------------------------------
+Timestamp:    0:20 - 0:24 (4 seconds)
+Lyrics:       (laughing together, happy ending)
+Visual:       Both sitting at bottom laughing, grass in hair, happy
+Camera Move:  Slow zoom out to show the warm sunset scene
+Clip Name:    scene_06_together.mp4
+
+SCENE 7: CTA
+---------------------------------------------------------------------
+Timestamp:    0:24 - 0:28 (4 seconds)
+Audio:        CTA voiceover: "Have YOU ever climbed a big hill? Tell us!"
+Visual:       Both waving at camera, hill and well in background
+Camera Move:  Static or gentle zoom in
+Clip Name:    scene_07_cta.mp4
+
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT
+- Open CapCut → New Project
+- Aspect ratio: 9:16 (Portrait)
+- Resolution: 1080 x 1920
+- Frame rate: 30fps
+
+STEP 2: IMPORT FILES
+- All 7 video clips (scene_01 through scene_07)
+- jack_and_jill_sung_version.mp3
+- cta_ana.mp3
+
+STEP 3: BUILD TIMELINE
+VIDEO:  [scene_01][scene_02][scene_03][scene_04][scene_05][scene_06][scene_07]
+AUDIO:  [======== jack_and_jill_sung_version.mp3 ========][cta_ana.mp3]
+        0:00                                           0:24          0:28
+
+1. Drag clips to timeline in order, trim each to 4 seconds
+2. Place main song on Audio Track 1 (0:00-0:24)
+3. Place CTA voiceover after (0:24-0:28)
+4. Sync lyrics to visuals
+
+STEP 4: ADD TRANSITIONS
+- Smooth crossfades between scenes (0.3-0.5 sec)
+- Scene 3→4 (the fall): Quick cut for comedic timing
+- Scene 5→6: Gentle dissolve for heartwarming reveal
+
+STEP 5: ADD CAPTIONS
+- Font: Bold, rounded, kid-friendly
+- Size: 40-60pt
+- Color: White text with black outline
+- Position: Center, safe zone
+
+Caption text:
+Scene 1: "Jack and Jill went up the hill"
+Scene 2: "To fetch a pail of water"
+Scene 3: (no caption)
+Scene 4: "Jack fell down!"
+Scene 5: "And Jill came tumbling after!"
+Scene 6: "Ha ha ha!"
+Scene 7: "Have YOU climbed a big hill?"
+
+STEP 6: ADD BACKGROUND MUSIC (Optional)
+- Scene 2: Bird chirping sounds
+- Scene 4: Funny "boing" sound for the fall
+- Scene 5: Slide whistle for Jill's tumble
+- Scene 6: Happy giggling SFX
+- Keep SFX at 15-20% volume
+
+STEP 7: COLOR GRADING
+- Bright, sunny, saturated filter
+- Suggested: "Sunny" or "Outdoor" or "Vivid" filter
+- Boost greens for the hillside
+- Warm golden tones throughout
+
+STEP 8: FINAL REVIEW
+[ ] Total duration: 27-28 seconds
+[ ] Audio and visuals synced
+[ ] Captions timed correctly
+[ ] Transitions smooth
+[ ] Colors consistent
+[ ] Mood is cheerful and funny
+[ ] CTA is clear
+
+STEP 9: EXPORT
+- Resolution: 1080 x 1920
+- Frame rate: 30fps
+- Format: MP4 (H.264)
+- Quality: High
+
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE: Jack and Jill | Fun Nursery Rhyme
+
+DESCRIPTION:
+Jack and Jill went up the hill! Watch this adorable stop-motion nursery rhyme
+and sing along! Have YOU ever climbed a big hill? Tell us in the comments!
+
+Subscribe for more nursery rhymes every week!
+
+#Shorts #NurseryRhymes #KidsSongs #JackAndJill #BedtimeStories
+#KidsContent #ChildrensSongs #StopMotion #Preschool
+
+TAGS:
+Jack and Jill, nursery rhyme, kids song, children's music, stop motion,
+preschool, toddler, sing along, nursery rhymes for kids
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" (COPPA REQUIRED)
+- Category: Education
+- Thumbnail: Frame from Scene 2 (climbing the hill together)
+
+
+================================================================================
+QUICK REFERENCE: FILE LOCATIONS
+================================================================================
+
+jack_and_jill/
+├── YOUR_STEP_BY_STEP_GUIDE.txt
+├── SUNO_SONG_GUIDE.txt
+├── FINAL_EDITING_GUIDE.txt
+├── audio_v2/
+│   ├── jack_and_jill_sung_version.mp3
+│   └── cta_ana.mp3
+└── jack_and_jill_clips/
+    ├── scene_01_hook.mp4
+    ├── scene_02_climbing.mp4
+    ├── scene_03_well.mp4
+    ├── scene_04_fall.mp4
+    ├── scene_05_tumble.mp4
+    ├── scene_06_together.mp4
+    └── scene_07_cta.mp4

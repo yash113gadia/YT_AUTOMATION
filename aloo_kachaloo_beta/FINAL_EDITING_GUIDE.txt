@@ -1,0 +1,116 @@
+================================================================================
+ALOO KACHALOO BETA - FINAL EDITING GUIDE
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/aloo_kachaloo_sung.mp3 (~25-30 seconds)
+- CTA Ending: audio_v2/cta_voice.mp3 (~4 seconds)
+- Total Duration: ~32 seconds
+
+================================================================================
+SCENE TIMING BREAKDOWN
+================================================================================
+
+SCENE 1: HOOK - 0:00 - 0:04 (4 sec)
+Lyrics:    "Aloo kachaloo beta"
+Visual:    Potato puppet on village street, mischievous look
+Clip:      scene_01_hook.mp4
+
+SCENE 2: QUESTION - 0:04 - 0:08 (4 sec)
+Lyrics:    "Kahan gaye the?"
+Visual:    Mom questioning, potato sneaking
+Clip:      scene_02_question.mp4
+
+SCENE 3: MONKEY'S HUT - 0:08 - 0:12 (4 sec)
+Lyrics:    "Bandar ki jhopdi mein"
+Visual:    Potato arriving at monkey's bamboo hut
+Clip:      scene_03_monkey_hut.mp4
+
+SCENE 4: TABLA - 0:12 - 0:18 (6 sec)
+Lyrics:    "Wahan kya kiya? Tabla bajaya!"
+Visual:    Both playing tabla drums, musical notes
+Clip:      scene_04_tabla.mp4
+
+SCENE 5: MUMMY HEARS - 0:18 - 0:22 (4 sec)
+Lyrics:    "Tabla kisne suna? Mummy ne suna!"
+Visual:    Mom listening with hand to ear
+Clip:      scene_05_mummy_hears.mp4
+
+SCENE 6: CAUGHT - 0:22 - 0:28 (6 sec)
+Lyrics:    "Mummy ne kya kiya? Kaan pakadke maara!"
+Visual:    Mom pulling ear, potato guilty, monkey hiding
+Clip:      scene_06_caught.mp4
+
+SCENE 7: CTA - 0:28 - 0:32 (4 sec)
+Audio:     cta_voice.mp3
+Text:      "Have YOU ever been caught? Tell us!"
+Visual:    All three together laughing
+Clip:      scene_07_cta.mp4
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT - 9:16, 1080x1920, 30fps
+
+STEP 2: BUILD TIMELINE
+   [0:00]──[0:04]──[0:08]──[0:12]──[0:18]──[0:22]──[0:28]──[0:32]
+     │       │       │       │       │       │       │       │
+   HOOK   QUES   MONKEY  TABLA   MUMMY  CAUGHT   CTA    END
+
+STEP 3: TRANSITIONS
+Quick Cut or short Cross Dissolve (0.2 sec) - keep it snappy and fun
+
+STEP 4: CAPTIONS (BILINGUAL)
+0:00-0:04: "Aloo kachaloo beta" / "Hey potato boy!"
+0:04-0:08: "Kahan gaye the?" / "Where did you go?"
+0:08-0:12: "Bandar ki jhopdi mein" / "To monkey's hut!"
+0:12-0:18: "Tabla bajaya!" / "Played the drums!"
+0:18-0:22: "Mummy ne suna!" / "Mummy heard it!"
+0:22-0:28: "Kaan pakadke maara!" / "Pulled his ear!"
+0:28-0:32: "Have YOU been caught being naughty?"
+
+Caption Style: Bold, bouncy font, bright yellow/white with black outline
+
+STEP 5: SFX
+- Tabla drum hits (accent beats)
+- Monkey chatter sounds
+- Comedy "boing" for ear pull
+- Children giggling at the end
+
+STEP 6: COLOR GRADING
+- Bright, vibrant, saturated colors
+- Warm Indian village tones
+- Playful and energetic feel
+- CapCut Filter: "Vibrant" or "Warm" at 40%
+
+STEP 7: EXPORT
+1080x1920, 30fps, MP4, High Quality
+Save as: aloo_kachaloo_beta_FINAL.mp4
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE: Aloo Kachaloo Beta | Funny Hindi Rhyme
+
+DESCRIPTION:
+Aloo Kachaloo Beta Kahan Gaye The - the funniest Hindi nursery rhyme!
+
+Have YOU ever been caught being naughty? Tell us below!
+
+#Shorts #HindiRhymes #AlooKachaloo #NurseryRhymes #KidsSongs #FunnyKidsRhyme #HindiPoem #IndianNurseryRhymes
+
+Subscribe for more funny Hindi rhymes!
+
+TAGS:
+aloo kachaloo beta, hindi nursery rhymes, funny kids song hindi,
+indian nursery rhyme, potato song, hindi poem for kids,
+toddler songs hindi, preschool hindi songs, bandar aur aloo
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" (COPPA)
+- Category: Entertainment
+- Thumbnail: Scene 4 (tabla playing) or Scene 6 (caught!) image
+
+================================================================================

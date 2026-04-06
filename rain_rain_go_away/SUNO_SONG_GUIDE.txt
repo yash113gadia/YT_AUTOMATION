@@ -1,0 +1,69 @@
+================================================================================
+RAIN RAIN GO AWAY - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+Target duration: ~23-24 seconds | CTA voiceover: ~4 seconds
+
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD
+-------------------------------------------------------------------------------
+"A hopeful children's nursery rhyme singing 'Rain rain go away, come again
+another day' starting soft and rainy, building to cheerful sunshine ending,
+acoustic guitar, rain sounds to sunshine bells, 23 seconds, child-friendly"
+
+OPTION B: CUSTOM LYRICS METHOD
+-------------------------------------------------------------------------------
+
+[Verse]
+Rain rain go away
+Come again another day
+Little Johnny wants to play
+Rain rain go away
+
+[Outro]
+The sun came out, the sky turned blue
+A rainbow shining just for you
+Time to play, hooray hooray
+The rain has gone away
+
+STYLE DESCRIPTION:
+Hopeful children's nursery rhyme, warm encouraging female vocal, starting
+soft and gentle with rain percussion, building to cheerful with sunshine bells
+and guitar, 95 BPM, minor to major key shift, child-friendly, weather
+journey from rain to joy
+
+
+================================================================================
+STEP 3: STYLE VARIATIONS
+================================================================================
+
+1. RAINY LULLABY: "Gentle rain sounds, soft voice, music box, warm sleepy, 80 BPM"
+2. HOPEFUL JOURNEY: "Starts quiet, builds to joyful, dynamic range, encouraging, 95 BPM"
+3. ACOUSTIC FOLK: "Gentle guitar, rain stick, warm voice, campfire cozy, 90 BPM"
+4. ORCHESTRAL: "Rain strings to sunshine brass, dramatic weather shift, 90 BPM"
+5. STOP-MOTION STYLE: "Quirky rain percussion, sunshine pizzicato, whimsical weather, 100 BPM"
+
+
+================================================================================
+DOWNLOAD & CTA
+================================================================================
+
+Save to: audio_v2/rain_rain_sung_version.mp3
+
+CTA VOICEOVER:
+edge-tts --voice "en-US-AnaNeural" --text "Do YOU like playing in the rain? Tell us!" --write-media "audio_v2/cta_ana.mp3" --rate "+10%"
+
+
+================================================================================
+EXAMPLE SUNO PROMPTS
+================================================================================
+
+EXAMPLE 1: "Hopeful children's nursery rhyme, 'Rain Rain Go Away', rain sounds to sunshine, warm encouraging voice, 23 seconds"
+
+EXAMPLE 2: "Stop-motion animation nursery rhyme, rain percussion then sunshine bells, 'Rain rain go away', weather journey, 24 seconds"
+
+EXAMPLE 3: "Gentle to joyful nursery rhyme, starting soft rainy building to cheerful, 'Little Johnny wants to play', 23 seconds"

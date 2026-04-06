@@ -1,0 +1,210 @@
+================================================================================
+RAIN RAIN GO AWAY - YOUR COMPLETE STEP-BY-STEP GUIDE
+Higgsfield AI Visual Generation Workflow
+================================================================================
+
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open Higgsfield AI → Log in
+2. Folder: rain_rain_go_away/ with audio/, audio_v2/, rain_rain_go_away_clips/
+
+VISUAL STYLE:
+- Rainy village scene transitioning to sunshine and rainbow
+- Color palette: Grey rainclouds → blue sky, rainbow colors, yellow rain boots, red umbrella
+- Lighting: Moody grey rain → bright warm sunshine (dramatic weather transition)
+- Aardman animation style, button eyes, handcrafted wool/felt
+
+
+================================================================================
+PART 1: GENERATING IMAGES
+================================================================================
+
+SETTINGS: Aspect Ratio 9:16 | Model: Nano Banana Pro / Seedream 4.5 | Quality: High
+
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Handcrafted miniature wool puppet village set in the rain, grey felt rain clouds above,
+felt raindrops falling everywhere, tiny felt puddles forming on felt cobblestone
+streets, charming felt cottages with warm glowing windows, a red felt umbrella
+visible, moody but cozy atmosphere, stop-motion animation style, grey rainy
+lighting with warm window glows, craft materials texture, wool and felt
+textures, handcrafted miniature set, 4K, Aardman animation style,
+child-friendly, rainy day mood, not sad but cozy
+
+SAVE AS: scene_01_hook.png
+
+
+-------------------------------------------------------------------------------
+SCENE 2: WINDOW
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable child puppet made of wool and felt with button eyes, wearing a yellow
+felt raincoat, pressing nose and hands against a rain-streaked felt window,
+looking outside sadly at the rain, cozy room visible behind with toys and
+a felt teddy bear, raindrops running down the window glass, grey rainy world
+outside, stop-motion animation style, moody indoor lighting with warm room
+glow, craft materials texture, handcrafted miniature set, wool and felt
+textures, 4K, Aardman animation style, child-friendly, wishing the rain
+would stop, longing to play
+
+SAVE AS: scene_02_window.png
+
+
+-------------------------------------------------------------------------------
+SCENE 3: WISHES
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Close-up of adorable child puppet in yellow felt raincoat with button eyes,
+eyes closed making a wish, hands clasped together hopefully, a thought
+bubble above made of felt showing sunshine and outdoor play, rain visible
+on the window behind, warm cozy room, stop-motion animation style, warm
+indoor lamplight, craft materials texture, handcrafted miniature set,
+wool and felt textures, 4K, Aardman animation style, child-friendly,
+hopeful wishing, come again another day
+
+SAVE AS: scene_03_wishes.png
+
+
+-------------------------------------------------------------------------------
+SCENE 4: WANTS_TO_PLAY
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Interior scene showing adorable child puppet in yellow felt raincoat and red
+felt rain boots with button eyes, standing by the front door ready to go out,
+small felt backpack, a felt ball and felt jump rope by the door, all the toys
+ready for outdoor play, the child looking eagerly at the door, rainy window
+visible, stop-motion animation style, warm indoor lighting, craft materials
+texture, handcrafted miniature set, wool and felt textures, 4K, Aardman
+animation style, child-friendly, eager anticipation, wants to play outside
+
+SAVE AS: scene_04_wants_to_play.png
+
+
+-------------------------------------------------------------------------------
+SCENE 5: SUN_COMES
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Dramatic weather change scene - grey felt rain clouds parting to reveal a
+large golden wool and felt sun puppet with a happy face bursting through, last felt
+raindrops sparkling in the new sunshine, the handcrafted miniature village
+beginning to glow with warm golden light, puddles shimmering, felt flowers
+perking up, stop-motion animation style, dramatic bright golden sunshine
+replacing grey, craft materials texture, handcrafted miniature set, 4K,
+Aardman animation style, child-friendly, triumphant sunshine arrival, hope
+
+SAVE AS: scene_05_sun_comes.png
+
+
+-------------------------------------------------------------------------------
+SCENE 6: RAINBOW
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable child puppet in yellow felt raincoat and red rain boots with button
+eyes running joyfully outside into the sunshine, arms spread wide, splashing
+through a felt puddle, a magnificent colorful felt rainbow arching across the
+bright blue sky above the handcrafted miniature village, golden sunshine,
+glistening wet felt flowers, the whole world sparkling post-rain, stop-motion
+animation style, bright warm golden sunshine, craft materials texture,
+handcrafted miniature set, wool and felt textures, 4K, Aardman animation
+style, child-friendly, pure joy and freedom, rainbow celebration
+
+SAVE AS: scene_06_rainbow.png
+
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable wool and felt child puppet in yellow raincoat and red boots with button eyes, looking
+directly at camera with a huge smile, jumping in a felt puddle with splash,
+beautiful felt rainbow behind in bright blue sky, golden sunshine, sparkling
+post-rain village, stop-motion animation style, warm bright lighting, craft
+materials texture, handcrafted miniature set, 4K, Aardman animation style,
+child-friendly, joyful inviting, direct eye contact with camera
+
+SAVE AS: scene_07_cta.png
+
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SCENE 1: Raindrops fall, puddles ripple, window lights flicker warmly, umbrella sways, moody stop-motion rain
+SAVE AS: rain_rain_go_away_clips/scene_01_hook.mp4
+
+SCENE 2: Child puppet presses closer to window, breath fogs glass, raindrops slide down, sad sigh, stop-motion longing
+SAVE AS: rain_rain_go_away_clips/scene_02_window.mp4
+
+SCENE 3: Child closes eyes, clasps hands, thought bubble appears and glows, hopeful stop-motion wishing
+SAVE AS: rain_rain_go_away_clips/scene_03_wishes.mp4
+
+SCENE 4: Child bounces eagerly by door, picks up ball, puts on boots, ready to go, stop-motion anticipation
+SAVE AS: rain_rain_go_away_clips/scene_04_wants_to_play.mp4
+
+SCENE 5: Clouds part dramatically, sun bursts through, golden light floods scene, rain sparkles, triumphant stop-motion weather change
+SAVE AS: rain_rain_go_away_clips/scene_05_sun_comes.mp4
+
+SCENE 6: Child runs outside, arms spread, splashes in puddle, rainbow glows brighter, pure joy stop-motion celebration
+SAVE AS: rain_rain_go_away_clips/scene_06_rainbow.mp4
+
+SCENE 7: Child jumps and waves at camera, puddle splashes, rainbow shimmers, joyful inviting stop-motion wave
+SAVE AS: rain_rain_go_away_clips/scene_07_cta.mp4
+
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+[ ] All 7 images and videos generated
+[ ] Child puppet consistent: yellow raincoat, red boots, button eyes
+[ ] Weather transition clear: rainy grey → bright sunshine rainbow
+[ ] Village setting consistent
+[ ] Emotional arc: sad/waiting → hopeful → joyful
+[ ] Stop-motion style, 4-6 seconds each, 9:16 format
+
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+PROBLEM: Rain not visible → Add "visible felt raindrops, streaking rain, wet surfaces, puddles"
+PROBLEM: Weather change not dramatic → Make rain scenes notably darker, sunshine notably brighter
+PROBLEM: Rainbow not vibrant → Add "magnificent colorful rainbow, red orange yellow green blue purple arc"
+PROBLEM: Child looks too happy during rain → Emphasize "longing, waiting, nose pressed to window, wanting to play"
+
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS
+================================================================================
+
+SCENE 1 (HOOK): Handcrafted miniature wool puppet village set in the rain, grey felt rain clouds above, felt raindrops falling everywhere, tiny felt puddles forming on felt cobblestone streets, charming felt cottages with warm glowing windows, a red felt umbrella visible, moody but cozy atmosphere, stop-motion animation style, grey rainy lighting with warm window glows, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, rainy day mood, not sad but cozy
+
+SCENE 2 (WINDOW): Adorable child puppet made of wool and felt with button eyes, wearing a yellow felt raincoat, pressing nose and hands against a rain-streaked felt window, looking outside sadly at the rain, cozy room visible behind with toys and a felt teddy bear, raindrops running down the window glass, grey rainy world outside, stop-motion animation style, moody indoor lighting with warm room glow, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, wishing the rain would stop, longing to play
+
+SCENE 3 (WISHES): Close-up of adorable child puppet in yellow felt raincoat with button eyes, eyes closed making a wish, hands clasped together hopefully, a thought bubble above made of felt showing sunshine and outdoor play, rain visible on the window behind, warm cozy room, stop-motion animation style, warm indoor lamplight, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, hopeful wishing, come again another day
+
+SCENE 4 (WANTS_TO_PLAY): Interior scene showing adorable child puppet in yellow felt raincoat and red felt rain boots with button eyes, standing by the front door ready to go out, small felt backpack, a felt ball and felt jump rope by the door, all the toys ready for outdoor play, the child looking eagerly at the door, rainy window visible, stop-motion animation style, warm indoor lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, eager anticipation, wants to play outside
+
+SCENE 5 (SUN_COMES): Dramatic weather change scene - grey felt rain clouds parting to reveal a large golden wool and felt sun puppet with a happy face bursting through, last felt raindrops sparkling in the new sunshine, the handcrafted miniature village beginning to glow with warm golden light, puddles shimmering, felt flowers perking up, stop-motion animation style, dramatic bright golden sunshine replacing grey, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, triumphant sunshine arrival, hope
+
+SCENE 6 (RAINBOW): Adorable child puppet in yellow felt raincoat and red rain boots with button eyes running joyfully outside into the sunshine, arms spread wide, splashing through a felt puddle, a magnificent colorful felt rainbow arching across the bright blue sky above the handcrafted miniature village, golden sunshine, glistening wet felt flowers, the whole world sparkling post-rain, stop-motion animation style, bright warm golden sunshine, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, pure joy and freedom, rainbow celebration
+
+SCENE 7 (CTA): Adorable wool and felt child puppet in yellow raincoat and red boots with button eyes, looking directly at camera with a huge smile, jumping in a felt puddle with splash, beautiful felt rainbow behind in bright blue sky, golden sunshine, sparkling post-rain village, stop-motion animation style, warm bright lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, joyful inviting, direct eye contact with camera

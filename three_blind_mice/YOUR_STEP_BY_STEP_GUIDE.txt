@@ -1,0 +1,451 @@
+================================================================================
+YOUR STEP-BY-STEP GUIDE: THREE BLIND MICE YOUTUBE SHORTS PRODUCTION
+================================================================================
+
+PROJECT OVERVIEW:
+Target: 27-28 second YouTube Short (9:16 portrait, 1080x1920)
+Audience: Ages 3-10
+Visual Style: Wool/felt stop-motion animation (Aardman style)
+Theme: Cozy farmhouse kitchen with playful, fun chase
+Tone: CHILD-FRIENDLY - No scary elements, just fun and giggles!
+
+COLOR PALETTE:
+- Warm kitchen tones (cream, brown, copper)
+- Cheese yellow accents
+- Grey mice with pink ears
+- Red checkered tablecloth
+- Cozy fireplace glow
+
+CHARACTERS:
+- Three Mice: Grey felt puppets with button eyes, pink felt ears, yarn tails
+  * Mouse 1: Wears tiny red bow
+  * Mouse 2: Wears tiny green scarf
+  * Mouse 3: Wears tiny blue hat
+- Farmer's Wife: Kind-looking felt puppet with floral apron and bonnet
+
+================================================================================
+PHASE 1: IMAGE GENERATION IN HIGGSFIELD AI
+================================================================================
+
+LOGIN & SETUP:
+--------------
+1. Go to higgsfield.ai
+2. Log in to your account
+3. Navigate to "Image Generation" section
+4. Select "Nano Banana Pro" or "Seedream 4.5" model
+5. Set aspect ratio to 9:16 (PORTRAIT - CRITICAL!)
+
+CONSISTENCY KEYWORDS (USE IN EVERY PROMPT):
+-------------------------------------------
+stop-motion animation style, wool puppet, felt texture, handcrafted miniature set,
+button eyes, warm cozy lighting, craft materials texture, 4K, photorealistic,
+child-friendly, Aardman animation style, soft warm glow
+
+
+================================================================================
+SCENE 1: HOOK - THREE MICE PEEKING (0:00-0:04, 4 seconds)
+================================================================================
+
+IMAGE PROMPT:
+-------------
+Three adorable grey felt mice puppets peeking out from behind a large wheel of
+yellow cheese, wool puppet, felt texture, button eyes, pink felt ears, long yarn
+tails, one wearing tiny red bow, one wearing green scarf, one wearing blue hat,
+curious happy expressions, cozy farmhouse kitchen background with wooden shelves,
+copper pots, red checkered tablecloth, stop-motion animation style, handcrafted
+miniature set, warm kitchen lamplight, craft materials texture, 4K, photorealistic,
+child-friendly, Aardman animation style, soft warm glow
+
+GENERATION STEPS:
+1. Copy prompt above into Higgsfield
+2. Generate 2-3 variations
+3. Select the cutest, clearest image showing all three mice
+4. Download and save as: scene1_mice_peeking.png
+
+QUALITY CHECKLIST:
+☐ All three mice visible and distinct
+☐ Accessories clearly visible (bow, scarf, hat)
+☐ Warm, cozy kitchen setting
+☐ Sharp focus on mice faces
+☐ 9:16 portrait orientation
+
+
+================================================================================
+SCENE 2: RUNNING MICE (0:04-0:08, 4 seconds)
+================================================================================
+
+IMAGE PROMPT:
+-------------
+Three grey felt mice puppets running across farmhouse kitchen floor in playful chase,
+wool puppet, felt texture, button eyes, pink ears, long yarn tails flowing behind them,
+tiny accessories (red bow, green scarf, blue hat) visible, mice in motion blur effect,
+happy giggling expressions, wooden floor planks, kitchen table leg visible, scattered
+crumbs on floor, red checkered tablecloth edge visible above, stop-motion animation
+style, handcrafted miniature set, warm kitchen lamplight, craft materials texture,
+dynamic motion, 4K, photorealistic, child-friendly, Aardman animation style, soft warm glow
+
+GENERATION STEPS:
+1. Copy prompt into Higgsfield
+2. Generate 2-3 variations
+3. Select image with best sense of motion and energy
+4. Download and save as: scene2_mice_running.png
+
+QUALITY CHECKLIST:
+☐ All three mice in frame
+☐ Sense of movement and playfulness
+☐ Kitchen floor and environment visible
+☐ Warm, inviting lighting
+☐ 9:16 portrait orientation
+
+
+================================================================================
+SCENE 3: FARMER'S WIFE SPOTS THEM (0:08-0:12, 4 seconds)
+================================================================================
+
+IMAGE PROMPT:
+-------------
+Kind farmer's wife felt puppet standing in cozy kitchen with hands on hips, gentle
+surprised expression, wool puppet, felt texture, button eyes, wearing floral apron
+and white bonnet, rosy cheeks, friendly smile, kitchen background with wooden counter,
+copper pots hanging, window with curtains, warm lamplight, three tiny mice visible
+in lower frame running past her feet, red checkered tablecloth on table, fresh bread
+loaves, stop-motion animation style, handcrafted miniature set, warm kitchen lamplight,
+craft materials texture, 4K, photorealistic, child-friendly, Aardman animation style,
+soft warm glow, grandmotherly appearance
+
+GENERATION STEPS:
+1. Copy prompt into Higgsfield
+2. Generate 2-3 variations
+3. Select image with kindest, friendliest wife expression
+4. Download and save as: scene3_wife_spots_mice.png
+
+QUALITY CHECKLIST:
+☐ Wife looks friendly and playful, NOT scary
+☐ Kitchen feels warm and inviting
+☐ Mice visible in scene for continuity
+☐ Clear facial expression visible
+☐ 9:16 portrait orientation
+
+
+================================================================================
+SCENE 4: FUN CHASE AROUND TABLE (0:12-0:16, 4 seconds)
+================================================================================
+
+IMAGE PROMPT:
+-------------
+Playful chase scene with three grey felt mice puppets running around farmhouse kitchen
+table, farmer's wife felt puppet laughing and following them in fun game, wool puppet,
+felt texture, button eyes, dynamic circular composition, red checkered tablecloth on
+wooden table, cheese wheel and bread on table surface, mice wearing tiny accessories
+(red bow, green scarf, blue hat), everyone smiling and having fun, kitchen chairs visible,
+warm copper pots in background, stop-motion animation style, handcrafted miniature set,
+warm kitchen lamplight, craft materials texture, dynamic motion blur, 4K, photorealistic,
+child-friendly, Aardman animation style, soft warm glow, joyful atmosphere
+
+GENERATION STEPS:
+1. Copy prompt into Higgsfield
+2. Generate 2-3 variations
+3. Select image with most playful, fun energy (NOT scary!)
+4. Download and save as: scene4_chase_around_table.png
+
+QUALITY CHECKLIST:
+☐ Scene feels playful and fun, not frightening
+☐ All characters visible and engaged
+☐ Table creates good circular composition
+☐ Warm, happy atmosphere
+☐ 9:16 portrait orientation
+
+
+================================================================================
+SCENE 5: WIFE GIVES THEM CHEESE (0:16-0:20, 4 seconds)
+================================================================================
+
+IMAGE PROMPT:
+-------------
+Heartwarming scene of farmer's wife felt puppet holding large wedge of yellow cheese,
+bending down kindly to offer it to three excited grey felt mice puppets, wool puppet,
+felt texture, button eyes, mice standing on hind legs with paws reaching up eagerly,
+tiny accessories visible (red bow, green scarf, blue hat), wife has warm grandmotherly
+smile, cozy farmhouse kitchen with wooden counter, copper pots, red checkered tablecloth,
+fresh baked pie on counter, warm lamplight creating soft glow, stop-motion animation style,
+handcrafted miniature set, craft materials texture, 4K, photorealistic, child-friendly,
+Aardman animation style, heartwarming moment, soft warm lighting
+
+GENERATION STEPS:
+1. Copy prompt into Higgsfield
+2. Generate 2-3 variations
+3. Select most heartwarming image showing connection between characters
+4. Download and save as: scene5_sharing_cheese.png
+
+QUALITY CHECKLIST:
+☐ Clear interaction between wife and mice
+☐ Cheese clearly visible and appetizing
+☐ Characters show joy and connection
+☐ Warm, inviting lighting
+☐ 9:16 portrait orientation
+
+
+================================================================================
+SCENE 6: TOGETHER SHARING (0:20-0:24, 4 seconds)
+================================================================================
+
+IMAGE PROMPT:
+-------------
+Cozy group scene with farmer's wife felt puppet and three grey felt mice puppets sitting
+together at farmhouse kitchen table, sharing cheese and slice of apple pie, wool puppet,
+felt texture, button eyes, red checkered tablecloth, everyone happy and smiling, mice
+sitting on small wooden blocks as chairs, tiny teacups, cheese crumbles on plates, mice
+wearing accessories (red bow, green scarf, blue hat), wife has grandmotherly smile, warm
+kitchen background with fireplace glow, copper pots, wooden shelves with jars, stop-motion
+animation style, handcrafted miniature set, warm cozy lighting, craft materials texture,
+4K, photorealistic, child-friendly, Aardman animation style, soft warm glow, friendship theme
+
+GENERATION STEPS:
+1. Copy prompt into Higgsfield
+2. Generate 2-3 variations
+3. Select image with best "friendship" feeling
+4. Download and save as: scene6_together_friends.png
+
+QUALITY CHECKLIST:
+☐ All four characters visible and happy
+☐ Food sharing clearly depicted
+☐ Cozy, warm atmosphere
+☐ Friendship message clear
+☐ 9:16 portrait orientation
+
+
+================================================================================
+SCENE 7: CTA - COUNT THE MICE (0:24-0:28, 4 seconds)
+================================================================================
+
+IMAGE PROMPT:
+-------------
+Final group portrait of three grey felt mice puppets front and center looking directly
+at camera, wool puppet, felt texture, button eyes, pink ears, happy expressions, each
+wearing distinct accessory (red bow, green scarf, blue hat), sitting side by side, paws
+up waving at viewer, farmer's wife felt puppet standing behind them smiling warmly,
+cozy farmhouse kitchen background slightly blurred, cheese wheel visible, red checkered
+tablecloth, warm kitchen lamplight, stop-motion animation style, handcrafted miniature set,
+craft materials texture, 4K, photorealistic, child-friendly, Aardman animation style,
+soft warm glow, engaging composition for viewer interaction
+
+GENERATION STEPS:
+1. Copy prompt into Higgsfield
+2. Generate 2-3 variations
+3. Select image where all three mice are clearly countable
+4. Download and save as: scene7_cta_count_mice.png
+
+QUALITY CHECKLIST:
+☐ All three mice clearly visible and distinct
+☐ Characters face camera/viewer
+☐ Accessories help distinguish each mouse
+☐ Engaging, friendly composition
+☐ 9:16 portrait orientation
+
+
+================================================================================
+PHASE 2: IMAGE-TO-VIDEO ANIMATION IN HIGGSFIELD AI
+================================================================================
+
+ANIMATION SETTINGS:
+-------------------
+Duration: 4 seconds per scene
+Motion Intensity: MEDIUM (too high looks janky in stop-motion style)
+Frame Rate: 24fps (traditional animation feel)
+Camera Movement: MINIMAL (let character motion be the focus)
+
+---------------------------------------------------------------------------
+ANIMATION WORKFLOW FOR EACH SCENE:
+---------------------------------------------------------------------------
+
+FOR SCENE 1 (MICE PEEKING):
+---------------------------
+1. Upload scene1_mice_peeking.png to Higgsfield Video Generator
+2. Animation Prompt:
+   "Three mice gently peek out further from behind cheese, ears twitch, eyes blink,
+   subtle head bobbing, curious movements, stop-motion animation style, 4 seconds"
+3. Motion Focus: Mice faces and ears
+4. Generate and download as: scene1_mice_peeking.mp4
+
+
+FOR SCENE 2 (MICE RUNNING):
+---------------------------
+1. Upload scene2_mice_running.png to Higgsfield Video Generator
+2. Animation Prompt:
+   "Mice running energetically from left to right, tails bouncing, paws moving,
+   slight motion blur, playful scurrying motion, stop-motion animation style, 4 seconds"
+3. Motion Focus: Full body movement, tails swaying
+4. Generate and download as: scene2_mice_running.mp4
+
+
+FOR SCENE 3 (WIFE SPOTS THEM):
+------------------------------
+1. Upload scene3_wife_spots_mice.png to Higgsfield Video Generator
+2. Animation Prompt:
+   "Wife's head turns slightly, gentle surprised expression, hands gesture softly,
+   mice scurry past in foreground, warm smile forms, stop-motion animation style, 4 seconds"
+3. Motion Focus: Wife's head and hand gestures
+4. Generate and download as: scene3_wife_spots_mice.mp4
+
+
+FOR SCENE 4 (CHASE SCENE):
+--------------------------
+1. Upload scene4_chase_around_table.png to Higgsfield Video Generator
+2. Animation Prompt:
+   "Circular chase motion around table, mice running playfully, wife following with
+   gentle steps, everyone smiling, dynamic movement, stop-motion animation style, 4 seconds"
+3. Motion Focus: Circular motion pattern
+4. Generate and download as: scene4_chase_around_table.mp4
+
+
+FOR SCENE 5 (GIVING CHEESE):
+----------------------------
+1. Upload scene5_sharing_cheese.png to Higgsfield Video Generator
+2. Animation Prompt:
+   "Wife bends down gently extending cheese, mice reach up eagerly with paws, tails
+   wagging, happy anticipation, heartwarming interaction, stop-motion animation style, 4 seconds"
+3. Motion Focus: Giving gesture, mice reaching up
+4. Generate and download as: scene5_sharing_cheese.mp4
+
+
+FOR SCENE 6 (SHARING TOGETHER):
+-------------------------------
+1. Upload scene6_together_friends.png to Higgsfield Video Generator
+2. Animation Prompt:
+   "Characters nibbling cheese and pie, gentle chewing motions, heads bobbing slightly,
+   warm smiles, cozy friendship moment, fireplace flickers in background, stop-motion
+   animation style, 4 seconds"
+3. Motion Focus: Eating motions, subtle interaction
+4. Generate and download as: scene6_together_friends.mp4
+
+
+FOR SCENE 7 (CTA):
+------------------
+1. Upload scene7_cta_count_mice.png to Higgsfield Video Generator
+2. Animation Prompt:
+   "Three mice waving paws at camera, heads tilting slightly, wife waving behind them,
+   all looking directly at viewer, friendly engaging motion, stop-motion animation style, 4 seconds"
+3. Motion Focus: Waving gesture, direct camera engagement
+4. Generate and download as: scene7_cta_count_mice.mp4
+
+
+================================================================================
+PHASE 3: FILE ORGANIZATION
+================================================================================
+
+CREATE FOLDER STRUCTURE:
+------------------------
+three_blind_mice/
+├── images/                    (all PNG files from image generation)
+├── videos/                    (all MP4 files from animation)
+├── audio_v2/                  (Suno song + Edge-TTS CTA)
+└── final_export/              (CapCut final video)
+
+MOVE FILES:
+-----------
+1. Move all PNG images to images/ folder
+2. Move all MP4 videos to videos/ folder
+3. Keep folder organized for easy CapCut import
+
+
+================================================================================
+PHASE 4: QUALITY CHECK BEFORE EDITING
+================================================================================
+
+VIDEO QUALITY CHECKLIST:
+------------------------
+☐ All 7 scene videos are 4 seconds long
+☐ All videos are 9:16 portrait orientation
+☐ Animation looks smooth, not too fast or jerky
+☐ Stop-motion wool/felt texture is visible
+☐ Characters are clearly visible in each scene
+☐ Lighting is warm and consistent across scenes
+☐ No scary or frightening elements present
+☐ All videos are MP4 format
+
+IF ANY VIDEO NEEDS REGENERATION:
+---------------------------------
+1. Go back to specific scene in Higgsfield
+2. Adjust animation prompt (reduce motion intensity if too fast)
+3. Regenerate image or video
+4. Replace file in videos/ folder
+
+
+================================================================================
+TROUBLESHOOTING COMMON ISSUES
+================================================================================
+
+PROBLEM: Images don't look like stop-motion/felt texture
+SOLUTION: Add more emphasis on "wool puppet, felt texture, craft materials"
+          in prompt. Try "visible stitching, handmade craft quality"
+
+PROBLEM: Mice look scary instead of cute
+SOLUTION: Add "adorable, friendly, button eyes, cute, child-friendly" to prompt.
+          Emphasize "happy expressions, playful"
+
+PROBLEM: Animation is too fast/jerky
+SOLUTION: Use MEDIUM motion intensity instead of HIGH. Add "gentle motion,
+          smooth stop-motion style" to animation prompt
+
+PROBLEM: Videos aren't 9:16 portrait
+SOLUTION: Always select 9:16 PORTRAIT in Higgsfield settings BEFORE generating.
+          If video is wrong ratio, regenerate with correct settings
+
+PROBLEM: Wife looks threatening
+SOLUTION: Emphasize "kind, grandmotherly, gentle smile, friendly, warm" in prompt.
+          Add "playful, fun, not scary" to generation
+
+
+================================================================================
+QUICK REFERENCE: GENERATION CHECKLIST
+================================================================================
+
+BEFORE YOU START:
+☐ Higgsfield account logged in
+☐ Aspect ratio set to 9:16 PORTRAIT
+☐ Model selected (Nano Banana Pro or Seedream 4.5)
+☐ Folder structure created
+
+IMAGE GENERATION (7 scenes):
+☐ Scene 1: Mice Peeking - DONE
+☐ Scene 2: Mice Running - DONE
+☐ Scene 3: Wife Spots Them - DONE
+☐ Scene 4: Chase Scene - DONE
+☐ Scene 5: Giving Cheese - DONE
+☐ Scene 6: Sharing Together - DONE
+☐ Scene 7: CTA Count - DONE
+
+VIDEO ANIMATION (7 scenes):
+☐ Scene 1: 4s animation - DONE
+☐ Scene 2: 4s animation - DONE
+☐ Scene 3: 4s animation - DONE
+☐ Scene 4: 4s animation - DONE
+☐ Scene 5: 4s animation - DONE
+☐ Scene 6: 4s animation - DONE
+☐ Scene 7: 4s animation - DONE
+
+FINAL CHECKS:
+☐ All videos are 9:16 portrait
+☐ All videos are 4 seconds
+☐ Content is child-friendly and fun
+☐ Files organized in folders
+☐ Ready for audio generation (see SUNO_SONG_GUIDE.txt)
+
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Complete all 7 scene images and animations following this guide
+2. Organize files into proper folders
+3. Proceed to SUNO_SONG_GUIDE.txt for audio generation
+4. Finally, use FINAL_EDITING_GUIDE.txt for CapCut assembly
+
+ESTIMATED TIME:
+- Image Generation: 30-45 minutes (7 scenes)
+- Animation Generation: 45-60 minutes (7 scenes)
+- Total: 1.5-2 hours for visual production
+
+================================================================================
+END OF GUIDE
+================================================================================

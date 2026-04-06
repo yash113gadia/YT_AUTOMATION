@@ -1,0 +1,214 @@
+================================================================================
+LITTLE BO PEEP - YOUR COMPLETE STEP-BY-STEP GUIDE
+Higgsfield AI Visual Generation Workflow
+================================================================================
+
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open Higgsfield AI in your browser and log in
+2. Folder ready:
+   little_bo_peep/
+   ├── audio/
+   ├── audio_v2/
+   └── little_bo_peep_clips/
+
+VISUAL STYLE:
+- Rolling pastoral meadows with wildflowers
+- Wool/felt stop-motion puppet characters
+- Color palette: Pastel greens, lavender wildflowers, white sheep, soft pink sunset
+- Lighting: Soft golden afternoon light, dreamy pastoral glow
+- Aardman animation style, button eyes, handcrafted
+
+
+================================================================================
+PART 1: GENERATING IMAGES
+================================================================================
+
+SETTINGS: Aspect Ratio 9:16 | Model: Nano Banana Pro / Seedream 4.5 | Quality: High
+
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable girl puppet made of wool and felt, wearing a pink felt dress with a
+felt bonnet tied with ribbon, big worried button eyes, holding a handcrafted
+felt shepherd's crook, standing in a beautiful rolling green felt meadow with
+lavender wildflowers, looking around searching, soft golden afternoon light,
+handcrafted miniature pastoral countryside set, stop-motion animation style,
+warm cozy lighting, craft materials texture, wool and felt textures, 4K,
+Aardman animation style, child-friendly, worried but adorable expression
+
+SAVE AS: scene_01_hook.png
+
+
+-------------------------------------------------------------------------------
+SCENE 2: SEARCHING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable girl puppet in pink felt dress and bonnet with button eyes, holding
+felt shepherd's crook, walking through a handcrafted miniature meadow searching,
+parting tall felt grass and flowers, peering behind felt bushes, worried
+expression, rolling green hills stretching into the distance, soft golden
+afternoon light, lavender wildflowers, stop-motion animation style, warm
+cozy lighting, craft materials texture, handcrafted miniature set, wool and
+felt textures, 4K, Aardman animation style, child-friendly, searching
+
+SAVE AS: scene_02_searching.png
+
+
+-------------------------------------------------------------------------------
+SCENE 3: LOST
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Wide shot of beautiful empty rolling green wool and felt hills with lavender wildflowers,
+no sheep visible anywhere, handcrafted miniature pastoral landscape, a tiny
+figure of girl puppet in pink dress visible on one hill looking around sadly,
+vast empty beautiful countryside, soft golden afternoon light, cotton clouds
+in pastel sky, stop-motion animation style, warm dreamy lighting, craft
+materials texture, handcrafted miniature set, 4K, Aardman animation style,
+child-friendly, peaceful but lonely
+
+SAVE AS: scene_03_lost.png
+
+
+-------------------------------------------------------------------------------
+SCENE 4: WAITING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable girl puppet in pink felt dress and bonnet sitting under a handcrafted
+felt tree with green wool leaves, button eyes looking hopeful, shepherd's crook
+beside her, resting her chin on her hands, sitting on soft green felt grass
+with daisies, golden afternoon sunlight filtering through the felt leaves,
+patient waiting pose, stop-motion animation style, warm golden dappled
+lighting, craft materials texture, handcrafted miniature set, wool and felt
+textures, 4K, Aardman animation style, child-friendly, patient and hopeful
+
+SAVE AS: scene_04_waiting.png
+
+
+-------------------------------------------------------------------------------
+SCENE 5: COMING_HOME
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Three adorable white fluffy wool sheep puppets with button eyes appearing over
+the crest of a green felt hill, walking in a little line, tails wagging, happy
+expressions, soft golden sunset light behind them creating a warm silhouette
+glow, lavender wildflowers on the hillside, girl puppet in pink dress visible
+in the distance below looking excited, stop-motion animation style, warm
+golden sunset lighting, craft materials texture, handcrafted miniature set,
+4K, Aardman animation style, child-friendly, triumphant return, heartwarming
+
+SAVE AS: scene_05_coming_home.png
+
+
+-------------------------------------------------------------------------------
+SCENE 6: REUNION
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Heartwarming scene of adorable girl puppet in pink felt dress hugging three
+white fluffy wool sheep puppets, all with button eyes, everyone happy and
+relieved, tails wagging, soft golden sunset meadow with lavender wildflowers,
+warm golden light bathing the scene, felt daisies, rolling green hills,
+pure joy and love, stop-motion animation style, warm cozy golden hour
+lighting, craft materials texture, handcrafted miniature set, wool and felt
+textures, 4K, Aardman animation style, child-friendly, joyful reunion
+
+SAVE AS: scene_06_reunion.png
+
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable girl puppet in pink felt dress with three white wool sheep puppets,
+all with button eyes, looking directly at camera with big smiles, waving at
+the viewer, sitting together in golden sunset meadow with lavender wildflowers,
+shepherd's crook visible, warm happy atmosphere, stop-motion animation style,
+warm cozy lighting, craft materials texture, handcrafted miniature set, 4K,
+Aardman animation style, child-friendly, inviting, direct eye contact
+
+SAVE AS: scene_07_cta.png
+
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SCENE 1: Girl puppet looks around worried, head turning side to side, bonnet ribbon flutters, shepherd's crook shifts, stop-motion jerky searching movement
+SAVE AS: little_bo_peep_clips/scene_01_hook.mp4
+
+SCENE 2: Girl puppet parts grass, peers behind bush, takes small searching steps, worried expression deepens, stop-motion frame-by-frame walking
+SAVE AS: little_bo_peep_clips/scene_02_searching.mp4
+
+SCENE 3: Wide landscape, gentle breeze moves felt grass and flowers, tiny figure on hill turns slowly, cotton clouds drift, peaceful stop-motion atmosphere
+SAVE AS: little_bo_peep_clips/scene_03_lost.mp4
+
+SCENE 4: Girl puppet sighs, chin resting on hands, subtle hopeful glance toward the hills, felt leaves rustle gently, patient stop-motion waiting
+SAVE AS: little_bo_peep_clips/scene_04_waiting.mp4
+
+SCENE 5: Sheep puppets appear over hill one by one, bouncing walk, tails wagging, sunset light glows, triumphant stop-motion reveal
+SAVE AS: little_bo_peep_clips/scene_05_coming_home.mp4
+
+SCENE 6: Girl puppet hugs sheep, sheep nuzzle close, tails wag, everyone bounces with joy, golden light warm, heartwarming stop-motion reunion
+SAVE AS: little_bo_peep_clips/scene_06_reunion.mp4
+
+SCENE 7: All wave at camera, sheep bounce, girl gestures invitingly, bonnet ribbon sways, cheerful stop-motion waving
+SAVE AS: little_bo_peep_clips/scene_07_cta.mp4
+
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+[ ] All 7 images and videos generated
+[ ] Bo Peep consistent: pink dress, bonnet, button eyes
+[ ] 3 white sheep consistent across scenes
+[ ] Pastoral meadow with lavender wildflowers throughout
+[ ] Warm golden afternoon/sunset lighting
+[ ] Stop-motion style movements
+[ ] Each clip 4-6 seconds, 9:16 format
+
+
+================================================================================
+TROUBLESHOOTING TIPS
+================================================================================
+
+PROBLEM: Sheep don't look fluffy enough → Add "extremely fluffy white wool texture"
+PROBLEM: Bo Peep doesn't look consistent → Always include "pink felt dress, bonnet, button eyes, shepherd's crook"
+PROBLEM: Meadow looks flat → Add "rolling hills, depth, layers of green"
+PROBLEM: Not pastoral enough → Add "English countryside, pastoral, idyllic, wildflowers, rolling hills"
+
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS
+================================================================================
+
+SCENE 1 (HOOK): Adorable girl puppet made of wool and felt, wearing a pink felt dress with a felt bonnet tied with ribbon, big worried button eyes, holding a handcrafted felt shepherd's crook, standing in a beautiful rolling green felt meadow with lavender wildflowers, looking around searching, soft golden afternoon light, handcrafted miniature pastoral countryside set, stop-motion animation style, warm cozy lighting, craft materials texture, wool and felt textures, 4K, Aardman animation style, child-friendly, worried but adorable expression
+
+SCENE 2 (SEARCHING): Adorable girl puppet in pink felt dress and bonnet with button eyes, holding felt shepherd's crook, walking through a handcrafted miniature meadow searching, parting tall felt grass and flowers, peering behind felt bushes, worried expression, rolling green hills stretching into the distance, soft golden afternoon light, lavender wildflowers, stop-motion animation style, warm cozy lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, searching
+
+SCENE 3 (LOST): Wide shot of beautiful empty rolling green wool and felt hills with lavender wildflowers, no sheep visible anywhere, handcrafted miniature pastoral landscape, a tiny figure of girl puppet in pink dress visible on one hill looking around sadly, vast empty beautiful countryside, soft golden afternoon light, cotton clouds in pastel sky, stop-motion animation style, warm dreamy lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, peaceful but lonely
+
+SCENE 4 (WAITING): Adorable girl puppet in pink felt dress and bonnet sitting under a handcrafted felt tree with green wool leaves, button eyes looking hopeful, shepherd's crook beside her, resting her chin on her hands, sitting on soft green felt grass with daisies, golden afternoon sunlight filtering through the felt leaves, patient waiting pose, stop-motion animation style, warm golden dappled lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, patient and hopeful
+
+SCENE 5 (COMING_HOME): Three adorable white fluffy wool sheep puppets with button eyes appearing over the crest of a green felt hill, walking in a little line, tails wagging, happy expressions, soft golden sunset light behind them creating a warm silhouette glow, lavender wildflowers on the hillside, girl puppet in pink dress visible in the distance below looking excited, stop-motion animation style, warm golden sunset lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, triumphant return, heartwarming
+
+SCENE 6 (REUNION): Heartwarming scene of adorable girl puppet in pink felt dress hugging three white fluffy wool sheep puppets, all with button eyes, everyone happy and relieved, tails wagging, soft golden sunset meadow with lavender wildflowers, warm golden light bathing the scene, felt daisies, rolling green hills, pure joy and love, stop-motion animation style, warm cozy golden hour lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, joyful reunion
+
+SCENE 7 (CTA): Adorable girl puppet in pink felt dress with three white wool sheep puppets, all with button eyes, looking directly at camera with big smiles, waving at the viewer, sitting together in golden sunset meadow with lavender wildflowers, shepherd's crook visible, warm happy atmosphere, stop-motion animation style, warm cozy lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, inviting, direct eye contact

@@ -1,0 +1,365 @@
+================================================================================
+EK CHIDIYA KE BACCHE CHAR - YOUR COMPLETE STEP-BY-STEP GUIDE
+(One Bird Had Four Babies - Home Is The Best)
+================================================================================
+
+Traditional Hindi poem - PUBLIC DOMAIN (no copyright)
+Theme: Four baby birds explore the world and realize home is the dearest
+Moral: No matter where you go, home and family are the best
+Visual Style: Indian folk art / wool felt stop-motion with travel adventure
+
+Total scenes to create: 8
+Estimated time: 40-70 minutes
+
+================================================================================
+LYRICS (Hindi + English Translation)
+================================================================================
+
+एक चिड़िया के बच्चे चार,         Ek chidiya ke bacche char,
+(One bird had four babies)
+
+घर से निकले पंख पसार।           Ghar se nikle pankh pasaar.
+(They left home spreading their wings)
+
+पूरब से पश्चिम को जाएँ,          Poorab se paschim ko jaayein,
+(From east to west they go)
+
+उत्तर से दक्षिण को आएँ।          Uttar se dakshin ko aayein.
+(From north to south they come)
+
+घूम-घाम जब घर को आएँ,          Ghoom-ghaam jab ghar ko aayein,
+(When they return home after roaming)
+
+मम्मी को एक बात सुनाएँ।         Mummy ko ek baat sunaayein.
+(They tell mummy one thing)
+
+देख लिया हमने जग सारा,          Dekh liya humne jag saara,
+(We've seen the whole world)
+
+अपना घर है सबसे प्यारा।         Apna ghar hai sabse pyaara.
+(Our home is the dearest of all)
+
+================================================================================
+PART 1: GENERATING IMAGES (Do all 8 scenes first)
+================================================================================
+
+SETTINGS:
+- Aspect Ratio: 9:16 (Portrait/Vertical) - CRITICAL FOR SHORTS
+- Model: Nano Banana Pro OR Seedream 4.5
+- Quality: High/Best
+
+VISUAL STYLE KEYWORDS (add to every prompt):
+wool puppet, felt texture, stop-motion animation style, handcrafted, Indian folk art colors, warm tones, child-friendly, 4K
+
+COLOR-CODING THE FOUR BABIES:
+- Baby 1: RED cap
+- Baby 2: BLUE bow
+- Baby 3: YELLOW scarf
+- Baby 4: GREEN hat
+(Keep these consistent across ALL scenes!)
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK - "Ek chidiya ke bacche char"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Adorable mother bird felt puppet made of colorful wool with warm brown feathers, sitting in a cozy nest made of felt twigs and fabric flowers on a mango tree branch, four tiny cute baby bird felt puppets with open beaks peeking out of the nest wearing tiny colored accessories red blue yellow green, miniature Indian village home backdrop with tiled roof and tulsi plant, stop-motion animation style, warm golden morning lighting, handcrafted wool felt textures, 4K, child-friendly, loving family morning scene
+
+WHAT TO LOOK FOR:
+- Mother bird (warm, caring expression)
+- FOUR baby birds clearly visible in nest
+- Each baby has a different color accessory
+- Indian home setting (village house, tulsi plant)
+- Warm, cozy morning feeling
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_01_hook.png
+
+-------------------------------------------------------------------------------
+SCENE 2: LEAVING HOME - "Ghar se nikle pankh pasaar"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Four tiny baby bird felt puppets spreading their wings wide and flying out of a cozy felt nest for the first time, mother bird watching with pride and slight worry from the nest, miniature Indian village home below with tiny courtyard, dramatic wide sky with cotton wool clouds, stop-motion animation style, bright adventurous morning lighting, handcrafted textures, 4K, child-friendly, exciting first flight moment, birds wearing tiny red blue yellow green accessories
+
+WHAT TO LOOK FOR:
+- Four babies flying OUT of nest (wings spread!)
+- Mother watching from the nest (proud but worried)
+- Sense of adventure and excitement
+- Wide open sky above
+- Indian home below getting smaller
+- This is the ADVENTURE BEGINS moment
+
+SAVE AS: scene_02_leaving.png
+
+-------------------------------------------------------------------------------
+SCENE 3: EAST - "Poorab se..."
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Four baby bird felt puppets flying together over a miniature Indian sunrise landscape, tiny felt Taj Mahal and rice paddies below, golden orange sunrise sky with cotton clouds, birds looking amazed with wide eyes, wearing tiny red blue yellow green accessories, lush green felt fields and tiny river, stop-motion animation style, warm golden sunrise lighting, handcrafted textures, 4K, child-friendly, awe and wonder at the eastern beauty
+
+WHAT TO LOOK FOR:
+- Four baby birds flying together
+- SUNRISE (east!) - golden orange sky
+- Indian eastern landmarks below (Taj Mahal, rice paddies)
+- Birds looking amazed/excited
+- Beautiful, awe-inspiring landscape
+- Warm sunrise colors
+
+SAVE AS: scene_03_east.png
+
+-------------------------------------------------------------------------------
+SCENE 4: WEST - "...Paschim ko jaayein"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Four baby bird felt puppets flying together over a miniature Indian sunset ocean coastline, tiny felt boats on Arabian sea, coconut palm trees on beach, dramatic orange purple sunset sky, birds silhouetted against the sunset, wearing tiny red blue yellow green accessories, stop-motion animation style, warm dramatic sunset lighting, handcrafted textures, 4K, child-friendly, breathtaking western sunset adventure
+
+WHAT TO LOOK FOR:
+- Four birds flying over ocean/coast
+- SUNSET (west!) - orange and purple sky
+- Coastal Indian landscape (beaches, palm trees, boats)
+- Dramatic, beautiful sunset
+- Birds silhouetted or visible against sky
+- Sense of wonder at different landscape
+
+SAVE AS: scene_04_west.png
+
+-------------------------------------------------------------------------------
+SCENE 5: NORTH TO SOUTH - "Uttar se dakshin ko aayein"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Split-scene showing four baby bird felt puppets flying over two contrasting Indian landscapes, top half shows miniature snowy Himalayan mountains with felt pine trees and snow, bottom half shows tropical South Indian temple with felt coconut palms and colorful flowers, birds flying from mountains toward tropics, wearing tiny red blue yellow green accessories, stop-motion animation style, magical lighting showing both climates, handcrafted textures, 4K, child-friendly, incredible diversity of India
+
+WHAT TO LOOK FOR:
+- Contrasting landscapes: snowy mountains AND tropical south
+- Birds traveling between the two
+- NORTH = Himalayas, snow, pine trees
+- SOUTH = temples, palm trees, tropical flowers
+- Shows the diversity/vastness of the world
+- Visual journey from cold to warm
+
+SAVE AS: scene_05_north_south.png
+
+-------------------------------------------------------------------------------
+SCENE 6: COMING HOME - "Ghoom-ghaam jab ghar ko aayein"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Four tired but happy baby bird felt puppets flying back toward their cozy felt nest on a mango tree, miniature Indian village home visible below with warm glowing windows and smoke from kitchen, evening golden hour lighting, birds looking relieved and excited to see home, wearing tiny red blue yellow green accessories, mother bird visible in nest waving, stop-motion animation style, warm homecoming golden lighting, handcrafted textures, 4K, child-friendly, emotional return home
+
+WHAT TO LOOK FOR:
+- Birds flying BACK toward the nest
+- Indian home with warm glowing windows
+- Evening/golden hour light (they've been traveling all day)
+- Birds look happy to return
+- Mother visible in the nest waiting
+- Warm homecoming feeling
+- Kitchen smoke = home comfort
+
+SAVE AS: scene_06_coming_home.png
+
+-------------------------------------------------------------------------------
+SCENE 7: HOME IS BEST - "Apna ghar hai sabse pyaara"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Heartwarming emotional scene of four baby bird felt puppets snuggled together with mother bird felt puppet in their cozy nest, all hugging, warm fairy lights on the mango tree branch, miniature Indian village at peaceful night below with tiny lit windows and moon, the nest feels like the safest warmest place in the world, stop-motion animation style, warm soft golden nest lighting against blue night sky, handcrafted textures, 4K, child-friendly, the most heartwarming scene, home is where the heart is
+
+WHAT TO LOOK FOR:
+- ALL FIVE birds cuddled together in nest
+- Group hug / snuggle moment
+- Nest looks cozy, warm, safe
+- Night sky with moon and stars
+- Village at peace below
+- THIS IS THE EMOTIONAL CLIMAX
+- Should make you feel "aww, home really is the best"
+
+THIS IS THE MOST IMPORTANT SCENE - MAKE IT FEEL WARM AND LOVING!
+GENERATE 3-4 VERSIONS, PICK THE MOST HEARTWARMING ONE
+
+SAVE AS: scene_07_home_best.png
+
+-------------------------------------------------------------------------------
+SCENE 8: CTA / ENDING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Joyful scene with mother bird felt puppet and four baby bird felt puppets all looking at camera from their cozy nest, smiling and waving tiny wings, a tiny felt heart above the nest, miniature Indian village morning scene with sunshine, mango tree with felt flowers blooming, all characters made of colorful wool felt, stop-motion animation style, warm bright morning lighting, handcrafted aesthetic, 4K, happy new day ending, child-friendly
+
+WHAT TO LOOK FOR:
+- All five birds looking at camera
+- Little heart above the nest
+- Morning = new day after their adventure
+- Happy, complete, satisfied feeling
+- Bright and inviting
+
+SAVE AS: scene_08_cta.png
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+Use Higgsfield Image-to-Video for each image.
+
+SETTINGS:
+- Duration: 4-6 seconds per clip
+- Keep movements SUBTLE and JERKY for stop-motion feel
+
+-------------------------------------------------------------------------------
+SCENE 1 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_01_hook.png
+
+MOTION PROMPT:
+Mother bird puppet looks lovingly at four baby birds, babies chirp and wiggle in nest, gentle tree branch sway, leaves rustle, warm stop-motion morning movement
+
+SAVE AS: scene_01_hook.mp4
+
+-------------------------------------------------------------------------------
+SCENE 2 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_02_leaving.png
+
+MOTION PROMPT:
+Four baby bird puppets flap wings and lift off from nest one by one, mother watches and waves, dramatic upward flight movement, stop-motion takeoff, exciting departure
+
+SAVE AS: scene_02_leaving.mp4
+
+-------------------------------------------------------------------------------
+SCENE 3 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_03_east.png
+
+MOTION PROMPT:
+Four baby birds fly across sunrise sky, sun glows brighter, birds look down in amazement, gentle flying stop-motion movement, golden light grows
+
+SAVE AS: scene_03_east.mp4
+
+-------------------------------------------------------------------------------
+SCENE 4 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_04_west.png
+
+MOTION PROMPT:
+Four baby birds glide over ocean toward sunset, waves ripple gently below, palm trees sway, dramatic sunset colors shift, peaceful flying stop-motion movement
+
+SAVE AS: scene_04_west.mp4
+
+-------------------------------------------------------------------------------
+SCENE 5 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_05_north_south.png
+
+MOTION PROMPT:
+Four baby birds fly from snowy mountains down toward tropical landscape, snow falls gently above while flowers bloom below, journey stop-motion movement, magical transition
+
+SAVE AS: scene_05_north_south.mp4
+
+-------------------------------------------------------------------------------
+SCENE 6 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_06_coming_home.png
+
+MOTION PROMPT:
+Four baby birds descend toward their nest, wings gently folding, mother bird waves from nest excitedly, warm light from house windows flickers, emotional homecoming stop-motion movement
+
+SAVE AS: scene_06_coming_home.mp4
+
+-------------------------------------------------------------------------------
+SCENE 7 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_07_home_best.png
+
+MOTION PROMPT:
+All five birds cuddle closer together in nest, gentle nuzzling, fairy lights twinkle, moon glows softly, warmest most loving stop-motion moment, peaceful breathing
+
+SAVE AS: scene_07_home_best.mp4
+
+-------------------------------------------------------------------------------
+SCENE 8 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_08_cta.png
+
+MOTION PROMPT:
+All birds look toward camera and wave tiny wings, felt heart bounces gently above nest, morning sunlight sparkles, cheerful stop-motion ending movement
+
+SAVE AS: scene_08_cta.mp4
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+Before you finish, check each video clip:
+
+[ ] All 8 video clips downloaded?
+[ ] All clips are vertical (9:16)?
+[ ] Mother bird looks consistent across scenes 1, 2, 6, 7, 8?
+[ ] Four baby birds each have their color (red, blue, yellow, green)?
+[ ] Baby birds recognizable throughout the journey?
+[ ] Travel scenes show real variety:
+    [ ] Scene 3: Sunrise/east (Taj Mahal, rice fields)
+    [ ] Scene 4: Sunset/west (ocean, palm trees, boats)
+    [ ] Scene 5: North mountains + South tropics
+[ ] Emotional arc works:
+    [ ] Scenes 1-2: Warm start + exciting departure
+    [ ] Scenes 3-5: Adventure and wonder
+    [ ] Scenes 6-7: Emotional homecoming
+    [ ] Scene 8: Happy ending
+[ ] Stop-motion wool/felt style maintained?
+[ ] Lighting shifts match the journey (morning > sunset > night > morning)?
+
+================================================================================
+PART 4: ORGANIZE YOUR FILES
+================================================================================
+
+clips/
+├── scene_01_hook.mp4
+├── scene_02_leaving.mp4
+├── scene_03_east.mp4
+├── scene_04_west.mp4
+├── scene_05_north_south.mp4
+├── scene_06_coming_home.mp4
+├── scene_07_home_best.mp4
+└── scene_08_cta.mp4
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS
+================================================================================
+
+SCENE 1: Adorable mother bird felt puppet made of colorful wool with warm brown feathers, sitting in a cozy nest made of felt twigs and fabric flowers on a mango tree branch, four tiny cute baby bird felt puppets with open beaks peeking out of the nest wearing tiny colored accessories red blue yellow green, miniature Indian village home backdrop with tiled roof and tulsi plant, stop-motion animation style, warm golden morning lighting, handcrafted wool felt textures, 4K, child-friendly, loving family morning scene
+
+SCENE 2: Four tiny baby bird felt puppets spreading their wings wide and flying out of a cozy felt nest for the first time, mother bird watching with pride and slight worry from the nest, miniature Indian village home below with tiny courtyard, dramatic wide sky with cotton wool clouds, stop-motion animation style, bright adventurous morning lighting, handcrafted textures, 4K, child-friendly, exciting first flight moment, birds wearing tiny red blue yellow green accessories
+
+SCENE 3: Four baby bird felt puppets flying together over a miniature Indian sunrise landscape, tiny felt Taj Mahal and rice paddies below, golden orange sunrise sky with cotton clouds, birds looking amazed with wide eyes, wearing tiny red blue yellow green accessories, lush green felt fields and tiny river, stop-motion animation style, warm golden sunrise lighting, handcrafted textures, 4K, child-friendly, awe and wonder at the eastern beauty
+
+SCENE 4: Four baby bird felt puppets flying together over a miniature Indian sunset ocean coastline, tiny felt boats on Arabian sea, coconut palm trees on beach, dramatic orange purple sunset sky, birds silhouetted against the sunset, wearing tiny red blue yellow green accessories, stop-motion animation style, warm dramatic sunset lighting, handcrafted textures, 4K, child-friendly, breathtaking western sunset adventure
+
+SCENE 5: Split-scene showing four baby bird felt puppets flying over two contrasting Indian landscapes, top half shows miniature snowy Himalayan mountains with felt pine trees and snow, bottom half shows tropical South Indian temple with felt coconut palms and colorful flowers, birds flying from mountains toward tropics, wearing tiny red blue yellow green accessories, stop-motion animation style, magical lighting showing both climates, handcrafted textures, 4K, child-friendly, incredible diversity of India
+
+SCENE 6: Four tired but happy baby bird felt puppets flying back toward their cozy felt nest on a mango tree, miniature Indian village home visible below with warm glowing windows and smoke from kitchen, evening golden hour lighting, birds looking relieved and excited to see home, wearing tiny red blue yellow green accessories, mother bird visible in nest waving, stop-motion animation style, warm homecoming golden lighting, handcrafted textures, 4K, child-friendly, emotional return home
+
+SCENE 7: Heartwarming emotional scene of four baby bird felt puppets snuggled together with mother bird felt puppet in their cozy nest, all hugging, warm fairy lights on the mango tree branch, miniature Indian village at peaceful night below with tiny lit windows and moon, the nest feels like the safest warmest place in the world, stop-motion animation style, warm soft golden nest lighting against blue night sky, handcrafted textures, 4K, child-friendly, the most heartwarming scene, home is where the heart is
+
+SCENE 8: Joyful scene with mother bird felt puppet and four baby bird felt puppets all looking at camera from their cozy nest, smiling and waving tiny wings, a tiny felt heart above the nest, miniature Indian village morning scene with sunshine, mango tree with felt flowers blooming, all characters made of colorful wool felt, stop-motion animation style, warm bright morning lighting, handcrafted aesthetic, 4K, happy new day ending, child-friendly
+
+================================================================================
+ALL ANIMATION PROMPTS
+================================================================================
+
+SCENE 1: Mother bird puppet looks lovingly at four baby birds, babies chirp and wiggle in nest, gentle tree branch sway, leaves rustle, warm stop-motion morning movement
+SCENE 2: Four baby bird puppets flap wings and lift off from nest one by one, mother watches and waves, dramatic upward flight movement, stop-motion takeoff, exciting departure
+SCENE 3: Four baby birds fly across sunrise sky, sun glows brighter, birds look down in amazement, gentle flying stop-motion movement, golden light grows
+SCENE 4: Four baby birds glide over ocean toward sunset, waves ripple gently below, palm trees sway, dramatic sunset colors shift, peaceful flying stop-motion movement
+SCENE 5: Four baby birds fly from snowy mountains down toward tropical landscape, snow falls gently above while flowers bloom below, journey stop-motion movement, magical transition
+SCENE 6: Four baby birds descend toward their nest, wings gently folding, mother bird waves from nest excitedly, warm light from house windows flickers, emotional homecoming stop-motion movement
+SCENE 7: All five birds cuddle closer together in nest, gentle nuzzling, fairy lights twinkle, moon glows softly, warmest most loving stop-motion moment, peaceful breathing
+SCENE 8: All birds look toward camera and wave tiny wings, felt heart bounces gently above nest, morning sunlight sparkles, cheerful stop-motion ending movement
+
+================================================================================
+         THIS POEM HAS THE BEST EMOTIONAL ARC - HOME IS THE BEST!
+================================================================================
+
+When you're done, just say "clips are ready" and we'll continue to editing!

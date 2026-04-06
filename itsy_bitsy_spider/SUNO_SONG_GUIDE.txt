@@ -1,0 +1,72 @@
+================================================================================
+ITSY BITSY SPIDER - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+Target duration: ~23-24 seconds | CTA voiceover: ~4 seconds
+
+
+================================================================================
+STEP 1: GO TO SUNO AI → suno.com → Log in → Create
+================================================================================
+
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD
+-------------------------------------------------------------------------------
+"A cheerful determined children's nursery rhyme singing 'The itsy bitsy spider
+climbed up the water spout' with finger-play energy, acoustic guitar, rain
+sounds, then sunshine, 23 seconds, child-friendly, perseverance theme"
+
+OPTION B: CUSTOM LYRICS METHOD
+-------------------------------------------------------------------------------
+
+[Verse]
+The itsy bitsy spider climbed up the water spout
+Down came the rain and washed the spider out
+Out came the sun and dried up all the rain
+And the itsy bitsy spider climbed up the spout again
+
+[Outro]
+Never give up, try and try
+Reach for the top, reach for the sky
+
+STYLE DESCRIPTION:
+Cheerful determined children's nursery rhyme, warm encouraging female vocal,
+acoustic guitar, gentle rain percussion, xylophone sunshine moment, 100 BPM,
+major key, child-friendly, weather journey from rain to sunshine
+
+
+================================================================================
+STEP 3: STYLE VARIATIONS
+================================================================================
+
+1. COZY BEDTIME: "Gentle lullaby with rain sounds, music box, warm sleepy, 80 BPM"
+2. PLAYFUL FINGER-PLAY: "Bouncy action song, hand claps, finger snaps, energetic, 110 BPM"
+3. ACOUSTIC FOLK: "Folk guitar with rain stick percussion, warm voice, 95 BPM"
+4. ORCHESTRAL: "Dramatic weather orchestra, rain strings to sunshine brass, 90 BPM"
+5. STOP-MOTION STYLE: "Quirky plucked strings, rain xylophone, sunshine pizzicato, 100 BPM"
+
+
+================================================================================
+STEP 4-6: TIPS, DOWNLOAD, CTA
+================================================================================
+
+- The weather change (rain → sun) should be audible in the music
+- Save to: audio_v2/itsy_bitsy_spider_sung_version.mp3
+
+CTA VOICEOVER:
+edge-tts --voice "en-US-AnaNeural" --text "Do YOU never give up? Tell us below!" --write-media "audio_v2/cta_ana.mp3" --rate "+10%"
+
+
+================================================================================
+EXAMPLE SUNO PROMPTS
+================================================================================
+
+EXAMPLE 1: "Cheerful children's nursery rhyme, 'Itsy Bitsy Spider', acoustic guitar, rain sounds then sunshine, warm determined voice, 23 seconds"
+
+EXAMPLE 2: "Stop-motion animation nursery rhyme, plucked strings, weather percussion, 'The itsy bitsy spider', perseverance theme, 24 seconds"
+
+EXAMPLE 3: "Finger-play action nursery rhyme, bouncy rhythm, clapping, 'itsy bitsy spider climbed up', cheerful and brave, 23 seconds"

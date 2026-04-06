@@ -1,0 +1,165 @@
+================================================================================
+MACHLI JAL KI RANI HAI - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+STEP 1: GO TO SUNO AI
+================================================================================
+
+1. Open https://suno.com in your browser
+2. Sign up for a free account (you get 50 free credits/day)
+3. Click "Create" to start a new song
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD (Recommended)
+-------------------------------------
+In the prompt box, type:
+
+A sweet, gentle Hindi children's nursery rhyme singing "Machli Jal Ki Rani Hai" in a warm Indian female voice, soft sitar and tabla accents, gentle flute, lullaby style, innocent and pure, suitable for toddlers, traditional Indian melody
+
+Then click "Create" and let Suno generate it.
+
+
+OPTION B: CUSTOM LYRICS METHOD
+-------------------------------------
+1. Toggle ON "Custom" mode
+2. In the LYRICS box, paste:
+
+[Verse 1]
+Machli jal ki rani hai
+Jeevan uska paani hai
+
+[Verse 2]
+Haath lagao dar jaayegi
+Baahar nikalo mar jaayegi
+
+[Outro]
+Machli jal ki rani hai
+Jeevan uska paani hai
+
+3. In the STYLE box, type:
+
+Hindi children's nursery rhyme, warm Indian female vocal, soft and gentle, acoustic lullaby, sitar, soft tabla, bansuri flute, innocent, sweet, traditional Indian melody, suitable for kids age 3-6
+
+4. Click "Create"
+
+================================================================================
+STEP 3: STYLE VARIATIONS TO TRY
+================================================================================
+
+COZY BEDTIME VERSION:
+Soft Hindi lullaby, gentle Indian female voice, gentle sitar melody, dreamy, calming, bedtime nursery rhyme, warm and soothing, bansuri flute
+
+PLAYFUL UPBEAT VERSION:
+Happy Hindi children's song, cheerful female voice, tabla rhythm, playful nursery rhyme, bouncy rhythm, joyful, hand clapping
+
+ACOUSTIC FOLK VERSION:
+Indian folk nursery rhyme, warm acoustic sitar, gentle female singer, village feel, wholesome, traditional Hindustani melody
+
+CLASSICAL FUSION VERSION:
+Gentle Indian classical nursery rhyme, soft sitar, warm female voice, harmonium, peaceful, child-friendly raag
+
+STOP-MOTION STYLE (matches your video aesthetic!):
+Whimsical Indian nursery rhyme, gentle female voice, toy tabla, music box mixed with sitar, handcrafted feel, quirky and warm, stop-motion animation soundtrack
+
+================================================================================
+STEP 4: TIPS FOR BEST RESULTS
+================================================================================
+
+1. GENERATE 3-4 VERSIONS - Suno gives you variations, pick the best one
+
+2. CHECK THE LENGTH - You want about 25-35 seconds for a Short
+   - If too long, you can trim in CapCut later
+   - If too short, generate again or use "Extend" feature
+
+3. LISTEN FOR:
+   - Clear Hindi pronunciation ("machli" not "mach-lee")
+   - Warm, friendly Indian voice
+   - Appropriate tempo (not too fast for kids)
+   - Clean audio (no weird artifacts)
+   - Sitar/flute should be subtle, not overpowering
+
+4. AVOID these style words:
+   - "Bollywood" (too dramatic/filmy)
+   - "rock" or "EDM" (wrong vibe)
+   - "adult" anything
+   - "fast" or "heavy beats"
+
+================================================================================
+STEP 5: DOWNLOAD YOUR SONG
+================================================================================
+
+1. Once you find a version you love, click on it
+2. Click the "..." menu or download button
+3. Download as MP3
+4. Save to: machli_jal_ki_rani/audio_v2/
+5. Rename to: machli_sung_version.mp3
+
+================================================================================
+STEP 6: CTA VOICE (Call-to-Action ending)
+================================================================================
+
+Use Edge-TTS to generate a CTA voice line:
+
+pip install edge-tts
+
+Then run:
+
+edge-tts --voice "en-US-AnaNeural" --text "Which sea animal is YOUR favorite? Tell us below!" --write-media audio_v2/cta_voice.mp3
+
+ALTERNATIVE HINDI CTA:
+
+edge-tts --voice "hi-IN-SwaraNeural" --text "Aapki favorite machli kaun si hai? Neeche batao!" --write-media audio_v2/cta_hindi.mp3
+
+================================================================================
+STEP 7: WHAT TO DO NEXT
+================================================================================
+
+Once you have your sung version:
+
+1. Come back and say "song is ready"
+2. I'll help you:
+   - Split it into scene segments if needed
+   - Match it with your video clips
+   - Add sound effects (water splashes, bubbles)
+   - Assemble everything in CapCut
+
+================================================================================
+AUDIO SOURCING - COPYRIGHT FREE
+================================================================================
+
+This rhyme is TRADITIONAL INDIAN FOLK - no copyright on lyrics or melody.
+
+WHERE TO FIND FREE AUDIO:
+1. Suno AI - Generate your own version (recommended)
+2. Pixabay Music - Search "machli jal ki rani" or "Indian nursery rhyme"
+3. YouTube Audio Library - Search for Indian children's songs
+4. Freesound.org - For water splash SFX, bubble sounds
+5. Edge-TTS - For narrated version (hi-IN-SwaraNeural voice)
+
+SFX TO DOWNLOAD (from Freesound/Pixabay):
+- Water splashing (gentle)
+- Bubble sounds
+- Gentle stream/pond ambience
+- Birds chirping (Indian birds)
+
+================================================================================
+EXAMPLE SUNO PROMPTS THAT WORK WELL
+================================================================================
+
+PROMPT 1 (Simple):
+Sweet Hindi children's lullaby, "Machli Jal Ki Rani Hai" nursery rhyme, warm gentle Indian female voice, soft sitar and bansuri flute, innocent and pure, bedtime song
+
+PROMPT 2 (Detailed):
+Traditional Hindi "Machli Jal Ki Rani Hai" nursery rhyme with classic melody, sung by a warm motherly Indian female voice, gentle sitar accompaniment, soft tabla accents, bansuri flute, cozy and heartwarming, perfect for toddlers, lullaby tempo
+
+PROMPT 3 (Stop-motion match):
+Whimsical handcrafted Indian nursery rhyme, "Machli Jal Ki Rani Hai", gentle female voice like a children's TV show narrator, toy tabla, music box with sitar notes, warm and cozy, stop-motion animation soundtrack feel
+
+================================================================================
+                              GOOD LUCK!
+================================================================================
+
+Save your favorite version and come back when ready!

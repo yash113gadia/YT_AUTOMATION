@@ -1,0 +1,200 @@
+================================================================================
+ALOO KACHALOO BETA - YOUR COMPLETE STEP-BY-STEP GUIDE
+(Potato Boy, Where Did You Go?)
+================================================================================
+
+Traditional Indian nursery rhyme - PUBLIC DOMAIN (no copyright)
+Visual Style: Indian folk art puppet / wool felt stop-motion, playful and funny
+
+Total scenes to create: 7
+Estimated time: 30-60 minutes
+
+================================================================================
+LYRICS (Hindi + English Translation)
+================================================================================
+
+आलू कचालू बेटा कहाँ गए थे     Aloo kachaloo beta kahan gaye the
+(Potato boy, where did you go?)
+
+बन्दर की झोपड़ी में              Bandar ki jhopdi mein
+(To the monkey's hut)
+
+वहाँ क्या किया                   Wahan kya kiya
+(What did you do there?)
+
+तबला बजाया                     Tabla bajaya
+(Played the tabla drum)
+
+तबला किसने सुना                 Tabla kisne suna
+(Who heard the tabla?)
+
+मम्मी ने सुना                   Mummy ne suna
+(Mummy heard it)
+
+मम्मी ने क्या किया               Mummy ne kya kiya
+(What did mummy do?)
+
+कान पकड़ के मारा               Kaan pakadke maara
+(Pulled his ear and scolded him!)
+
+================================================================================
+PART 1: GENERATING IMAGES (Do all 7 scenes first)
+================================================================================
+
+SETTINGS:
+- Aspect Ratio: 9:16 (Portrait/Vertical)
+- Model: Nano Banana Pro OR Seedream 4.5
+- Quality: High/Best
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK - "Aloo kachaloo beta"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Adorable round potato character felt puppet with big button eyes, tiny arms and legs, wearing a cute Indian topi cap, standing on a miniature Indian village street made of felt and clay, colorful Indian houses in background, stop-motion animation style, warm bright lighting, handcrafted wool felt textures, 4K, child-friendly, playful and mischievous expression
+
+WHAT TO LOOK FOR:
+- Cute potato character (round, brown, with face)
+- Wearing Indian cap (topi)
+- Indian village street setting
+- Playful/mischievous look
+- Handcrafted feel
+
+SAVE AS: scene_01_hook.png
+
+-------------------------------------------------------------------------------
+SCENE 2: QUESTION - "Kahan gaye the?"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Indian mother felt puppet in colorful sari with hands on hips, looking questioningly at a mischievous potato felt puppet who is sneaking away, miniature Indian home courtyard set with tiny clay pots and rangoli on floor, stop-motion animation style, warm bright lighting, handcrafted textures, 4K, child-friendly, funny questioning scene
+
+WHAT TO LOOK FOR:
+- Mom in sari looking suspicious
+- Potato boy trying to sneak
+- Indian home courtyard
+- Funny, comedic body language
+
+SAVE AS: scene_02_question.png
+
+-------------------------------------------------------------------------------
+SCENE 3: MONKEY'S HUT - "Bandar ki jhopdi mein"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Cute brown monkey felt puppet welcoming round potato character felt puppet into a tiny bamboo hut, miniature jungle setting with felt banana trees and vines, colorful and playful atmosphere, stop-motion animation style, warm dappled lighting through felt leaves, handcrafted textures, 4K, child-friendly, fun adventure scene
+
+WHAT TO LOOK FOR:
+- Monkey puppet at hut entrance
+- Potato boy arriving/entering
+- Bamboo hut in jungle
+- Fun, adventure feeling
+- Both characters look happy
+
+SAVE AS: scene_03_monkey_hut.png
+
+-------------------------------------------------------------------------------
+SCENE 4: TABLA - "Tabla bajaya"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Round potato felt puppet and brown monkey felt puppet playing tiny felt tabla drums together, both looking joyful, miniature stage set inside bamboo hut with fabric curtains, musical notes floating around made of felt, stop-motion animation style, warm energetic lighting, handcrafted textures, 4K, child-friendly, musical and fun
+
+WHAT TO LOOK FOR:
+- BOTH playing tabla drums (important!)
+- Musical notes or rhythm feeling
+- Inside the monkey's hut
+- Both looking super happy
+- Fun musical energy
+
+THIS IS THE FUN CLIMAX - MAKE IT LOOK JOYFUL!
+SAVE AS: scene_04_tabla.png
+
+-------------------------------------------------------------------------------
+SCENE 5: MUMMY HEARS - "Mummy ne suna"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Indian mother felt puppet in sari standing outside with hand cupped to ear listening, musical notes floating from a distant bamboo hut, miniature Indian village path with felt trees, surprised and slightly annoyed expression, stop-motion animation style, warm afternoon lighting, handcrafted textures, 4K, child-friendly, funny eavesdropping moment
+
+WHAT TO LOOK FOR:
+- Mom listening with hand to ear
+- Musical notes in the air
+- Hut visible in distance
+- Mom looks surprised/suspicious
+- Comedy moment
+
+SAVE AS: scene_05_mummy_hears.png
+
+-------------------------------------------------------------------------------
+SCENE 6: CAUGHT - "Kaan pakadke maara"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Funny scene of Indian mother felt puppet in sari gently pulling the ear of a guilty-looking round potato felt puppet, monkey felt puppet peeking from behind bamboo hut looking scared, miniature Indian village set, comedic and lighthearted, stop-motion animation style, warm lighting, handcrafted textures, 4K, child-friendly, funny scolding scene
+
+WHAT TO LOOK FOR:
+- Mom pulling potato boy's ear (gently/comedy)
+- Potato boy looking guilty but funny
+- Monkey hiding in background
+- Lighthearted comedy, NOT scary
+- Everyone should look cute
+
+SAVE AS: scene_06_caught.png
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA / ENDING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Heartwarming group scene with round potato felt puppet, Indian mother felt puppet in sari, and brown monkey felt puppet all together laughing, miniature colorful Indian village set with rangoli and marigolds, everyone happy and reconciled, stop-motion animation style, warm golden lighting, handcrafted aesthetic, 4K, joyful ending, child-friendly
+
+WHAT TO LOOK FOR:
+- ALL three characters together
+- Everyone laughing/happy
+- Colorful Indian village
+- Joyful ending feel
+- Group hug or reconciliation vibe
+
+SAVE AS: scene_07_cta.png
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SCENE 1: Potato puppet looks around mischievously, eyes dart side to side, subtle bouncy stop-motion movement
+SCENE 2: Mom puppet taps foot, potato puppet shuffles nervously, funny stop-motion body language
+SCENE 3: Monkey puppet waves excitedly, potato puppet hops into hut, playful stop-motion movement
+SCENE 4: Both puppets bob up and down playing tabla, felt musical notes bounce, energetic stop-motion rhythm
+SCENE 5: Mom puppet cups ear and turns head, musical notes float by, surprised stop-motion reaction
+SCENE 6: Mom pulls ear gently, potato puppet winces comically, monkey ducks behind hut, funny stop-motion movement
+SCENE 7: All three puppets look at camera laughing, gentle happy movement, warm stop-motion ending
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+[ ] All 7 video clips downloaded?
+[ ] All clips are vertical (9:16)?
+[ ] Potato character consistent across scenes?
+[ ] Stop-motion felt style maintained?
+[ ] Indian elements visible (sari, topi, village)?
+[ ] Comedy tone comes through?
+[ ] Movements are subtle, not too fast?
+
+================================================================================
+PART 4: ORGANIZE FILES
+================================================================================
+
+clips/
+├── scene_01_hook.mp4
+├── scene_02_question.mp4
+├── scene_03_monkey_hut.mp4
+├── scene_04_tabla.mp4
+├── scene_05_mummy_hears.mp4
+├── scene_06_caught.mp4
+└── scene_07_cta.mp4
+
+================================================================================
+                         GOOD LUCK! THIS ONE IS FUN!
+================================================================================

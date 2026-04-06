@@ -1,0 +1,264 @@
+================================================================================
+HICKORY DICKORY DOCK - YOUR COMPLETE STEP-BY-STEP GUIDE
+Higgsfield AI Visual Generation Workflow
+================================================================================
+
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open Higgsfield AI in your browser and log in
+2. Folder ready:
+   hickory_dickory_dock/
+   ├── audio/
+   ├── audio_v2/
+   └── hickory_dickory_dock_clips/
+
+VISUAL STYLE:
+- Victorian parlor with a tall grandfather clock
+- Wool/felt stop-motion puppet characters
+- Color palette: Warm browns, golden wood, midnight blue clock face, cream walls
+- Lighting: Warm indoor lamplight, cozy fireplace glow
+- Aardman animation style, button eyes, handcrafted miniature set
+
+
+================================================================================
+PART 1: GENERATING IMAGES
+================================================================================
+
+SETTINGS: Aspect Ratio 9:16 | Model: Nano Banana Pro / Seedream 4.5 | Quality: High
+
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Handcrafted miniature Victorian parlor set, a magnificent tall grandfather clock
+made of felt and wood with a midnight blue clock face showing nearly one o'clock,
+golden felt pendulum, ornate felt details, warm cozy room with felt armchair
+and tiny fireplace, mysterious atmosphere, a tiny grey felt mouse puppet with
+button eyes barely visible at the base of the clock, stop-motion animation style,
+warm lamplight and fireplace glow, craft materials texture, wool and felt
+textures, 4K, Aardman animation style, child-friendly, mysterious and exciting
+
+WHAT TO LOOK FOR:
+- Grandfather clock is the star
+- Mouse barely visible (building suspense)
+- Warm, cozy Victorian parlor
+- Mysterious but not scary
+SAVE AS: scene_01_hook.png
+
+
+-------------------------------------------------------------------------------
+SCENE 2: MOUSE
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable tiny grey felt mouse puppet with big round button eyes, pink felt ears,
+long pink yarn tail, tiny felt whiskers, sitting at the base of a magnificent
+handcrafted wooden grandfather clock, looking up curiously at the tall clock,
+Victorian felt parlor setting, warm cozy fireplace light, stop-motion animation
+style, warm indoor lamplight, craft materials texture, handcrafted miniature set,
+wool and felt textures, 4K, Aardman animation style, child-friendly, curious
+and adventurous little mouse
+
+WHAT TO LOOK FOR:
+- Mouse is cute and small
+- Looking up at the big clock (shows scale)
+- Warm cozy indoor setting
+- Curious expression
+SAVE AS: scene_02_mouse.png
+
+
+-------------------------------------------------------------------------------
+SCENE 3: CLIMBING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable tiny grey felt mouse puppet with button eyes climbing up the side of
+a tall handcrafted wooden grandfather clock, tiny felt paws gripping the carved
+wood details, determined cute expression, the clock face visible above showing
+almost one o'clock, golden pendulum swinging below, Victorian parlor background,
+stop-motion animation style, warm cozy lamplight, craft materials texture,
+handcrafted miniature set, wool and felt textures, 4K, Aardman animation style,
+child-friendly, adventurous and determined
+
+WHAT TO LOOK FOR:
+- Mouse actively climbing UP the clock
+- Tiny paws gripping the wood
+- Clock face visible above
+- Sense of adventure and determination
+SAVE AS: scene_03_climbing.png
+
+
+-------------------------------------------------------------------------------
+SCENE 4: STRUCK_ONE
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Dramatic close-up of handcrafted grandfather clock face striking one o'clock,
+midnight blue felt clock face with golden felt numbers, clock hands pointing
+to 12 and 1, golden felt bells ringing at the top, tiny grey felt mouse puppet
+with surprised button eyes perched near the top of the clock, motion lines
+suggesting the BONG sound, Victorian parlor, stop-motion animation style,
+warm golden light flashing from the clock strike, craft materials texture,
+4K, Aardman animation style, child-friendly, exciting dramatic moment
+
+WHAT TO LOOK FOR:
+- Clock clearly showing 1 o'clock
+- "Striking" visual effect (bells, motion lines)
+- Mouse looks surprised by the sound
+- Dramatic but fun, not scary
+SAVE AS: scene_04_struck_one.png
+
+
+-------------------------------------------------------------------------------
+SCENE 5: RAN_DOWN
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable tiny grey felt mouse puppet with button eyes sliding quickly down the
+side of the tall handcrafted grandfather clock, tail flying behind, paws
+scrambling, funny scared expression, motion blur suggesting speed, the clock
+still showing one o'clock above, Victorian parlor with warm fireplace glow,
+stop-motion animation style, warm cozy lamplight, craft materials texture,
+handcrafted miniature set, wool and felt textures, 4K, Aardman animation
+style, child-friendly, funny and fast, comedic escape
+
+WHAT TO LOOK FOR:
+- Mouse sliding DOWN fast (opposite of climbing)
+- Tail flying, paws scrambling (funny)
+- Sense of speed and urgency
+- Comedic, not scary
+SAVE AS: scene_05_ran_down.png
+
+
+-------------------------------------------------------------------------------
+SCENE 6: ENDING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable tiny grey felt mouse puppet with button eyes safe at the base of the
+grandfather clock, sitting on a tiny felt rug, catching its breath, looking
+relieved and happy, the tall handcrafted clock ticking peacefully above,
+pendulum swinging gently, warm Victorian parlor with crackling felt fireplace,
+cozy and safe atmosphere, stop-motion animation style, warm golden fireplace
+glow, craft materials texture, handcrafted miniature set, 4K, Aardman
+animation style, child-friendly, safe and cozy, adventure complete
+
+WHAT TO LOOK FOR:
+- Mouse is safe and relieved
+- Clock continues ticking (life goes on)
+- Warm, cozy, safe feeling
+- Adventure complete, happy ending
+SAVE AS: scene_06_ending.png
+
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable tiny grey felt mouse puppet with button eyes looking directly at camera
+with a big smile, waving tiny felt paw at the viewer, sitting in front of the
+handcrafted grandfather clock in the cozy Victorian parlor, warm fireplace
+glow, inviting and friendly atmosphere, stop-motion animation style, warm cozy
+lighting, craft materials texture, handcrafted miniature set, 4K, Aardman
+animation style, child-friendly, engaging direct eye contact with camera
+
+SAVE AS: scene_07_cta.png
+
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SCENE 1: Clock pendulum swings, fireplace flickers, tiny mouse tail visible twitching, mysterious tick-tock atmosphere, stop-motion jerky movement
+SAVE AS: hickory_dickory_dock_clips/scene_01_hook.mp4
+
+SCENE 2: Mouse twitches whiskers, looks up at clock, tail curls, tiny head tilt, curious stop-motion movement
+SAVE AS: hickory_dickory_dock_clips/scene_02_mouse.mp4
+
+SCENE 3: Mouse climbs upward with jerky frame-by-frame movement, tiny paws reaching, determined climbing, pendulum swings below
+SAVE AS: hickory_dickory_dock_clips/scene_03_climbing.mp4
+
+SCENE 4: Clock bells ring, hands strike one, golden flash, mouse jumps with surprise, dramatic stop-motion moment
+SAVE AS: hickory_dickory_dock_clips/scene_04_struck_one.mp4
+
+SCENE 5: Mouse slides down quickly, tail flying, paws scrambling, fast jerky stop-motion sliding movement, comedic speed
+SAVE AS: hickory_dickory_dock_clips/scene_05_ran_down.mp4
+
+SCENE 6: Mouse catches breath, tiny chest heaving, looks up at clock relieved, pendulum swings peacefully, cozy stop-motion movement
+SAVE AS: hickory_dickory_dock_clips/scene_06_ending.mp4
+
+SCENE 7: Mouse waves at camera, whiskers twitch, friendly smile, tail wags, inviting stop-motion wave
+SAVE AS: hickory_dickory_dock_clips/scene_07_cta.mp4
+
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+[ ] All 7 images and videos generated
+[ ] Consistent Victorian parlor setting
+[ ] Mouse looks the same in every scene (grey felt, button eyes, pink ears)
+[ ] Clock is consistent (dark blue face, golden details)
+[ ] Warm indoor lighting throughout
+[ ] Stop-motion style movements
+[ ] Each clip 4-6 seconds, 9:16 format
+
+
+================================================================================
+TROUBLESHOOTING TIPS
+================================================================================
+
+PROBLEM: Mouse is too big compared to clock
+SOLUTION: Add "tiny mouse, miniature, dwarfed by the tall clock"
+
+PROBLEM: Parlor looks too modern
+SOLUTION: Add "Victorian, antique, classic, old-fashioned, ornate"
+
+PROBLEM: Clock doesn't look like a grandfather clock
+SOLUTION: Add "tall standing grandfather clock, pendulum, ornate carved wood"
+
+PROBLEM: Not cozy enough
+SOLUTION: Add "warm fireplace glow, lamplight, cozy, intimate, safe feeling"
+
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS
+================================================================================
+
+SCENE 1 (HOOK): Handcrafted miniature Victorian parlor set, a magnificent tall grandfather clock made of felt and wood with a midnight blue clock face showing nearly one o'clock, golden felt pendulum, ornate felt details, warm cozy room with felt armchair and tiny fireplace, mysterious atmosphere, a tiny grey felt mouse puppet with button eyes barely visible at the base of the clock, stop-motion animation style, warm lamplight and fireplace glow, craft materials texture, wool and felt textures, 4K, Aardman animation style, child-friendly, mysterious and exciting
+
+SCENE 2 (MOUSE): Adorable tiny grey felt mouse puppet with big round button eyes, pink felt ears, long pink yarn tail, tiny felt whiskers, sitting at the base of a magnificent handcrafted wooden grandfather clock, looking up curiously at the tall clock, Victorian felt parlor setting, warm cozy fireplace light, stop-motion animation style, warm indoor lamplight, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, curious and adventurous little mouse
+
+SCENE 3 (CLIMBING): Adorable tiny grey felt mouse puppet with button eyes climbing up the side of a tall handcrafted wooden grandfather clock, tiny felt paws gripping the carved wood details, determined cute expression, the clock face visible above showing almost one o'clock, golden pendulum swinging below, Victorian parlor background, stop-motion animation style, warm cozy lamplight, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, adventurous and determined
+
+SCENE 4 (STRUCK_ONE): Dramatic close-up of handcrafted grandfather clock face striking one o'clock, midnight blue wool and felt clock face with golden felt numbers, clock hands pointing to 12 and 1, golden felt bells ringing at the top, tiny grey felt mouse puppet with surprised button eyes perched near the top of the clock, motion lines suggesting the BONG sound, Victorian parlor, stop-motion animation style, warm golden light flashing from the clock strike, craft materials texture, 4K, Aardman animation style, child-friendly, exciting dramatic moment
+
+SCENE 5 (RAN_DOWN): Adorable tiny grey felt mouse puppet with button eyes sliding quickly down the side of the tall handcrafted grandfather clock, tail flying behind, paws scrambling, funny scared expression, motion blur suggesting speed, the clock still showing one o'clock above, Victorian parlor with warm fireplace glow, stop-motion animation style, warm cozy lamplight, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, funny and fast, comedic escape
+
+SCENE 6 (ENDING): Adorable tiny grey wool and felt mouse puppet with button eyes safe at the base of the grandfather clock, sitting on a tiny felt rug, catching its breath, looking relieved and happy, the tall handcrafted clock ticking peacefully above, pendulum swinging gently, warm Victorian parlor with crackling felt fireplace, cozy and safe atmosphere, stop-motion animation style, warm golden fireplace glow, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, safe and cozy, adventure complete
+
+SCENE 7 (CTA): Adorable tiny grey wool and felt mouse puppet with button eyes looking directly at camera with a big smile, waving tiny felt paw at the viewer, sitting in front of the handcrafted grandfather clock in the cozy Victorian parlor, warm fireplace glow, inviting and friendly atmosphere, stop-motion animation style, warm cozy lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, engaging direct eye contact with camera
+
+
+================================================================================
+ANIMATION PROMPTS QUICK REFERENCE
+================================================================================
+
+SCENE 1: Clock pendulum swings, fireplace flickers, tiny mouse tail visible twitching, mysterious tick-tock atmosphere, stop-motion jerky movement
+SCENE 2: Mouse twitches whiskers, looks up at clock, tail curls, tiny head tilt, curious stop-motion movement
+SCENE 3: Mouse climbs upward with jerky frame-by-frame movement, tiny paws reaching, determined climbing, pendulum swings below
+SCENE 4: Clock bells ring, hands strike one, golden flash, mouse jumps with surprise, dramatic stop-motion moment
+SCENE 5: Mouse slides down quickly, tail flying, paws scrambling, fast jerky stop-motion sliding movement, comedic speed
+SCENE 6: Mouse catches breath, tiny chest heaving, looks up at clock relieved, pendulum swings peacefully, cozy stop-motion movement
+SCENE 7: Mouse waves at camera, whiskers twitch, friendly smile, tail wags, inviting stop-motion wave

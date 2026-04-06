@@ -1,0 +1,209 @@
+================================================================================
+OLD MACDONALD HAD A FARM - YOUR COMPLETE STEP-BY-STEP GUIDE
+Higgsfield AI Visual Generation Workflow
+================================================================================
+
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open Higgsfield AI → Log in
+2. Folder: old_macdonald_had_a_farm/ with audio/, audio_v2/, old_macdonald_had_a_farm_clips/
+
+VISUAL STYLE:
+- Big red barn, busy farmyard, multiple farm animals
+- Color palette: Red barn, green pastures, bright blue sky, warm sunny yellows
+- Lighting: Bright cheerful morning sunshine, warm golden farm light
+- Aardman animation style, button eyes, handcrafted wool/felt
+
+
+================================================================================
+PART 1: GENERATING IMAGES
+================================================================================
+
+SETTINGS: Aspect Ratio 9:16 | Model: Nano Banana Pro / Seedream 4.5 | Quality: High
+
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable farmer puppet made of wool and felt, wearing felt blue overalls, straw
+hat, white yarn beard, big friendly button eyes, standing in front of a
+handcrafted miniature red felt barn with white trim, waving at camera with a
+big warm smile, green felt pastures, white picket fence, bright blue felt sky
+with cotton clouds, golden morning sunshine, stop-motion animation style,
+warm cheerful farm lighting, craft materials texture, wool and felt textures,
+handcrafted miniature set, 4K, Aardman animation style, child-friendly,
+welcoming friendly farmer
+
+SAVE AS: scene_01_hook.png
+
+
+-------------------------------------------------------------------------------
+SCENE 2: FARM
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Wide shot of a beautiful handcrafted miniature farm set, big red felt barn
+with white trim, green felt pastures with white picket fences, various adorable
+felt animal puppets scattered around - a brown felt cow, pink felt pig, yellow
+felt duck, white felt chicken - all with button eyes, a small felt pond with
+blue felt water, hay bales, tractor, bright blue sky, stop-motion animation
+style, warm morning sunshine, craft materials texture, handcrafted miniature
+set, wool and felt textures, 4K, Aardman animation style, child-friendly,
+busy happy farmyard
+
+SAVE AS: scene_02_farm.png
+
+
+-------------------------------------------------------------------------------
+SCENE 3: COW
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable brown and white felt cow puppet with big button eyes, standing in a
+green felt pasture beside the red felt barn, mouth open in a "moo" expression,
+tiny felt bell around neck, white picket fence, farmer puppet visible in
+background, blue sky with cotton clouds, stop-motion animation style, warm
+sunny farm lighting, craft materials texture, handcrafted miniature set,
+wool and felt textures, 4K, Aardman animation style, child-friendly,
+funny mooing expression
+
+SAVE AS: scene_03_cow.png
+
+
+-------------------------------------------------------------------------------
+SCENE 4: PIG
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable pink felt pig puppet with button eyes and a cute felt curly tail,
+sitting happily in a handcrafted miniature felt mud puddle, splashing in brown
+felt mud, big happy grin, tiny felt trough nearby, red barn in background,
+green pasture, wooden fence, stop-motion animation style, warm sunny farm
+lighting, craft materials texture, handcrafted miniature set, wool and felt
+textures, 4K, Aardman animation style, child-friendly, gleeful muddy pig
+
+SAVE AS: scene_04_pig.png
+
+
+-------------------------------------------------------------------------------
+SCENE 5: DUCK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Adorable yellow felt duck puppet with button eyes and orange felt beak, swimming
+in a handcrafted miniature felt pond with blue felt water, tiny felt lily pads,
+quacking expression, two baby felt ducklings following behind, green felt grass
+around the pond, red barn visible in background, stop-motion animation style,
+warm sunny farm lighting, craft materials texture, handcrafted miniature set,
+wool and felt textures, 4K, Aardman animation style, child-friendly, happy
+quacking ducks
+
+SAVE AS: scene_05_duck.png
+
+
+-------------------------------------------------------------------------------
+SCENE 6: ALL_ANIMALS
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+All the farm animal puppets gathered together with the farmer puppet in front
+of the red felt barn - felt cow, felt pig, felt duck with ducklings, felt
+chicken, all with button eyes, farmer puppet in center with straw hat and
+overalls, everyone looking happy and festive, singing together, golden sunset
+farm light, handcrafted miniature farm set, stop-motion animation style,
+warm golden hour lighting, craft materials texture, wool and felt textures,
+4K, Aardman animation style, child-friendly, joyful farm family, E-I-E-I-O
+
+SAVE AS: scene_06_all_animals.png
+
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+
+Farmer wool puppet and all wool and felt animal puppets looking directly at camera with big smiles,
+waving at the viewer, grouped in front of the red felt barn, festive happy
+atmosphere, golden sunset light, handcrafted miniature farm set, stop-motion
+animation style, warm cozy lighting, craft materials texture, handcrafted
+miniature set, 4K, Aardman animation style, child-friendly, inviting and
+engaging, direct eye contact
+
+SAVE AS: scene_07_cta.png
+
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SCENE 1: Farmer waves at camera, hat tips slightly, barn door creaks, cheerful stop-motion waving
+SAVE AS: old_macdonald_had_a_farm_clips/scene_01_hook.mp4
+
+SCENE 2: Animals move around farmyard, cow walks, pig rolls, duck swims, chicken pecks, busy stop-motion farm life
+SAVE AS: old_macdonald_had_a_farm_clips/scene_02_farm.mp4
+
+SCENE 3: Cow opens mouth wide for "MOO", head bobs, bell jingles, tail swishes, funny stop-motion mooing
+SAVE AS: old_macdonald_had_a_farm_clips/scene_03_cow.mp4
+
+SCENE 4: Pig splashes in mud, rolls happily, curly tail wiggles, mud splatters, playful stop-motion oinking
+SAVE AS: old_macdonald_had_a_farm_clips/scene_04_pig.mp4
+
+SCENE 5: Duck paddles across pond, ducklings follow in a line, quacking, water ripples, cute stop-motion swimming
+SAVE AS: old_macdonald_had_a_farm_clips/scene_05_duck.mp4
+
+SCENE 6: All animals bounce and sing, farmer conducts, joyful group celebration, stop-motion dancing
+SAVE AS: old_macdonald_had_a_farm_clips/scene_06_all_animals.mp4
+
+SCENE 7: Everyone waves at camera, animals bob heads, farmer tips hat, inviting stop-motion farewell
+SAVE AS: old_macdonald_had_a_farm_clips/scene_07_cta.mp4
+
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+[ ] All 7 images and videos generated
+[ ] Farmer consistent: overalls, straw hat, white beard, button eyes
+[ ] Each animal consistent in color and design throughout
+[ ] Red barn visible in most scenes
+[ ] Bright sunny farm atmosphere
+[ ] Stop-motion style, 4-6 seconds each, 9:16 format
+
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+PROBLEM: Too many animals cluttered → Focus on 1-2 animals per scene, save group for Scene 6
+PROBLEM: Barn not red enough → Add "bright red felt barn, classic American farm"
+PROBLEM: Animals too realistic → Add "felt puppet, craft materials, handcrafted, button eyes"
+PROBLEM: Farm looks small → Add "wide farmyard, spacious pastures, rolling green hills"
+
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS
+================================================================================
+
+SCENE 1 (HOOK): Adorable farmer puppet made of wool and felt, wearing felt blue overalls, straw hat, white yarn beard, big friendly button eyes, standing in front of a handcrafted miniature red felt barn with white trim, waving at camera with a big warm smile, green felt pastures, white picket fence, bright blue felt sky with cotton clouds, golden morning sunshine, stop-motion animation style, warm cheerful farm lighting, craft materials texture, wool and felt textures, handcrafted miniature set, 4K, Aardman animation style, child-friendly, welcoming friendly farmer
+
+SCENE 2 (FARM): Wide shot of a beautiful handcrafted miniature farm set, big red felt barn with white trim, green felt pastures with white picket fences, various adorable felt animal puppets scattered around - a brown felt cow, pink felt pig, yellow felt duck, white felt chicken - all with button eyes, a small felt pond with blue felt water, hay bales, tractor, bright blue sky, stop-motion animation style, warm morning sunshine, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, busy happy farmyard
+
+SCENE 3 (COW): Adorable brown and white felt cow puppet with big button eyes, standing in a green felt pasture beside the red felt barn, mouth open in a "moo" expression, tiny felt bell around neck, white picket fence, farmer puppet visible in background, blue sky with cotton clouds, stop-motion animation style, warm sunny farm lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, funny mooing expression
+
+SCENE 4 (PIG): Adorable pink felt pig puppet with button eyes and a cute felt curly tail, sitting happily in a handcrafted miniature felt mud puddle, splashing in brown felt mud, big happy grin, tiny felt trough nearby, red barn in background, green pasture, wooden fence, stop-motion animation style, warm sunny farm lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, gleeful muddy pig
+
+SCENE 5 (DUCK): Adorable yellow felt duck puppet with button eyes and orange felt beak, swimming in a handcrafted miniature felt pond with blue felt water, tiny felt lily pads, quacking expression, two baby felt ducklings following behind, green felt grass around the pond, red barn visible in background, stop-motion animation style, warm sunny farm lighting, craft materials texture, handcrafted miniature set, wool and felt textures, 4K, Aardman animation style, child-friendly, happy quacking ducks
+
+SCENE 6 (ALL_ANIMALS): All the farm animal puppets gathered together with the farmer puppet in front of the red felt barn - felt cow, felt pig, felt duck with ducklings, felt chicken, all with button eyes, farmer puppet in center with straw hat and overalls, everyone looking happy and festive, singing together, golden sunset farm light, handcrafted miniature farm set, stop-motion animation style, warm golden hour lighting, craft materials texture, wool and felt textures, 4K, Aardman animation style, child-friendly, joyful farm family, E-I-E-I-O
+
+SCENE 7 (CTA): Farmer wool puppet and all wool and felt animal puppets looking directly at camera with big smiles, waving at the viewer, grouped in front of the red felt barn, festive happy atmosphere, golden sunset light, handcrafted miniature farm set, stop-motion animation style, warm cozy lighting, craft materials texture, handcrafted miniature set, 4K, Aardman animation style, child-friendly, inviting and engaging, direct eye contact

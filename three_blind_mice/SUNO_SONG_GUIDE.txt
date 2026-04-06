@@ -1,0 +1,385 @@
+================================================================================
+SUNO SONG GUIDE: THREE BLIND MICE AUDIO PRODUCTION
+================================================================================
+
+PROJECT: Three Blind Mice YouTube Shorts
+Target Song Duration: 23-24 seconds
+Target CTA Duration: 4 seconds
+Total Audio: ~27-28 seconds
+
+AUDIO COMPONENTS:
+1. Main nursery rhyme song (Suno AI) - 23-24 seconds
+2. CTA voiceover (Edge-TTS) - 4 seconds
+
+Save all files to: three_blind_mice/audio_v2/
+
+
+================================================================================
+PART 1: SUNO AI SONG GENERATION
+================================================================================
+
+SETUP:
+------
+1. Go to suno.com
+2. Log in to your account
+3. Navigate to "Create" section
+4. Choose between Simple or Custom mode
+
+---------------------------------------------------------------------------
+METHOD 1: SIMPLE MODE (RECOMMENDED FOR BEGINNERS)
+---------------------------------------------------------------------------
+
+STEP 1: Enter Song Description
+-------------------------------
+Paste this description into Suno:
+
+"Cheerful children's nursery rhyme about three little mice, playful and fun,
+gentle female vocals, acoustic guitar and light percussion, warm and friendly
+tone, traditional nursery rhyme style, British folk influence, ages 3-10,
+25 seconds total"
+
+
+STEP 2: Enter Custom Lyrics (CHILD-FRIENDLY VERSION)
+-----------------------------------------------------
+Click "Custom lyrics" and paste:
+
+[Verse]
+Three little mice, three little mice
+See how they run, see how they run
+They all ran round the farmer's wife
+She gave them cheese and a slice of pie
+Did you ever see such fun in your life
+As three little mice
+
+
+STEP 3: Generate & Select
+--------------------------
+1. Click "Create"
+2. Wait 1-2 minutes for generation
+3. Listen to 2 variations created
+4. Select the friendliest, most child-appropriate version
+5. Download as: three_blind_mice_suno.mp3
+6. Save to: audio_v2/
+
+
+---------------------------------------------------------------------------
+METHOD 2: CUSTOM MODE (MORE CONTROL)
+---------------------------------------------------------------------------
+
+STEP 1: Switch to Custom Mode
+------------------------------
+1. Click "Custom" in Suno interface
+2. You'll see fields for: Title, Style, Lyrics
+
+
+STEP 2: Fill in Song Details
+-----------------------------
+
+Title:
+------
+Three Little Mice
+
+Style of Music:
+---------------
+Choose ONE of these style variations:
+
+OPTION A - Classic Nursery Rhyme:
+"children's nursery rhyme, acoustic guitar, gentle female vocals, British folk,
+traditional, playful, warm, ages 3-10, slow tempo 100 BPM"
+
+OPTION B - Soft Lullaby Version:
+"lullaby, gentle piano, soft female vocals, music box sounds, dreamy, calm,
+bedtime story, ages 3-10, slow tempo 80 BPM"
+
+OPTION C - Playful Folk:
+"folk nursery rhyme, ukulele, light percussion, cheerful female vocals, bouncy,
+fun, giggly, ages 3-10, medium tempo 110 BPM"
+
+OPTION D - Theatrical Storytelling:
+"musical theater, story song, expressive vocals, orchestral backing, dramatic
+but gentle, child-friendly, ages 5-10, medium tempo 105 BPM"
+
+OPTION E - Modern Kids Pop:
+"modern kids pop, upbeat, fun synthesizers, female vocals, Disney Channel style,
+energetic but gentle, ages 5-10, tempo 115 BPM"
+
+OPTION F - Traditional Acoustic:
+"traditional nursery rhyme, fingerstyle acoustic guitar, warm female vocals,
+folk storytelling, intimate, cozy, ages 3-8, tempo 95 BPM"
+
+
+Lyrics (CHILD-FRIENDLY VERSION):
+---------------------------------
+[Verse]
+Three little mice, three little mice
+See how they run, see how they run
+They all ran round the farmer's wife
+She gave them cheese and a slice of pie
+Did you ever see such fun in your life
+As three little mice
+
+
+STEP 3: Advanced Settings (Optional)
+-------------------------------------
+- Instrumental sections: None (keep it simple)
+- Intro: 1 second max
+- Outro: 1 second max
+- Total target: 23-24 seconds
+
+
+STEP 4: Generate
+----------------
+1. Click "Create" button
+2. Suno will generate 2 variations
+3. Wait 1-2 minutes
+4. Preview both versions
+
+
+STEP 5: Select & Download
+--------------------------
+1. Listen to both versions carefully
+2. Choose the one that is:
+   ☐ Child-friendly and fun (not scary!)
+   ☐ Clear vocals with understandable words
+   ☐ Warm, inviting musical tone
+   ☐ 23-24 seconds in length
+   ☐ Good sound quality
+3. Click download button
+4. Save as: three_blind_mice_suno.mp3
+5. Move to: audio_v2/ folder
+
+
+================================================================================
+SUNO GENERATION TIPS
+================================================================================
+
+GETTING THE RIGHT TONE:
+-----------------------
+✓ DO emphasize: "child-friendly, playful, fun, gentle, warm"
+✓ DO use: "female vocals" (more soothing for kids)
+✓ DO specify: "ages 3-10" in style description
+✗ DON'T use: "scary, dark, intense, dramatic, heavy"
+✗ DON'T request: minor keys or sad tones
+
+LYRICS TIPS:
+------------
+- Keep verses SHORT (our version is one verse only)
+- Use simple, repetitive language
+- Avoid complex words kids can't understand
+- Make sure timing fits your video scenes
+
+LENGTH CONTROL:
+---------------
+- If song is too long: Remove "intro" or "outro" in custom settings
+- If song is too short: Add [Instrumental] section for 2-4 seconds
+- Target sweet spot: 23-24 seconds for this project
+
+REGENERATION:
+-------------
+If first generation isn't perfect:
+1. Adjust style description (add "slow tempo" if too fast)
+2. Simplify lyrics further if vocals are rushed
+3. Try different genre (folk is usually most reliable)
+4. Generate 2-3 times until you get the right feel
+
+
+================================================================================
+PART 2: EDGE-TTS CTA VOICEOVER
+================================================================================
+
+CTA TEXT: "How many mice can YOU count? Tell us!"
+
+---------------------------------------------------------------------------
+METHOD: USING EDGE-TTS (FREE COMMAND LINE TOOL)
+---------------------------------------------------------------------------
+
+INSTALLATION (ONE-TIME SETUP):
+-------------------------------
+Open Terminal/Command Prompt and run:
+
+pip install edge-tts
+
+(If this doesn't work, try: pip3 install edge-tts)
+
+
+GENERATE CTA VOICEOVER:
+-----------------------
+
+RECOMMENDED VOICE 1 - Maisie (British Child):
+----------------------------------------------
+edge-tts --voice en-GB-MaisieNeural --text "How many mice can YOU count? Tell us!" --write-media audio_v2/cta_maisie.mp3
+
+This creates a cheerful British child voice - perfect for this nursery rhyme!
+
+
+RECOMMENDED VOICE 2 - Aria (American Child):
+---------------------------------------------
+edge-tts --voice en-US-AriaNeural --text "How many mice can YOU count? Tell us!" --write-media audio_v2/cta_aria.mp3
+
+Friendly American child voice alternative.
+
+
+RECOMMENDED VOICE 3 - Sonia (British Adult, Warm):
+---------------------------------------------------
+edge-tts --voice en-GB-SoniaNeural --text "How many mice can YOU count? Tell us!" --write-media audio_v2/cta_sonia.mp3
+
+Warm British adult voice, storytelling style.
+
+
+CHOOSE YOUR FAVORITE:
+----------------------
+1. Generate 2-3 different voices using commands above
+2. Listen to each one
+3. Pick the most engaging, friendly voice
+4. Delete the others
+5. Keep your favorite as: cta_[voicename].mp3
+
+
+---------------------------------------------------------------------------
+ALTERNATIVE METHOD: ELEVENLABS (PAID, HIGHER QUALITY)
+---------------------------------------------------------------------------
+
+If you have ElevenLabs subscription:
+
+1. Go to elevenlabs.io
+2. Select a child-friendly voice (e.g., "Charlotte" or "Nicole")
+3. Enter text: "How many mice can YOU count? Tell us!"
+4. Adjust settings:
+   - Stability: 60%
+   - Clarity: 75%
+   - Style Exaggeration: 40%
+5. Generate and download
+6. Save as: cta_elevenlabs.mp3 in audio_v2/ folder
+
+
+================================================================================
+PART 3: AUDIO FILE CHECKLIST
+================================================================================
+
+VERIFY YOUR AUDIO FILES:
+------------------------
+☐ three_blind_mice_suno.mp3 (23-24 seconds)
+☐ cta_[voicename].mp3 (3-4 seconds)
+☐ Both files saved in audio_v2/ folder
+☐ Both files are MP3 format
+☐ Audio quality is clear (no distortion)
+☐ Song lyrics are understandable
+☐ CTA voiceover is enthusiastic and engaging
+☐ Total combined length: ~27-28 seconds
+
+
+AUDIO QUALITY CHECK:
+--------------------
+Listen to full song and ask:
+☐ Is it child-friendly and fun? (not scary!)
+☐ Can you understand the words clearly?
+☐ Is the tempo appropriate for video pace?
+☐ Does it feel warm and inviting?
+☐ Would a 3-10 year old enjoy this?
+
+If ANY answer is "no", regenerate that audio file!
+
+
+================================================================================
+TROUBLESHOOTING AUDIO ISSUES
+================================================================================
+
+PROBLEM: Suno song is too fast
+SOLUTION: Regenerate with "slow tempo 90-100 BPM" in style description
+
+PROBLEM: Vocals are unclear/mumbled
+SOLUTION: Try simpler style like "acoustic nursery rhyme, clear vocals"
+          OR regenerate 2-3 times until you get clear version
+
+PROBLEM: Song is too long (over 25 seconds)
+SOLUTION: In Custom mode, add at bottom of lyrics: [End]
+          This forces Suno to stop after that point
+
+PROBLEM: Song sounds scary or dark
+SOLUTION: Emphasize "major key, happy, cheerful, bright" in style
+          Avoid minor keys or dramatic terms
+
+PROBLEM: Edge-TTS voice sounds robotic
+SOLUTION: Try different neural voices (Maisie, Aria, Sonia work best)
+          OR consider paid ElevenLabs for more natural sound
+
+PROBLEM: CTA is too fast or too slow
+SOLUTION: Edge-TTS speed is automatic, but you can:
+          - Add commas for pauses: "How many mice can YOU count? Tell us!"
+          - Use exclamation points for emphasis
+          - Try different voice (some naturally speak slower)
+
+
+================================================================================
+AUDIO EDITING (OPTIONAL)
+================================================================================
+
+IF YOU NEED TO TRIM OR ADJUST AUDIO:
+-------------------------------------
+
+Use Audacity (Free):
+1. Download Audacity (audacityteam.org)
+2. Import your MP3 files
+3. Trim silence at start/end
+4. Adjust volume levels if needed
+5. Export as MP3 (320kbps quality)
+
+OR use CapCut directly:
+1. Import audio into CapCut
+2. Trim in timeline
+3. Adjust volume
+4. Add fade in/out (0.2 second)
+
+
+================================================================================
+TIMING BREAKDOWN FOR VIDEO EDITING
+================================================================================
+
+FINAL AUDIO STRUCTURE:
+----------------------
+
+0:00-0:04 → "Three little mice, three little mice" (Scene 1: Hook)
+0:04-0:08 → "See how they run, see how they run" (Scene 2: Running)
+0:08-0:12 → "They all ran round the farmer's wife" (Scene 3: Wife spots)
+0:12-0:16 → "She gave them cheese and a" (Scene 4: Chase)
+0:16-0:20 → "slice of pie" (Scene 5: Giving cheese)
+0:20-0:24 → "Did you ever see such fun..." (Scene 6: Together)
+0:24-0:28 → CTA: "How many mice can YOU count? Tell us!" (Scene 7: CTA)
+
+NOTE: Exact timing may vary by 0.5-1 second based on your Suno generation.
+You'll fine-tune this in CapCut during editing!
+
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+Once you have both audio files:
+1. Verify both are in audio_v2/ folder
+2. Check audio quality and duration
+3. Proceed to FINAL_EDITING_GUIDE.txt for CapCut assembly
+
+ESTIMATED TIME:
+- Suno generation: 5-10 minutes (including selection)
+- Edge-TTS CTA: 2-3 minutes
+- Quality check: 2-3 minutes
+- Total: 10-15 minutes for audio production
+
+
+================================================================================
+RECOMMENDED SUNO STYLE FOR THIS PROJECT
+================================================================================
+
+Based on project tone (cozy, traditional, warm), we recommend:
+
+BEST CHOICE:
+"traditional nursery rhyme, acoustic guitar, gentle female vocals, British folk,
+warm and cozy, storytelling, ages 3-8, slow tempo 100 BPM"
+
+This style matches the wool/felt stop-motion aesthetic perfectly and creates
+the most authentic nursery rhyme feel for "Three Blind Mice"!
+
+
+================================================================================
+END OF GUIDE
+================================================================================

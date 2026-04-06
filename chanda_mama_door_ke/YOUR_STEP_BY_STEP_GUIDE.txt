@@ -1,0 +1,186 @@
+================================================================================
+CHANDA MAMA DOOR KE - YOUR COMPLETE STEP-BY-STEP GUIDE
+(Uncle Moon is Far Away)
+================================================================================
+
+Traditional Indian lullaby - PUBLIC DOMAIN (no copyright)
+Visual Style: Indian folk art puppet / wool felt stop-motion with night sky magic
+
+Total scenes to create: 6
+Estimated time: 30-60 minutes
+
+================================================================================
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open Higgsfield AI in your browser or app
+2. Make sure you're logged into your account
+3. Have this file open side-by-side for easy copy-paste
+4. Create a folder on your computer called "clips" to save your downloads
+
+================================================================================
+LYRICS (Hindi + English Translation)
+================================================================================
+
+चंदा मामा दूर के         Chanda mama door ke
+(Uncle Moon far away)
+
+पुए पकाए बूर के          Puye pakaye boor ke
+(Made sweet pua cakes)
+
+आप खाएं थाली में          Aap khaayen thaali mein
+(He eats from a plate)
+
+मुन्ने को दें प्याली में      Munne ko den pyaali mein
+(Gives the child a small cup)
+
+================================================================================
+PART 1: GENERATING IMAGES (Do all 6 scenes first)
+================================================================================
+
+SETTINGS:
+- Aspect Ratio: 9:16 (Portrait/Vertical) - CRITICAL FOR SHORTS
+- Model: Nano Banana Pro OR Seedream 4.5
+- Quality: High/Best
+
+VISUAL STYLE KEYWORDS (add to every prompt):
+wool puppet, felt texture, stop-motion animation style, handcrafted, Indian village night scene, moonlit, warm tones, child-friendly, 4K
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK - "Chanda mama door ke"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Beautiful glowing felt moon puppet with a gentle smiling face, hanging in a handcrafted night sky made of deep blue velvet fabric with tiny felt stars, miniature Indian village rooftop terrace below with tiny clay pots and fairy lights, stop-motion animation style, magical moonlit lighting, warm golden glow, wool and felt textures, 4K, child-friendly, dreamy lullaby atmosphere
+
+WHAT TO LOOK FOR:
+- Cute moon with a face (friendly, not scary)
+- Deep blue night sky
+- Indian rooftop terrace below
+- Magical, dreamy atmosphere
+- Warm golden moonlight
+
+SAVE AS: scene_01_hook.png
+
+-------------------------------------------------------------------------------
+SCENE 2: COOKING - "Puye pakaye boor ke"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Adorable moon character felt puppet sitting in a miniature celestial kitchen on a cloud, cooking tiny felt pua cakes on a miniature clay stove, golden sweet treats visible, stars around like kitchen helpers, Indian folk art style decorations, stop-motion animation style, warm golden lighting with blue night sky backdrop, handcrafted textures, 4K, child-friendly, whimsical and magical
+
+WHAT TO LOOK FOR:
+- Moon puppet in a cloud kitchen
+- Tiny pua cakes (golden rounds) being cooked
+- Stars as helpers
+- Indian cooking elements (clay stove)
+- Magical kitchen atmosphere
+
+SAVE AS: scene_02_cooking.png
+
+-------------------------------------------------------------------------------
+SCENE 3: EATING - "Aap khaayen thaali mein"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Happy moon felt puppet sitting cross-legged on a cloud, eating from a miniature golden thali plate filled with tiny felt pua cakes, Indian style dining setup with tiny brass utensils, stars and clouds around, deep blue velvet sky, stop-motion animation style, warm golden lighting, handcrafted textures, 4K, child-friendly, cozy and heartwarming
+
+WHAT TO LOOK FOR:
+- Moon eating from a thali (round plate)
+- Indian dining style (sitting on cloud)
+- Golden pua cakes on the plate
+- Brass/gold utensils
+- Happy, satisfied expression
+
+SAVE AS: scene_03_eating.png
+
+-------------------------------------------------------------------------------
+SCENE 4: SHARING - "Munne ko den pyaali mein"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Sweet moon felt puppet leaning down from the night sky, lovingly handing a tiny cup of pua cakes to a cute Indian toddler felt puppet on a rooftop terrace, child looking up with wonder and joy, miniature Indian village night scene with tiny lanterns, stop-motion animation style, magical moonbeam lighting, handcrafted textures, 4K, child-friendly, heartwarming sharing moment
+
+WHAT TO LOOK FOR:
+- Moon reaching down to child
+- Child on rooftop looking up with wonder
+- Small cup (pyaali) being passed down
+- Magical moonbeam connection
+- Most emotional scene - make it heartwarming!
+
+SAVE AS: scene_04_sharing.png
+
+-------------------------------------------------------------------------------
+SCENE 5: LULLABY - Child with Moon
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Peaceful Indian toddler felt puppet in tiny kurta pajama sleeping on a miniature charpai bed on a rooftop terrace, smiling moon puppet watching over from the sky, gentle moonbeam blanket of light, miniature Indian village at night with tiny lit windows, stars made of felt, stop-motion animation style, soft dreamy lighting, handcrafted textures, 4K, child-friendly, peaceful bedtime scene
+
+WHAT TO LOOK FOR:
+- Sleeping child on charpai (Indian bed)
+- Moon watching over protectively
+- Peaceful nighttime village
+- Gentle, lullaby atmosphere
+- Indian elements (charpai, kurta)
+
+SAVE AS: scene_05_lullaby.png
+
+-------------------------------------------------------------------------------
+SCENE 6: CTA / ENDING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Magical night scene with smiling moon felt puppet in starry sky, happy Indian toddler felt puppet waving from rooftop terrace, miniature Indian village at night with tiny glowing windows and lanterns, stars twinkling, stop-motion animation style, warm magical lighting, all characters made of wool felt and fabric, handcrafted aesthetic, 4K, joyful ending, child-friendly
+
+WHAT TO LOOK FOR:
+- Moon and child both looking at camera
+- Beautiful night village setting
+- Twinkling stars
+- Warm, complete ending feel
+- Magical atmosphere
+
+SAVE AS: scene_06_cta.png
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SETTINGS:
+- Duration: 4-6 seconds per clip
+- Keep movements SUBTLE for stop-motion feel
+
+SCENE 1: Moon puppet gently glows brighter, stars twinkle, subtle stop-motion movement, magical night atmosphere
+SCENE 2: Moon puppet stirs tiny pot, steam rises gently, stars shimmer, cozy stop-motion cooking movement
+SCENE 3: Moon puppet takes a bite, happy expression, gentle stop-motion eating movement, stars sparkle
+SCENE 4: Moon puppet slowly lowers cup to child, child reaches up, magical moonbeam, gentle stop-motion movement
+SCENE 5: Child puppet breathes peacefully, moon sways gently, stars twinkle softly, peaceful stop-motion movement
+SCENE 6: Moon and child look toward camera, gentle wave, stars twinkle, warm stop-motion movement
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+[ ] All 6 video clips downloaded?
+[ ] All clips are vertical (9:16)?
+[ ] Moon character consistent across scenes?
+[ ] Night sky/blue tones consistent?
+[ ] Stop-motion felt style maintained?
+[ ] Indian cultural elements visible?
+[ ] Lighting feels magical and moonlit?
+
+================================================================================
+PART 4: ORGANIZE FILES
+================================================================================
+
+clips/
+├── scene_01_hook.mp4
+├── scene_02_cooking.mp4
+├── scene_03_eating.mp4
+├── scene_04_sharing.mp4
+├── scene_05_lullaby.mp4
+└── scene_06_cta.mp4
+
+================================================================================
+                         GOOD LUCK! YOU'VE GOT THIS!
+================================================================================

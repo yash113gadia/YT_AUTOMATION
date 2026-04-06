@@ -1,0 +1,70 @@
+================================================================================
+LONDON BRIDGE IS FALLING DOWN - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+Target duration: ~23-24 seconds | CTA voiceover: ~4 seconds
+
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD
+-------------------------------------------------------------------------------
+"A dramatic yet cheerful children's nursery rhyme singing 'London Bridge is
+falling down' with an English folk feel, gentle guitar, bells, 23 seconds,
+child-friendly, dramatic then hopeful ending"
+
+OPTION B: CUSTOM LYRICS METHOD
+-------------------------------------------------------------------------------
+
+[Verse]
+London Bridge is falling down
+Falling down, falling down
+London Bridge is falling down
+My fair lady
+
+[Outro]
+Build it up with bricks so strong
+Bricks so strong, bricks so strong
+Build it up together now
+My fair lady
+
+STYLE DESCRIPTION:
+Dramatic yet cheerful English nursery rhyme, warm female vocal, acoustic guitar,
+gentle bells, English folk feel, slightly dramatic, 95 BPM, minor to major key
+shift, child-friendly, dramatic start to hopeful rebuilding ending
+
+
+================================================================================
+STEP 3: STYLE VARIATIONS
+================================================================================
+
+1. ENGLISH FOLK: "English folk song, guitar, penny whistle, traditional, 95 BPM"
+2. COZY BEDTIME: "Gentle lullaby, soft bells, warm sleepy voice, 80 BPM"
+3. DRAMATIC MARCH: "Marching drum, dramatic but gentle, building to hopeful, 100 BPM"
+4. ORCHESTRAL: "English orchestral, strings, brass fanfare at end, 90 BPM"
+5. STOP-MOTION STYLE: "Quirky plucked strings, tumbling percussion, whimsical, 100 BPM"
+
+
+================================================================================
+DOWNLOAD & CTA
+================================================================================
+
+Save to: audio_v2/london_bridge_sung_version.mp3
+
+CTA VOICEOVER:
+edge-tts --voice "en-GB-MaisieNeural" --text "What would YOU build? Tell us below!" --write-media "audio_v2/cta_maisie.mp3" --rate "+10%"
+
+(Using British voice for London Bridge!)
+
+
+================================================================================
+EXAMPLE SUNO PROMPTS
+================================================================================
+
+EXAMPLE 1: "English folk nursery rhyme, 'London Bridge is falling down', bells, guitar, dramatic to hopeful, 23 seconds"
+
+EXAMPLE 2: "Stop-motion animation English nursery rhyme, plucked strings, tumbling sounds, 'London Bridge', whimsical, 24 seconds"
+
+EXAMPLE 3: "Dramatic children's march, 'London Bridge is falling down, my fair lady', building to triumphant rebuilding, 23 seconds"

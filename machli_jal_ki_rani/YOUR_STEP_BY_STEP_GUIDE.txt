@@ -1,0 +1,276 @@
+================================================================================
+MACHLI JAL KI RANI HAI - YOUR COMPLETE STEP-BY-STEP GUIDE
+(Fish is the Queen of Water)
+================================================================================
+
+Traditional Indian nursery rhyme - PUBLIC DOMAIN (no copyright)
+Visual Style: Indian folk art puppet / wool felt stop-motion with Indian elements
+
+Total scenes to create: 6
+Estimated time: 30-60 minutes
+
+================================================================================
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open Higgsfield AI in your browser or app
+2. Make sure you're logged into your account
+3. Have this file open side-by-side for easy copy-paste
+4. Create a folder on your computer called "clips" to save your downloads
+
+================================================================================
+LYRICS (Hindi + English Translation)
+================================================================================
+
+मछली जल की रानी है      Machli jal ki rani hai
+(Fish is the queen of water)
+
+जीवन उसका पानी है       Jeevan uska paani hai
+(Water is her life)
+
+हाथ लगाओ डर जाएगी       Haath lagao dar jaayegi
+(Touch her and she'll get scared)
+
+बाहर निकालो मर जाएगी     Baahar nikalo mar jaayegi
+(Take her out and she'll die)
+
+================================================================================
+PART 1: GENERATING IMAGES (Do this for all 6 scenes first)
+================================================================================
+
+SETTINGS TO USE:
+- Aspect Ratio: 9:16 (Portrait/Vertical) - CRITICAL FOR YOUTUBE SHORTS
+- Model: Nano Banana Pro OR Seedream 4.5
+- Quality: High/Best available
+
+VISUAL STYLE KEYWORDS (add to every prompt):
+wool puppet, felt texture, stop-motion animation style, handcrafted, Indian folk art colors, warm tones, child-friendly, 4K
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK - "Machli jal ki rani hai"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Beautiful golden fish puppet made of shimmering felt and sequin fabric, big cute button eyes, swimming in a miniature pond set made of blue felt and paper waves, tiny lotus flowers made of pink felt, Indian folk art colors, stop-motion animation style, warm studio lighting, handcrafted, wool and felt textures, 4K, child-friendly, magical underwater scene
+
+WHAT TO LOOK FOR:
+- Cute golden fish made of felt/fabric
+- Blue water environment (felt/paper)
+- Indian aesthetic (lotus flowers, warm colors)
+- Handcrafted look
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_01_hook.png
+
+-------------------------------------------------------------------------------
+SCENE 2: QUEEN - "Jal ki rani hai"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Majestic golden fish felt puppet wearing a tiny fabric crown, surrounded by smaller colorful felt fish, miniature underwater kingdom set with felt coral and fabric seaweed, sparkling sequins like bubbles, Indian folk art color palette with rich golds oranges and turquoise, stop-motion animation style, warm lighting, handcrafted textures, 4K, child-friendly, regal and magical
+
+WHAT TO LOOK FOR:
+- Fish wearing a small crown (she's the queen!)
+- Smaller fish around her like subjects
+- Rich Indian colors (gold, turquoise, orange)
+- Underwater palace/kingdom feel
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_02_queen.png
+
+-------------------------------------------------------------------------------
+SCENE 3: WATER IS LIFE - "Jeevan uska paani hai"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Happy golden fish felt puppet splashing joyfully in a miniature pond set with blue felt water and droplets made of tiny glass beads, green felt lily pads, bright sunlight effect, Indian village pond backdrop with miniature clay huts, stop-motion animation style, warm golden lighting, handcrafted wool felt textures, 4K, child-friendly, joyful and alive
+
+WHAT TO LOOK FOR:
+- Fish looking happy and lively
+- Water splashes (beads/felt drops)
+- Bright, life-filled atmosphere
+- Indian village backdrop
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_03_water_life.png
+
+-------------------------------------------------------------------------------
+SCENE 4: DON'T TOUCH - "Haath lagao dar jaayegi"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Cute Indian child felt puppet with dark hair reaching toward a shy golden fish puppet who is swimming away scared, miniature pond set with blue felt water, child kneeling by the pond edge, gentle expression, Indian kurta fabric clothing on child, stop-motion animation style, soft warm lighting, handcrafted textures, 4K, child-friendly, gentle teaching moment
+
+WHAT TO LOOK FOR:
+- Indian child puppet reaching toward water
+- Fish looking shy/scared, swimming away
+- Gentle, teaching-moment atmosphere
+- Child wearing Indian clothes (kurta)
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_04_dont_touch.png
+
+-------------------------------------------------------------------------------
+SCENE 5: MORAL - "Baahar nikalo mar jaayegi"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Wise Indian grandmother felt puppet in colorful sari fabric, gently explaining to a young child felt puppet, pointing at a happy golden fish puppet safely swimming in a miniature pond, Indian garden setting with felt marigold flowers and tiny clay pots, stop-motion animation style, warm golden sunset lighting, handcrafted textures, 4K, child-friendly, heartwarming wisdom moment
+
+WHAT TO LOOK FOR:
+- Grandmother (nani/dadi) in sari explaining
+- Child listening attentively
+- Fish swimming safely in the pond
+- Indian garden with marigolds
+- Warm, wisdom-sharing atmosphere
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_05_moral.png
+
+-------------------------------------------------------------------------------
+SCENE 6: CTA / ENDING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Heartwarming group scene with golden fish felt puppet happily swimming in miniature pond, Indian child puppet and grandmother puppet waving at camera, miniature Indian village set with colorful fabric decorations, marigold garlands, stop-motion animation style, warm soft lighting, all characters made of wool felt and fabric, handcrafted aesthetic, 4K, joyful ending, child-friendly
+
+WHAT TO LOOK FOR:
+- ALL characters together (fish, child, grandmother)
+- Fish happy in water
+- Characters facing/waving at camera
+- Joyful, colorful Indian setting
+- Feels like a complete ending
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_06_cta.png
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+Use Higgsfield's Image-to-Video feature for each image.
+
+SETTINGS:
+- Duration: 4-6 seconds per clip
+- Keep movements SUBTLE and slightly JERKY for stop-motion feel
+
+-------------------------------------------------------------------------------
+SCENE 1 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_01_hook.png
+
+MOTION PROMPT:
+Fish puppet swims gracefully through felt water, tiny bubbles float upward, subtle stop-motion movement, gentle swaying of fabric seaweed
+
+SAVE AS: scene_01_hook.mp4
+
+-------------------------------------------------------------------------------
+SCENE 2 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_02_queen.png
+
+MOTION PROMPT:
+Queen fish puppet glides regally, smaller fish swim around her, crown sparkles slightly, gentle stop-motion underwater movement
+
+SAVE AS: scene_02_queen.mp4
+
+-------------------------------------------------------------------------------
+SCENE 3 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_03_water_life.png
+
+MOTION PROMPT:
+Fish puppet splashes happily, water droplets bounce, lily pads sway gently, joyful stop-motion movement, bright and alive
+
+SAVE AS: scene_03_water_life.mp4
+
+-------------------------------------------------------------------------------
+SCENE 4 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_04_dont_touch.png
+
+MOTION PROMPT:
+Child puppet slowly reaches hand toward water, fish puppet darts away shyly, gentle ripple in felt water, subtle stop-motion movement
+
+SAVE AS: scene_04_dont_touch.mp4
+
+-------------------------------------------------------------------------------
+SCENE 5 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_05_moral.png
+
+MOTION PROMPT:
+Grandmother puppet gestures wisely, child puppet nods understanding, fish swims peacefully in background, warm stop-motion movement
+
+SAVE AS: scene_05_moral.mp4
+
+-------------------------------------------------------------------------------
+SCENE 6 ANIMATION
+-------------------------------------------------------------------------------
+Upload: scene_06_cta.png
+
+MOTION PROMPT:
+All characters look toward camera, child and grandmother wave gently, fish does a happy flip in the pond, joyful stop-motion movement
+
+SAVE AS: scene_06_cta.mp4
+
+================================================================================
+PART 3: QUALITY CHECK
+================================================================================
+
+Before you finish, check each video clip:
+
+[ ] All 6 video clips downloaded?
+[ ] All clips are vertical (9:16)?
+[ ] Golden fish looks consistent across scenes?
+[ ] Stop-motion wool/felt style maintained?
+[ ] Indian cultural elements visible (sari, marigolds, lotus)?
+[ ] Movements are subtle, not too fast?
+[ ] Lighting feels warm and golden throughout?
+
+================================================================================
+PART 4: ORGANIZE YOUR FILES
+================================================================================
+
+Your final folder should look like this:
+
+clips/
+├── scene_01_hook.mp4
+├── scene_02_queen.mp4
+├── scene_03_water_life.mp4
+├── scene_04_dont_touch.mp4
+├── scene_05_moral.mp4
+└── scene_06_cta.mp4
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS
+================================================================================
+
+SCENE 1: Beautiful golden fish puppet made of shimmering felt and sequin fabric, big cute button eyes, swimming in a miniature pond set made of blue felt and paper waves, tiny lotus flowers made of pink felt, Indian folk art colors, stop-motion animation style, warm studio lighting, handcrafted, wool and felt textures, 4K, child-friendly, magical underwater scene
+
+SCENE 2: Majestic golden fish felt puppet wearing a tiny fabric crown, surrounded by smaller colorful felt fish, miniature underwater kingdom set with felt coral and fabric seaweed, sparkling sequins like bubbles, Indian folk art color palette with rich golds oranges and turquoise, stop-motion animation style, warm lighting, handcrafted textures, 4K, child-friendly, regal and magical
+
+SCENE 3: Happy golden fish felt puppet splashing joyfully in a miniature pond set with blue felt water and droplets made of tiny glass beads, green felt lily pads, bright sunlight effect, Indian village pond backdrop with miniature clay huts, stop-motion animation style, warm golden lighting, handcrafted wool felt textures, 4K, child-friendly, joyful and alive
+
+SCENE 4: Cute Indian child felt puppet with dark hair reaching toward a shy golden fish puppet who is swimming away scared, miniature pond set with blue felt water, child kneeling by the pond edge, gentle expression, Indian kurta fabric clothing on child, stop-motion animation style, soft warm lighting, handcrafted textures, 4K, child-friendly, gentle teaching moment
+
+SCENE 5: Wise Indian grandmother felt puppet in colorful sari fabric, gently explaining to a young child felt puppet, pointing at a happy golden fish puppet safely swimming in a miniature pond, Indian garden setting with felt marigold flowers and tiny clay pots, stop-motion animation style, warm golden sunset lighting, handcrafted textures, 4K, child-friendly, heartwarming wisdom moment
+
+SCENE 6: Heartwarming group scene with golden fish felt puppet happily swimming in miniature pond, Indian child puppet and grandmother puppet waving at camera, miniature Indian village set with colorful fabric decorations, marigold garlands, stop-motion animation style, warm soft lighting, all characters made of wool felt and fabric, handcrafted aesthetic, 4K, joyful ending, child-friendly
+
+================================================================================
+ALL ANIMATION PROMPTS
+================================================================================
+
+SCENE 1: Fish puppet swims gracefully through felt water, tiny bubbles float upward, subtle stop-motion movement, gentle swaying of fabric seaweed
+SCENE 2: Queen fish puppet glides regally, smaller fish swim around her, crown sparkles slightly, gentle stop-motion underwater movement
+SCENE 3: Fish puppet splashes happily, water droplets bounce, lily pads sway gently, joyful stop-motion movement, bright and alive
+SCENE 4: Child puppet slowly reaches hand toward water, fish puppet darts away shyly, gentle ripple in felt water, subtle stop-motion movement
+SCENE 5: Grandmother puppet gestures wisely, child puppet nods understanding, fish swims peacefully in background, warm stop-motion movement
+SCENE 6: All characters look toward camera, child and grandmother wave gently, fish does a happy flip in the pond, joyful stop-motion movement
+
+================================================================================
+                         GOOD LUCK! YOU'VE GOT THIS!
+================================================================================
+
+When you're done, just say "clips are ready" and we'll continue to editing!

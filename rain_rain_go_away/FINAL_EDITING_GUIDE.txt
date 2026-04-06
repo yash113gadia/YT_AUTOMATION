@@ -1,0 +1,77 @@
+================================================================================
+RAIN RAIN GO AWAY - FINAL EDITING GUIDE
+CapCut Assembly + YouTube Upload
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/rain_rain_sung_version.mp3 (~23-24 seconds)
+- CTA Ending: audio_v2/cta_ana.mp3 (~4 seconds)
+- Total Duration: ~27-28 seconds
+
+
+================================================================================
+SCENE TIMING BREAKDOWN
+================================================================================
+
+SCENE 1: HOOK — 0:00-0:04 | "Rain, rain, go away"
+Visual: Rainy village, puddles forming | Clip: scene_01_hook.mp4
+
+SCENE 2: WINDOW — 0:04-0:08 | "Come again another day"
+Visual: Johnny looking sadly out rainy window | Clip: scene_02_window.mp4
+
+SCENE 3: WISHES — 0:08-0:12 | (wishing)
+Visual: Johnny making a wish, eyes closed | Clip: scene_03_wishes.mp4
+
+SCENE 4: WANTS_TO_PLAY — 0:12-0:16 | "Little Johnny wants to play"
+Visual: Ready to go with boots and toys | Clip: scene_04_wants_to_play.mp4
+
+SCENE 5: SUN_COMES — 0:16-0:20 | "Rain, rain, go away"
+Visual: Sun breaking through clouds! | Clip: scene_05_sun_comes.mp4
+
+SCENE 6: RAINBOW — 0:20-0:24 | (joyful ending)
+Visual: Rainbow! Johnny runs outside splashing | Clip: scene_06_rainbow.mp4
+
+SCENE 7: CTA — 0:24-0:28 | "Do YOU like playing in the rain? Tell us!"
+Visual: Johnny jumping in puddles, rainbow | Clip: scene_07_cta.mp4
+
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT → 9:16, 1080x1920, 30fps
+STEP 2: IMPORT all 7 clips + 2 audio files
+STEP 3: BUILD TIMELINE - clips in order, 4 sec each, sync audio
+STEP 4: TRANSITIONS - moody dissolves for rain, BRIGHT dramatic cut for sunshine (Scene 4→5)
+STEP 5: CAPTIONS - Bold white, blue outline, 40-60pt
+  Scene 1: "Rain, rain, go away!"
+  Scene 2: "Come again another day"
+  Scene 3: "Please..."
+  Scene 4: "Little Johnny wants to play!"
+  Scene 5: "The sun came out!"
+  Scene 6: "RAINBOW!"
+  Scene 7: "Do YOU like the rain?"
+STEP 6: SFX - Rain sounds (Scenes 1-4), thunder gentle rumble, sunshine sparkle ding, splash (15-20%)
+STEP 7: COLOR GRADING - CRITICAL: Scenes 1-4 grey/cool/desaturated, Scenes 5-7 bright/warm/saturated
+STEP 8: FINAL REVIEW - weather transition must be dramatic and satisfying
+STEP 9: EXPORT → 1080x1920, 30fps, MP4 H.264
+
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE: Rain Rain Go Away | Kids Song
+
+DESCRIPTION:
+Rain rain go away! Little Johnny wants to play! Watch the sun come out and
+the rainbow appear in this adorable stop-motion nursery rhyme!
+Do YOU like playing in the rain? Tell us!
+
+#Shorts #NurseryRhymes #KidsSongs #RainRainGoAway #BedtimeStories
+#KidsContent #ChildrensSongs #StopMotion #Preschool #Rainbow
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" (COPPA REQUIRED)
+- Category: Education
+- Thumbnail: Frame from Scene 6 (rainbow + Johnny running outside)

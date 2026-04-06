@@ -1,0 +1,360 @@
+================================================================================
+BAA BAA BLACK SHEEP - YOUR COMPLETE STEP-BY-STEP GUIDE
+================================================================================
+
+This guide tells you exactly what to do in Higgsfield AI to create your
+wool stop-motion style video clips.
+
+Total scenes to create: 7
+Estimated time: 30-60 minutes (depending on generation speed)
+
+================================================================================
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open Higgsfield AI in your browser or app
+2. Make sure you're logged into your account
+3. Have this file open side-by-side for easy copy-paste
+4. Create a folder on your computer called "baa_baa_clips" to save your downloads
+
+================================================================================
+PART 1: GENERATING IMAGES (Do this for all 7 scenes first)
+================================================================================
+
+SETTINGS TO USE:
+- Aspect Ratio: 9:16 (Portrait/Vertical) - THIS IS CRITICAL FOR YOUTUBE SHORTS
+- Model: Nano Banana Pro OR Seedream 4.5 (whichever gives better results)
+- Quality: High/Best available
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Adorable black sheep puppet made of fluffy wool and felt, big cute button eyes, stop-motion animation style, looking directly at camera, miniature handcrafted farm set in background, soft warm studio lighting, wool textures, cozy craft aesthetic, 4K, Aardman animation style, child-friendly
+
+WHAT TO LOOK FOR:
+- Cute black sheep made of wool/felt
+- Button eyes visible
+- Looking at camera
+- Warm, cozy lighting
+- Handcrafted/craft look
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_01_hook.png
+
+-------------------------------------------------------------------------------
+SCENE 2: QUESTION
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Stop-motion felt farmer puppet in brown fabric clothing approaching a fluffy wool black sheep, miniature handcrafted English countryside set with felt grass and tiny fabric cottages, warm soft lighting, craft materials texture, wool stop-motion animation style, 4K, Shaun the Sheep aesthetic, child-friendly
+
+WHAT TO LOOK FOR:
+- Farmer made of felt/fabric
+- Black sheep similar to Scene 1
+- Countryside miniature set
+- Both characters visible
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_02_question.png
+
+-------------------------------------------------------------------------------
+SCENE 3: ANSWER
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Proud wool black sheep puppet standing next to three tiny burlap bags overflowing with white cotton wool, handcrafted miniature barn set made of cardboard and fabric, stop-motion animation style, warm cozy lighting, textured felt and wool materials, 4K, craft aesthetic, child-friendly
+
+WHAT TO LOOK FOR:
+- Black sheep looking proud/happy
+- THREE bags of wool clearly visible (important!)
+- Barn/farm setting
+- Bags should be overflowing with white wool
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_03_answer.png
+
+-------------------------------------------------------------------------------
+SCENE 4: MASTER
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Kind gentleman felt puppet in vintage fabric clothing receiving a tiny wool bag from a fluffy black sheep puppet, miniature cobblestone village set made of clay and felt, stop-motion animation style, soft warm lighting, handcrafted textures, 4K, Aardman style, child-friendly
+
+WHAT TO LOOK FOR:
+- Well-dressed gentleman puppet
+- Receiving/holding a wool bag
+- Black sheep nearby
+- Village street setting
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_04_master.png
+
+-------------------------------------------------------------------------------
+SCENE 5: DAME
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Warm-hearted woman felt puppet in fabric dress accepting a bag of wool at a miniature cottage doorway, tiny handcrafted flower garden with felt roses, stop-motion animation style, cozy warm lighting, craft materials, wool and fabric textures, 4K, child-friendly, heartwarming
+
+WHAT TO LOOK FOR:
+- Kind-looking woman puppet
+- At a cottage door
+- Flower garden visible
+- Holding/receiving wool bag
+- Warm, inviting atmosphere
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_05_dame.png
+
+-------------------------------------------------------------------------------
+SCENE 6: LITTLE BOY
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Joyful young boy felt puppet with rosy cheeks hugging a soft wool bag, friendly black sheep wool puppet beside him, miniature country lane set with tiny wooden fence and felt trees, stop-motion animation style, warm golden lighting, handcrafted textures, 4K, emotional, child-friendly
+
+WHAT TO LOOK FOR:
+- Young boy puppet (looks happy!)
+- Hugging the wool bag
+- Black sheep next to him
+- Country lane with fence
+- Warm, emotional feeling
+
+THIS IS THE EMOTIONAL CLIMAX - MAKE SURE IT LOOKS HEARTWARMING!
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_06_littleboy.png
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA / ENDING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Heartwarming group scene with wool black sheep puppet, felt farmer, woman, and boy puppets all together in miniature English village square set, stop-motion animation style, warm soft lighting, all characters made of wool felt and fabric, handcrafted craft aesthetic, 4K, joyful ending, child-friendly
+
+WHAT TO LOOK FOR:
+- ALL FOUR characters together (sheep, farmer/master, dame, boy)
+- Group shot - everyone visible
+- Happy, warm atmosphere
+- Village setting
+
+THIS IS YOUR FINALE - MAKE IT FEEL COMPLETE AND JOYFUL!
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_07_cta.png
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+Now take each image and turn it into a short video clip using Higgsfield's
+Image-to-Video feature.
+
+SETTINGS:
+- Duration: 4-6 seconds per clip (you'll trim in editing)
+- Keep movements SUBTLE and slightly JERKY for stop-motion feel
+
+-------------------------------------------------------------------------------
+SCENE 1 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_01_hook.png
+
+MOTION PROMPT:
+Sheep puppet blinks slowly, subtle head tilt toward camera, wool texture gently shifts, stop-motion style movement
+
+SAVE AS: scene_01_hook.mp4
+
+-------------------------------------------------------------------------------
+SCENE 2 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_02_question.png
+
+MOTION PROMPT:
+Farmer puppet takes small step toward sheep, sheep turns head slightly, subtle stop-motion jerky movement, felt grass sways gently
+
+SAVE AS: scene_02_question.mp4
+
+-------------------------------------------------------------------------------
+SCENE 3 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_03_answer.png
+
+MOTION PROMPT:
+Sheep puppet nods head proudly, wool bags shift slightly, subtle proud posture, stop-motion animation movement
+
+SAVE AS: scene_03_answer.mp4
+
+-------------------------------------------------------------------------------
+SCENE 4 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_04_master.png
+
+MOTION PROMPT:
+Gentleman puppet receives wool bag with grateful nod, sheep watches, subtle stop-motion movement, warm atmosphere
+
+SAVE AS: scene_04_master.mp4
+
+-------------------------------------------------------------------------------
+SCENE 5 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_05_dame.png
+
+MOTION PROMPT:
+Woman puppet accepts wool bag with gentle smile, touches the soft wool, felt flowers sway slightly, cozy stop-motion movement
+
+SAVE AS: scene_05_dame.mp4
+
+-------------------------------------------------------------------------------
+SCENE 6 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_06_littleboy.png
+
+MOTION PROMPT:
+Boy puppet hugs wool bag happily, sheep nuzzles closer to boy, warm emotional moment, gentle stop-motion movement
+
+SAVE AS: scene_06_littleboy.mp4
+
+-------------------------------------------------------------------------------
+SCENE 7 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_07_cta.png
+
+MOTION PROMPT:
+All puppets look toward camera together, subtle happy movements, warm community feeling, gentle stop-motion sway
+
+SAVE AS: scene_07_cta.mp4
+
+================================================================================
+PART 3: QUALITY CHECK BEFORE MOVING ON
+================================================================================
+
+Before you finish, check each video clip:
+
+[ ] All 7 video clips downloaded?
+[ ] All clips are vertical (9:16)?
+[ ] Black sheep looks consistent across scenes?
+[ ] Stop-motion wool/felt style maintained?
+[ ] Movements are subtle, not too fast?
+[ ] No weird artifacts or glitches?
+[ ] Lighting feels warm and cozy throughout?
+
+================================================================================
+PART 4: ORGANIZE YOUR FILES
+================================================================================
+
+Your final folder should look like this:
+
+baa_baa_clips/
+├── scene_01_hook.mp4
+├── scene_02_question.mp4
+├── scene_03_answer.mp4
+├── scene_04_master.mp4
+├── scene_05_dame.mp4
+├── scene_06_littleboy.mp4
+└── scene_07_cta.mp4
+
+Optional (keep as backup):
+├── scene_01_hook.png
+├── scene_02_question.png
+├── scene_03_answer.png
+├── scene_04_master.png
+├── scene_05_dame.png
+├── scene_06_littleboy.png
+└── scene_07_cta.png
+
+================================================================================
+PART 5: WHAT TO DO NEXT
+================================================================================
+
+Once you have all 7 video clips:
+
+1. Move/copy them to your project folder:
+   /Users/squanchy/Projects/YT_AUTOMATION/baa_baa_black_sheep/clips/
+
+2. Come back and tell me "clips are ready"
+
+3. I will then help you with:
+   - Phase 5: Video Assembly in CapCut (combining clips + audio)
+   - Phase 6: Adding background music and sound effects
+   - Phase 7: Export settings and YouTube upload optimization
+
+================================================================================
+TROUBLESHOOTING TIPS
+================================================================================
+
+IF THE SHEEP LOOKS DIFFERENT IN EACH SCENE:
+- Try adding more specific details: "black wool sheep puppet with round button eyes, fluffy texture, small ears"
+- Use Higgsfield's Inpaint tool to fix inconsistencies
+- Generate more variations and pick the most consistent ones
+
+IF THE STOP-MOTION LOOK ISN'T WORKING:
+- Add these keywords: "claymation, puppet animation, handmade craft, miniature diorama"
+- Remove "4K" if it's making it too realistic
+- Add "Aardman studios style" or "Shaun the Sheep style"
+
+IF ANIMATIONS ARE TOO SMOOTH (not stop-motion feeling):
+- Keep motion prompts very simple and subtle
+- Use words like "jerky movement" or "frame-by-frame animation feel"
+- Shorter duration clips (3-4 sec) often look more stop-motion
+
+IF IMAGE GENERATION IS SLOW:
+- Generate all 7 images first, then do all 7 animations
+- Work in batches rather than waiting for each one
+
+================================================================================
+QUICK REFERENCE: ALL PROMPTS IN ONE PLACE
+================================================================================
+
+SCENE 1:
+Adorable black sheep puppet made of fluffy wool and felt, big cute button eyes, stop-motion animation style, looking directly at camera, miniature handcrafted farm set in background, soft warm studio lighting, wool textures, cozy craft aesthetic, 4K, Aardman animation style, child-friendly
+
+SCENE 2:
+Stop-motion felt farmer puppet in brown fabric clothing approaching a fluffy wool black sheep, miniature handcrafted English countryside set with felt grass and tiny fabric cottages, warm soft lighting, craft materials texture, wool stop-motion animation style, 4K, Shaun the Sheep aesthetic, child-friendly
+
+SCENE 3:
+Proud wool black sheep puppet standing next to three tiny burlap bags overflowing with white cotton wool, handcrafted miniature barn set made of cardboard and fabric, stop-motion animation style, warm cozy lighting, textured felt and wool materials, 4K, craft aesthetic, child-friendly
+
+SCENE 4:
+Kind gentleman felt puppet in vintage fabric clothing receiving a tiny wool bag from a fluffy black sheep puppet, miniature cobblestone village set made of clay and felt, stop-motion animation style, soft warm lighting, handcrafted textures, 4K, Aardman style, child-friendly
+
+SCENE 5:
+Warm-hearted woman felt puppet in fabric dress accepting a bag of wool at a miniature cottage doorway, tiny handcrafted flower garden with felt roses, stop-motion animation style, cozy warm lighting, craft materials, wool and fabric textures, 4K, child-friendly, heartwarming
+
+SCENE 6:
+Joyful young boy felt puppet with rosy cheeks hugging a soft wool bag, friendly black sheep wool puppet beside him, miniature country lane set with tiny wooden fence and felt trees, stop-motion animation style, warm golden lighting, handcrafted textures, 4K, emotional, child-friendly
+
+SCENE 7:
+Heartwarming group scene with wool black sheep puppet, felt farmer, woman, and boy puppets all together in miniature English village square set, stop-motion animation style, warm soft lighting, all characters made of wool felt and fabric, handcrafted craft aesthetic, 4K, joyful ending, child-friendly
+
+================================================================================
+ANIMATION PROMPTS QUICK REFERENCE
+================================================================================
+
+SCENE 1: Sheep puppet blinks slowly, subtle head tilt toward camera, wool texture gently shifts, stop-motion style movement
+
+SCENE 2: Farmer puppet takes small step toward sheep, sheep turns head slightly, subtle stop-motion jerky movement, felt grass sways gently
+
+SCENE 3: Sheep puppet nods head proudly, wool bags shift slightly, subtle proud posture, stop-motion animation movement
+
+SCENE 4: Gentleman puppet receives wool bag with grateful nod, sheep watches, subtle stop-motion movement, warm atmosphere
+
+SCENE 5: Woman puppet accepts wool bag with gentle smile, touches the soft wool, felt flowers sway slightly, cozy stop-motion movement
+
+SCENE 6: Boy puppet hugs wool bag happily, sheep nuzzles closer to boy, warm emotional moment, gentle stop-motion movement
+
+SCENE 7: All puppets look toward camera together, subtle happy movements, warm community feeling, gentle stop-motion sway
+
+================================================================================
+                         GOOD LUCK! YOU'VE GOT THIS!
+================================================================================
+
+When you're done, just say "clips are ready" and we'll continue to editing!

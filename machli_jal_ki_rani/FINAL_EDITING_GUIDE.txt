@@ -1,0 +1,179 @@
+================================================================================
+MACHLI JAL KI RANI HAI - FINAL EDITING GUIDE
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/machli_sung_version.mp3 (~20-25 seconds)
+- CTA Ending: audio_v2/cta_voice.mp3 (~4 seconds)
+- Total Duration: ~28 seconds
+
+================================================================================
+SCENE TIMING BREAKDOWN (Match visuals to these timestamps)
+================================================================================
+
+SCENE 1: HOOK - "Machli jal ki rani hai"
+-------------------------------------------
+Timestamp:    0:00 - 0:05 (5 seconds)
+Lyrics:       "Machli jal ki rani hai"
+Translation:  "Fish is the queen of water"
+Visual:       Golden fish puppet swimming in felt pond
+Camera Move:  Slow zoom in on fish
+Clip Name:    scene_01_hook.mp4
+
+SCENE 2: QUEEN - "Jal ki rani hai"
+-------------------------------------------
+Timestamp:    0:05 - 0:10 (5 seconds)
+Lyrics:       "Jal ki rani hai" (extended/repeated)
+Translation:  "Queen of water"
+Visual:       Fish with crown, surrounded by smaller fish
+Camera Move:  Gentle pan across underwater kingdom
+Clip Name:    scene_02_queen.mp4
+
+SCENE 3: WATER IS LIFE - "Jeevan uska paani hai"
+-------------------------------------------
+Timestamp:    0:10 - 0:15 (5 seconds)
+Lyrics:       "Jeevan uska paani hai"
+Translation:  "Water is her life"
+Visual:       Fish splashing happily in the pond
+Camera Move:  Slight push-in, bright and lively
+Clip Name:    scene_03_water_life.mp4
+
+SCENE 4: DON'T TOUCH - "Haath lagao dar jaayegi"
+-------------------------------------------
+Timestamp:    0:15 - 0:20 (5 seconds)
+Lyrics:       "Haath lagao dar jaayegi"
+Translation:  "Touch her and she'll get scared"
+Visual:       Child reaching, fish swimming away scared
+Camera Move:  Gentle zoom on the interaction
+Clip Name:    scene_04_dont_touch.mp4
+
+SCENE 5: MORAL - "Baahar nikalo mar jaayegi"
+-------------------------------------------
+Timestamp:    0:20 - 0:25 (5 seconds)
+Lyrics:       "Baahar nikalo mar jaayegi"
+Translation:  "Take her out and she'll die"
+Visual:       Grandmother explaining to child, fish safe in pond
+Camera Move:  Slow dolly showing all three
+Clip Name:    scene_05_moral.mp4
+
+SCENE 6: CTA (Call-to-Action)
+-------------------------------------------
+Timestamp:    0:25 - 0:29 (4 seconds)
+Audio:        cta_voice.mp3 (separate file, add after song)
+Text:         "Which sea animal is YOUR favorite? Tell us below!"
+Visual:       Group scene, everyone happy, fish swimming
+Camera Move:  Static or gentle zoom out
+Clip Name:    scene_06_cta.mp4
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT
+1. Open CapCut
+2. Create New Project
+3. Set aspect ratio: 9:16 (Portrait)
+4. Set resolution: 1080 x 1920
+5. Set frame rate: 30fps
+
+STEP 2: IMPORT FILES
+Audio:
+├── machli_sung_version.mp3    (main song)
+└── cta_voice.mp3              (ending CTA)
+
+Video Clips:
+├── scene_01_hook.mp4
+├── scene_02_queen.mp4
+├── scene_03_water_life.mp4
+├── scene_04_dont_touch.mp4
+├── scene_05_moral.mp4
+└── scene_06_cta.mp4
+
+STEP 3: BUILD TIMELINE
+1. Drag machli_sung_version.mp3 to the audio track
+2. Drag cta_voice.mp3 right after (at ~0:25)
+3. Add video clips on top, matching these times:
+
+   [0:00]──[0:05]──[0:10]──[0:15]──[0:20]──[0:25]──[0:29]
+     │       │       │       │       │       │       │
+   HOOK   QUEEN   WATER   TOUCH   MORAL    CTA    END
+
+4. Trim each video clip to 5 seconds (CTA = 4 seconds)
+
+STEP 4: ADD TRANSITIONS
+Between each scene: Cross Dissolve (0.3 - 0.5 seconds)
+Keep it smooth and gentle for kids
+
+STEP 5: ADD CAPTIONS (BILINGUAL)
+Use CapCut Auto Captions OR add manually:
+
+0:00 - 0:05: "Machli jal ki rani hai" / "Fish is the queen of water"
+0:05 - 0:10: "Jal ki rani hai"
+0:10 - 0:15: "Jeevan uska paani hai" / "Water is her life"
+0:15 - 0:20: "Haath lagao dar jaayegi" / "She gets scared if you touch"
+0:20 - 0:25: "Baahar nikalo mar jaayegi" / "She won't survive outside"
+0:25 - 0:29: "Which sea animal is YOUR favorite?"
+
+Caption Style:
+- Font: Bold, rounded (kid-friendly)
+- Size: 40-60pt
+- Color: White with black outline
+- Position: Center, safe zone
+
+STEP 6: ADD SFX (Optional)
+- Gentle water/pond ambience (5-10% volume)
+- Bubble sounds during fish close-ups
+- Gentle splash when fish swims away
+
+Free SFX: Pixabay.com/sound-effects, Freesound.org
+
+STEP 7: COLOR GRADING
+- Boost blues and teals slightly (water theme)
+- Warm golden tones for Indian village scenes
+- Bright and inviting overall
+- CapCut Filter: "Warm" or "Aqua" at 30-40%
+
+STEP 8: FINAL REVIEW
+[ ] Total duration ~29 seconds (under 60)
+[ ] Video is 9:16 vertical
+[ ] All clips sync with audio
+[ ] Captions readable and centered
+[ ] No jarring transitions
+[ ] Colors feel warm and watery
+[ ] Audio levels balanced
+
+STEP 9: EXPORT
+- Resolution: 1080 x 1920
+- Frame Rate: 30fps
+- Format: MP4 (H.264)
+- Quality: High
+- Save as: machli_jal_ki_rani_FINAL.mp4
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE (under 40 chars):
+Machli Jal Ki Rani Hai | Kids Rhyme
+
+DESCRIPTION:
+Machli Jal Ki Rani Hai - a classic Hindi nursery rhyme for kids!
+
+Which sea animal is YOUR favorite? Comment below!
+
+#Shorts #NurseryRhymes #HindiRhymes #KidsSongs #MachliJalKiRani #IndianNurseryRhymes #HindiPoem #ChildrensSongs
+
+Subscribe for more Hindi nursery rhymes!
+
+TAGS:
+machli jal ki rani hai, hindi nursery rhymes, indian nursery rhyme,
+kids songs hindi, children's music hindi, hindi poem for kids,
+fish song for kids, toddler songs hindi, preschool hindi songs
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" (COPPA REQUIRED)
+- Category: Education or Entertainment
+- Language: Hindi (or English if bilingual captions)
+- Thumbnail: Scene 1 or Scene 2 (fish queen) image
+
+================================================================================

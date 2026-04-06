@@ -1,0 +1,116 @@
+================================================================================
+ALOO KACHALOO BETA - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+STEP 1: GO TO SUNO AI
+================================================================================
+1. Open https://suno.com
+2. Sign up / log in
+3. Click "Create"
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD (Recommended)
+-------------------------------------
+A playful, fun Hindi children's nursery rhyme singing "Aloo Kachaloo Beta Kahan Gaye The" in a cheerful Indian female voice, tabla rhythm, clapping, bouncy and fun, humorous, suitable for toddlers, traditional Indian nursery rhyme melody
+
+OPTION B: CUSTOM LYRICS METHOD
+-------------------------------------
+1. Toggle ON "Custom" mode
+2. In LYRICS box:
+
+[Verse 1]
+Aloo kachaloo beta, kahan gaye the
+Bandar ki jhopdi mein
+
+[Verse 2]
+Wahan kya kiya, tabla bajaya
+Tabla kisne suna, mummy ne suna
+
+[Verse 3]
+Mummy ne kya kiya
+Kaan pakadke maara!
+
+[Outro]
+Aloo kachaloo beta
+Aloo kachaloo!
+
+3. In STYLE box:
+
+Playful Hindi children's nursery rhyme, cheerful Indian female vocal, bouncy tabla rhythm, hand clapping, fun and humorous, catchy, traditional Indian melody, suitable for kids age 3-7
+
+================================================================================
+STEP 3: STYLE VARIATIONS
+================================================================================
+
+PLAYFUL FUN (BEST FOR THIS RHYME):
+Fun bouncy Hindi nursery rhyme, cheerful female voice, hand clapping, tabla beats, playful and mischievous, funny children's song, catchy melody
+
+CALL-AND-RESPONSE:
+Hindi children's call-and-response nursery rhyme, question-answer format, cheerful female voice asking, childlike voice answering, tabla, fun and interactive
+
+COMEDY VERSION:
+Funny Hindi children's song, exaggerated expressions in voice, playful tabla, silly sound effects, lighthearted, comedic nursery rhyme
+
+STOP-MOTION MATCH:
+Whimsical quirky Indian nursery rhyme, fun female voice, toy tabla, bouncy music box, handcrafted playful feel, stop-motion animation soundtrack
+
+================================================================================
+STEP 4: TIPS
+================================================================================
+
+1. GENERATE 3-4 VERSIONS - pick the most fun/catchy one
+2. TARGET LENGTH: 25-35 seconds
+3. LISTEN FOR:
+   - Call-and-response feel (question/answer rhythm)
+   - Fun, bouncy energy
+   - Clear Hindi pronunciation
+   - Tabla should be prominent (it's in the lyrics!)
+4. AVOID: "sad", "slow", "dramatic", "classical"
+
+================================================================================
+STEP 5: DOWNLOAD
+================================================================================
+Save to: aloo_kachaloo_beta/audio_v2/aloo_kachaloo_sung.mp3
+
+================================================================================
+CTA VOICE
+================================================================================
+
+edge-tts --voice "en-US-AnaNeural" --text "Have YOU ever been caught being naughty? Tell us below!" --write-media audio_v2/cta_voice.mp3
+
+HINDI VERSION:
+edge-tts --voice "hi-IN-SwaraNeural" --text "Kya aap bhi kabhi pakde gaye hain? Neeche batao!" --write-media audio_v2/cta_hindi.mp3
+
+================================================================================
+AUDIO SOURCING - COPYRIGHT FREE
+================================================================================
+
+TRADITIONAL INDIAN FOLK RHYME - public domain, no copyright.
+
+WHERE TO FIND FREE AUDIO:
+1. Suno AI - Generate your own (recommended)
+2. Pixabay Music - Search "aloo kachaloo" or "Indian children's song"
+3. YouTube Audio Library - Fun Indian nursery rhymes
+4. Edge-TTS - hi-IN-SwaraNeural for narrated version
+
+SFX TO DOWNLOAD:
+- Tabla drum sounds
+- Hand clapping
+- Monkey chattering (cute)
+- Ear-pulling comedic sound effect
+- Children laughing
+
+================================================================================
+EXAMPLE SUNO PROMPTS
+================================================================================
+
+PROMPT 1: Fun playful Hindi nursery rhyme, "Aloo Kachaloo Beta", cheerful female voice, bouncy tabla, hand clapping, catchy and humorous, children's song
+
+PROMPT 2: Traditional Hindi "Aloo Kachaloo Beta Kahan Gaye The" with call-and-response melody, fun cheerful voice, tabla rhythm, playful and mischievous, perfect for toddlers
+
+PROMPT 3: Whimsical funny Indian nursery rhyme, "Aloo Kachaloo", playful female voice, toy tabla, comedy timing, bouncy and fun, stop-motion animation soundtrack
+
+================================================================================

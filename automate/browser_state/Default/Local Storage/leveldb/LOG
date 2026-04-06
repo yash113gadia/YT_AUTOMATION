@@ -1,0 +1,5 @@
+2026/02/13-18:31:05.837 21e3c9 Creating DB /Users/squanchy/Projects/active/YT_AUTOMATION/automate/browser_state/Default/Local Storage/leveldb since it was missing.
+2026/02/13-18:31:05.846 21e3c9 Reusing MANIFEST /Users/squanchy/Projects/active/YT_AUTOMATION/automate/browser_state/Default/Local Storage/leveldb/MANIFEST-000001
+2026/02/13-18:31:26.407 21e3c9 Level-0 table #5: started
+2026/02/13-18:31:26.411 21e3c9 Level-0 table #5: 178857 bytes OK
+2026/02/13-18:31:26.412 21e3c9 Delete type=0 #3

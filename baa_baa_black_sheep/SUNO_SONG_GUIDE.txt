@@ -1,0 +1,145 @@
+================================================================================
+BAA BAA BLACK SHEEP - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+STEP 1: GO TO SUNO AI
+================================================================================
+
+1. Open https://suno.com in your browser
+2. Sign up for a free account (you get 50 free credits/day)
+3. Click "Create" to start a new song
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD (Recommended)
+-------------------------------------
+In the prompt box, type:
+
+A sweet, gentle children's nursery rhyme singing "Baa Baa Black Sheep" in a warm female voice, soft acoustic guitar and xylophone, lullaby style, innocent and pure, suitable for toddlers, traditional melody
+
+Then click "Create" and let Suno generate it.
+
+
+OPTION B: CUSTOM LYRICS METHOD
+-------------------------------------
+1. Toggle ON "Custom" mode
+2. In the LYRICS box, paste:
+
+[Verse]
+Baa, baa, black sheep, have you any wool?
+Yes sir, yes sir, three bags full
+
+[Verse]
+One for the master, one for the dame
+And one for the little boy who lives down the lane
+
+[Outro]
+Baa, baa, black sheep, have you any wool?
+Yes sir, yes sir, three bags full
+
+3. In the STYLE box, type:
+
+Children's nursery rhyme, warm female vocal, soft and gentle, acoustic lullaby, xylophone, innocent, sweet, traditional melody, suitable for kids age 3-6
+
+4. Click "Create"
+
+================================================================================
+STEP 3: STYLE VARIATIONS TO TRY
+================================================================================
+
+If you want different vibes, try these style prompts:
+
+COZY BEDTIME VERSION:
+Soft lullaby, gentle female voice, music box melody, dreamy, calming, bedtime nursery rhyme, warm and soothing
+
+PLAYFUL UPBEAT VERSION:
+Happy children's song, cheerful female voice, ukulele, clapping, playful nursery rhyme, bouncy rhythm, joyful
+
+ACOUSTIC FOLK VERSION:
+Folk nursery rhyme, warm acoustic guitar, gentle female singer, countryside feel, wholesome, traditional
+
+ORCHESTRAL VERSION:
+Gentle orchestral nursery rhyme, soft strings, warm female choir, magical, cinematic children's music
+
+STOP-MOTION STYLE (matches your video aesthetic!):
+Whimsical acoustic nursery rhyme, gentle female voice, toy piano, music box, handcrafted feel, quirky and warm, stop-motion animation soundtrack
+
+================================================================================
+STEP 4: TIPS FOR BEST RESULTS
+================================================================================
+
+1. GENERATE 3-4 VERSIONS - Suno gives you variations, pick the best one
+
+2. CHECK THE LENGTH - You want about 30-45 seconds for a Short
+   - If too long, you can trim in CapCut later
+   - If too short, generate again or use "Extend" feature
+
+3. LISTEN FOR:
+   - Clear pronunciation of "baa baa" (not "B-A-A")
+   - Warm, friendly voice (not robotic)
+   - Appropriate tempo (not too fast for kids)
+   - Clean audio (no weird artifacts)
+
+4. AVOID these style words:
+   - "epic" (too dramatic)
+   - "rock" or "pop" (wrong vibe)
+   - "adult" anything
+   - "fast" or "upbeat" (unless you want playful version)
+
+================================================================================
+STEP 5: DOWNLOAD YOUR SONG
+================================================================================
+
+1. Once you find a version you love, click on it
+2. Click the "..." menu or download button
+3. Download as MP3
+4. Save to: /Users/squanchy/Projects/YT_AUTOMATION/baa_baa_black_sheep/audio_v2/
+5. Rename to: baa_baa_sung_version.mp3
+
+================================================================================
+STEP 6: WHAT TO DO NEXT
+================================================================================
+
+Once you have your sung version:
+
+1. Come back and say "song is ready"
+2. I'll help you:
+   - Split it into scene segments if needed
+   - Match it with your video clips
+   - Add sound effects
+   - Assemble everything in CapCut
+
+================================================================================
+ALTERNATIVE: EXTEND THE SONG WITH CTA
+================================================================================
+
+If you want the Call-to-Action ("Who would YOU share with?") to be spoken
+instead of sung, we can:
+
+1. Generate the main song in Suno (just the nursery rhyme part)
+2. Use Maisie voice for the CTA at the end
+3. Combine them in editing
+
+This actually works really well - the song plays, then a friendly voice asks
+the question at the end!
+
+================================================================================
+EXAMPLE SUNO PROMPTS THAT WORK WELL
+================================================================================
+
+PROMPT 1 (Simple):
+Sweet children's lullaby, "Baa Baa Black Sheep" nursery rhyme, warm gentle female voice, soft piano and music box, innocent and pure, bedtime song
+
+PROMPT 2 (Detailed):
+Traditional "Baa Baa Black Sheep" nursery rhyme with classic melody, sung by a warm motherly female voice, gentle acoustic guitar accompaniment, soft xylophone accents, cozy and heartwarming, perfect for toddlers, lullaby tempo
+
+PROMPT 3 (Stop-motion match):
+Whimsical handcrafted nursery rhyme, "Baa Baa Black Sheep", gentle female voice like a children's TV show narrator, toy instruments, music box, warm and cozy, stop-motion animation soundtrack feel
+
+================================================================================
+                              GOOD LUCK!
+================================================================================
+
+Save your favorite version and come back when ready!

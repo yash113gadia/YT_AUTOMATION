@@ -1,0 +1,69 @@
+================================================================================
+OLD MACDONALD HAD A FARM - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+Target duration: ~23-24 seconds | CTA voiceover: ~4 seconds
+
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD
+-------------------------------------------------------------------------------
+"A cheerful bouncy children's nursery rhyme singing 'Old MacDonald had a farm
+E-I-E-I-O' with animal sounds, acoustic guitar, banjo, farm atmosphere,
+23 seconds, child-friendly, fun singalong"
+
+OPTION B: CUSTOM LYRICS METHOD
+-------------------------------------------------------------------------------
+
+[Verse]
+Old MacDonald had a farm
+E-I-E-I-O
+And on his farm he had a cow
+E-I-E-I-O
+With a moo moo here and a moo moo there
+Here a moo, there a moo
+Everywhere a moo moo
+
+[Outro]
+Old MacDonald had a farm
+E-I-E-I-O
+
+STYLE DESCRIPTION:
+Cheerful bouncy children's farm song, warm male/female vocal, acoustic guitar,
+banjo, fiddle, animal sounds woven in, hand claps, 110 BPM, major key,
+child-friendly, sunny farmyard singalong, country feel
+
+
+================================================================================
+STEP 3: STYLE VARIATIONS
+================================================================================
+
+1. COUNTRY BARN DANCE: "Country fiddle, banjo, square dance, energetic, 115 BPM"
+2. COZY BEDTIME: "Gentle farm lullaby, soft guitar, quiet animal sounds, 80 BPM"
+3. PLAYFUL SINGALONG: "Call and response, clapping, stomping, animal sounds, 110 BPM"
+4. ACOUSTIC FOLK: "Folk guitar, harmonica, warm farm voice, 100 BPM"
+5. STOP-MOTION STYLE: "Quirky plucked strings, barnyard percussion, whimsical, 105 BPM"
+
+
+================================================================================
+DOWNLOAD & CTA
+================================================================================
+
+Save to: audio_v2/old_macdonald_sung_version.mp3
+
+CTA VOICEOVER:
+edge-tts --voice "en-US-AnaNeural" --text "What animal sound can YOU make? Tell us!" --write-media "audio_v2/cta_ana.mp3" --rate "+10%"
+
+
+================================================================================
+EXAMPLE SUNO PROMPTS
+================================================================================
+
+EXAMPLE 1: "Cheerful farm children's song, 'Old MacDonald', banjo, animal sounds, bouncy country, 23 seconds"
+
+EXAMPLE 2: "Stop-motion animation farm song, quirky plucked strings, 'Old MacDonald E-I-E-I-O', whimsical, 24 seconds"
+
+EXAMPLE 3: "Country barn dance nursery rhyme, fiddle and guitar, 'Old MacDonald had a farm', singalong, 23 seconds"

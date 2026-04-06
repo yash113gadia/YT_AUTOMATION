@@ -1,0 +1,341 @@
+================================================================================
+           HEY DIDDLE DIDDLE - SUNO AI SONG GENERATION GUIDE
+================================================================================
+
+This guide shows you how to create a professionally sung version of "Hey Diddle
+Diddle" using Suno AI, plus a voice-over call-to-action using Edge-TTS.
+
+TARGET: 23-24 second sung nursery rhyme + 4 second CTA voiceover
+OUTPUT FILES:
+- audio_v2/hey_diddle_diddle_sung_version.mp3
+- audio_v2/cta_ana.mp3
+
+
+================================================================================
+                          PART 1: SUNO AI SONG CREATION
+================================================================================
+
+Suno AI is a music generation platform that creates professional-quality songs
+from text prompts and lyrics. It's perfect for nursery rhymes!
+
+------------------------------------------------------------------------
+                        GETTING STARTED WITH SUNO
+------------------------------------------------------------------------
+
+1. Go to suno.com
+2. Sign up or log in (free tier available)
+3. Click "Create" button
+4. You'll see two input boxes:
+   - "Song Description" (style/genre)
+   - "Lyrics" (the words to sing)
+
+
+------------------------------------------------------------------------
+                      METHOD 1: SIMPLE MODE (RECOMMENDED)
+------------------------------------------------------------------------
+
+This is the easiest way to get started:
+
+STEP 1: In the "Song Description" box, paste this:
+
+gentle children's nursery rhyme, soft female vocals, playful and whimsical,
+acoustic guitar and light percussion, magical atmosphere, kids music,
+traditional nursery rhyme style, warm and comforting
+
+
+STEP 2: In the "Lyrics" box, paste this EXACTLY:
+
+[Verse]
+Hey diddle diddle
+The cat and the fiddle
+The cow jumped over the moon
+The little dog laughed to see such sport
+And the dish ran away with the spoon
+
+
+STEP 3: Click "Create" button
+
+STEP 4: Wait 60-90 seconds for Suno to generate TWO versions
+
+STEP 5: Listen to both versions and pick your favorite
+
+STEP 6: Download the MP3 file
+
+
+------------------------------------------------------------------------
+                    METHOD 2: CUSTOM MODE (MORE CONTROL)
+------------------------------------------------------------------------
+
+For more creative control, try these alternative style descriptions:
+
+OPTION A - GENTLE LULLABY:
+soft lullaby for children, female vocalist, gentle piano and strings,
+soothing bedtime music, dreamy and calm, nursery rhyme, tender vocals,
+music box undertones
+
+
+OPTION B - PLAYFUL CHILDREN'S SONG:
+upbeat kids song, cheerful female voice, fun and energetic, xylophone and
+tambourine, bouncy rhythm, nursery rhyme, joyful and playful, children's music
+
+
+OPTION C - TRADITIONAL NURSERY RHYME:
+classic nursery rhyme, traditional children's song, clear female vocals,
+simple acoustic arrangement, timeless and warm, educational music for kids
+
+
+OPTION D - UPBEAT WHIMSICAL:
+whimsical children's music, bright female vocals, magical and enchanting,
+light orchestration with flute and bells, cheerful nursery rhyme, fantasy vibes
+
+
+OPTION E - SOFT BEDTIME VERSION:
+peaceful bedtime song, gentle female voice, acoustic guitar and soft strings,
+calming nursery rhyme, serene and comforting, sleepy time music
+
+
+OPTION F - MAGICAL ORCHESTRAL:
+magical children's song, sweet female vocals, light orchestra with harp and
+celeste, enchanted nursery rhyme, storybook atmosphere, Disney-style
+
+
+Use the SAME lyrics for all options (the verse shown in Method 1).
+
+
+------------------------------------------------------------------------
+                         SUNO GENERATION TIPS
+------------------------------------------------------------------------
+
+LENGTH CONTROL:
+- Suno will naturally create ~20-30 second songs for short lyrics
+- Our lyrics should produce 23-26 second songs
+- If the song is too long (>30 sec), it may have instrumental intro/outro
+- If this happens, regenerate or pick the shorter version
+
+QUALITY TIPS:
+✓ Generate 2-3 times and compare results
+✓ Listen for clear, child-friendly vocals
+✓ Check that all words are sung correctly
+✓ Ensure the melody is simple and memorable
+✓ Avoid versions with instrumental breaks in the middle
+
+REGENERATING:
+- Click "Create" again with same prompts for new versions
+- Suno creates unique songs each time
+- Generate 3-4 versions and pick the best one
+
+WHAT TO AVOID:
+✗ Songs with adult themes or complex arrangements
+✗ Vocals that sound unclear or mumbled
+✗ Heavy percussion or rock elements
+✗ Songs longer than 30 seconds
+✗ Instrumental-only versions (you need sung vocals!)
+
+
+------------------------------------------------------------------------
+                       DOWNLOADING YOUR SONG
+------------------------------------------------------------------------
+
+STEP 1: Click on your favorite generated song
+
+STEP 2: Click the "Download" button (usually a down arrow icon)
+
+STEP 3: Save the file to your computer
+
+STEP 4: Rename it to: hey_diddle_diddle_sung_version.mp3
+
+STEP 5: Move it to the audio_v2/ folder in your project:
+        hey_diddle_diddle/audio_v2/hey_diddle_diddle_sung_version.mp3
+
+
+================================================================================
+                   PART 2: EDGE-TTS CALL-TO-ACTION VOICEOVER
+================================================================================
+
+After the song ends, you need a 4-second voice asking viewers to engage.
+
+------------------------------------------------------------------------
+                         WHAT IS EDGE-TTS?
+------------------------------------------------------------------------
+
+Edge-TTS is a FREE text-to-speech tool from Microsoft. It creates natural-
+sounding voices that are perfect for YouTube videos.
+
+
+------------------------------------------------------------------------
+                      INSTALLING EDGE-TTS (ONE TIME)
+------------------------------------------------------------------------
+
+WINDOWS:
+1. Open Command Prompt (press Windows key, type "cmd", press Enter)
+2. Type: pip install edge-tts
+3. Press Enter and wait for installation
+
+MAC:
+1. Open Terminal (press Cmd+Space, type "terminal", press Enter)
+2. Type: pip install edge-tts
+3. Press Enter and wait for installation
+
+If you get an error about "pip not found":
+- Try: pip3 install edge-tts
+- Or install Python first from python.org
+
+
+------------------------------------------------------------------------
+                    GENERATING THE CTA VOICEOVER
+------------------------------------------------------------------------
+
+STEP 1: Open Command Prompt (Windows) or Terminal (Mac)
+
+STEP 2: Navigate to your project folder:
+
+cd /Users/squanchy/Projects/active/YT_AUTOMATION/hey_diddle_diddle/audio_v2
+
+(Adjust path if needed for Windows: cd C:\Users\YourName\...\hey_diddle_diddle\audio_v2)
+
+
+STEP 3: Copy and paste this EXACT command:
+
+edge-tts --voice en-US-AnaNeural --text "Which character is YOUR favorite? Tell us!" --write-media cta_ana.mp3
+
+
+STEP 4: Press Enter
+
+STEP 5: Wait 2-3 seconds - the file cta_ana.mp3 will be created!
+
+
+------------------------------------------------------------------------
+                      ALTERNATIVE VOICE OPTIONS
+------------------------------------------------------------------------
+
+If you want to try different voices, replace "en-US-AnaNeural" with:
+
+FEMALE VOICES (RECOMMENDED FOR KIDS):
+- en-US-AnaNeural (warm, friendly - DEFAULT)
+- en-US-AriaNeural (cheerful, energetic)
+- en-GB-SoniaNeural (British, gentle)
+- en-US-JennyNeural (conversational, clear)
+
+MALE VOICES:
+- en-US-GuyNeural (friendly, warm)
+- en-US-EricNeural (clear, professional)
+
+CHILD-LIKE VOICES:
+- en-GB-MaisieNeural (young girl voice - GREAT FOR KIDS!)
+- en-US-AvaNeural (youthful female)
+
+
+EXAMPLE with different voice:
+edge-tts --voice en-GB-MaisieNeural --text "Which character is YOUR favorite? Tell us!" --write-media cta_ana.mp3
+
+
+------------------------------------------------------------------------
+                      ALTERNATIVE CTA TEXT OPTIONS
+------------------------------------------------------------------------
+
+You can change the call-to-action text. Try these:
+
+OPTION 1 (Current):
+"Which character is YOUR favorite? Tell us!"
+
+OPTION 2:
+"Did you like the cow jumping over the moon? Comment below!"
+
+OPTION 3:
+"Which character made you laugh? Let us know!"
+
+OPTION 4:
+"Want to see more nursery rhymes? Subscribe now!"
+
+OPTION 5:
+"What should we sing next? Tell us in the comments!"
+
+Just replace the --text part in the command above.
+
+
+================================================================================
+                           AUDIO FILE CHECKLIST
+================================================================================
+
+Before moving to video editing, verify:
+
+SUNG VERSION (hey_diddle_diddle_sung_version.mp3):
+□ File is in audio_v2/ folder
+□ Duration is 23-26 seconds (check in media player)
+□ Vocals are clear and child-friendly
+□ All lyrics are sung correctly
+□ No inappropriate sounds or words
+□ Volume is consistent (not too quiet or loud)
+
+CTA VOICEOVER (cta_ana.mp3):
+□ File is in audio_v2/ folder
+□ Duration is 3-5 seconds
+□ Voice is clear and friendly
+□ Question is engaging for kids/parents
+□ No background noise or glitches
+
+
+================================================================================
+                          FILE ORGANIZATION CHECK
+================================================================================
+
+Your audio_v2 folder should now contain:
+
+audio_v2/
+├── hey_diddle_diddle_sung_version.mp3  (23-26 sec, Suno AI song)
+└── cta_ana.mp3                          (3-5 sec, Edge-TTS voiceover)
+
+
+================================================================================
+                            TROUBLESHOOTING
+================================================================================
+
+SUNO ISSUES:
+
+PROBLEM: Song is too long (over 30 seconds)
+SOLUTION: Regenerate. Suno sometimes adds instrumental parts. Pick shorter version.
+
+PROBLEM: Vocals sound unclear or robotic
+SOLUTION: Try a different style description. "Female vocals" works better than
+         "voice" or "singer". Regenerate 2-3 times.
+
+PROBLEM: Lyrics are sung incorrectly
+SOLUTION: Check that you pasted lyrics exactly as shown. Regenerate.
+
+PROBLEM: Can't download MP3
+SOLUTION: Make sure you're logged into Suno. Free tier allows downloads.
+         Click the three dots menu and select "Download".
+
+
+EDGE-TTS ISSUES:
+
+PROBLEM: "pip not found" error
+SOLUTION: Install Python first from python.org, then try pip3 instead of pip
+
+PROBLEM: "edge-tts not found" error
+SOLUTION: Make sure installation completed successfully. Try: python -m pip install edge-tts
+
+PROBLEM: File not created
+SOLUTION: Check that you're in the correct folder (audio_v2). Use full file path:
+         --write-media "/full/path/to/audio_v2/cta_ana.mp3"
+
+PROBLEM: Voice sounds robotic
+SOLUTION: Edge-TTS voices are very natural. If it sounds bad, try a different voice
+         from the list above. en-US-AnaNeural and en-GB-MaisieNeural are best.
+
+
+================================================================================
+                              NEXT STEPS
+================================================================================
+
+Once both audio files are ready:
+
+→ Go to FINAL_EDITING_GUIDE.txt to assemble everything in CapCut
+
+ESTIMATED TIME:
+- Suno song generation: 5-10 minutes (including testing versions)
+- Edge-TTS CTA creation: 2-3 minutes
+- Total for audio: 10-15 minutes
+
+Your audio is ready! Time to bring it all together!
+================================================================================

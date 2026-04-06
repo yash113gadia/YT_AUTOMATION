@@ -1,0 +1,72 @@
+================================================================================
+ROW ROW ROW YOUR BOAT - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+Target duration: ~23-24 seconds | CTA voiceover: ~4 seconds
+
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD
+-------------------------------------------------------------------------------
+"A gentle dreamy children's nursery rhyme singing 'Row row row your boat gently
+down the stream' as a round/canon, soft acoustic guitar, gentle water sounds,
+nature atmosphere, 23 seconds, child-friendly, peaceful river adventure"
+
+OPTION B: CUSTOM LYRICS METHOD
+-------------------------------------------------------------------------------
+
+[Verse]
+Row row row your boat
+Gently down the stream
+Merrily merrily merrily merrily
+Life is but a dream
+
+[Verse]
+Row row row your boat
+Gently down the stream
+If you see a crocodile
+Don't forget to scream
+
+[Outro]
+La la la, what a day
+Floating, dreaming, all the way
+
+STYLE DESCRIPTION:
+Gentle dreamy children's nursery rhyme, warm soothing vocal, acoustic guitar,
+gentle water/stream sounds, nature ambience, 90 BPM, major key, child-friendly,
+peaceful river journey, lullaby quality
+
+
+================================================================================
+STEP 3: STYLE VARIATIONS
+================================================================================
+
+1. ROUND/CANON: "Traditional round singing, overlapping voices, harmonious, 90 BPM"
+2. COZY BEDTIME: "Soft lullaby, gentle harp, dreamy, sleepy, 75 BPM"
+3. PLAYFUL ADVENTURE: "Bouncy rowing rhythm, splashing sounds, energetic, 105 BPM"
+4. ACOUSTIC FOLK: "Folk guitar, banjo, nature sounds, warm campfire, 95 BPM"
+5. STOP-MOTION STYLE: "Quirky plucked strings, water xylophone, whimsical, 95 BPM"
+
+
+================================================================================
+DOWNLOAD & CTA
+================================================================================
+
+Save to: audio_v2/row_row_boat_sung_version.mp3
+
+CTA VOICEOVER:
+edge-tts --voice "en-US-AnaNeural" --text "Where would YOUR boat go? Tell us below!" --write-media "audio_v2/cta_ana.mp3" --rate "+10%"
+
+
+================================================================================
+EXAMPLE SUNO PROMPTS
+================================================================================
+
+EXAMPLE 1: "Gentle children's round, 'Row Row Row Your Boat', acoustic guitar, water sounds, peaceful, dreamy, 23 seconds"
+
+EXAMPLE 2: "Stop-motion animation nursery rhyme, plucked strings, gentle splashing, 'Row your boat gently down the stream', whimsical river, 24 seconds"
+
+EXAMPLE 3: "Dreamy lullaby nursery rhyme, harp and gentle guitar, 'Row row row your boat, life is but a dream', peaceful, 23 seconds"

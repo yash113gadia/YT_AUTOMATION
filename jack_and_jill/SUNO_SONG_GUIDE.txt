@@ -1,0 +1,152 @@
+================================================================================
+JACK AND JILL - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+Target duration: ~23-24 seconds for the main song
+CTA voiceover: ~4 seconds (separate file)
+
+
+================================================================================
+STEP 1: GO TO SUNO AI
+================================================================================
+
+1. Open your browser and go to: suno.com
+2. Log in or create a free account
+3. Click "Create" to start making a new song
+
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD (Recommended)
+-------------------------------------------------------------------------------
+
+"A cheerful, bouncy children's nursery rhyme singing 'Jack and Jill went up
+the hill' in a warm playful voice. Acoustic guitar, tambourine, hand claps,
+bright and sunny feel, 23 seconds long, child-friendly"
+
+
+OPTION B: CUSTOM LYRICS METHOD (More control)
+-------------------------------------------------------------------------------
+
+[Verse]
+Jack and Jill went up the hill
+To fetch a pail of water
+Jack fell down and broke his crown
+And Jill came tumbling after
+
+[Outro]
+They laughed and laughed upon the ground
+The funniest fall they'd ever found
+They picked each other up with care
+Best friends forever, what a pair!
+
+STYLE DESCRIPTION:
+Cheerful children's nursery rhyme, bright female vocal, acoustic guitar,
+hand claps, tambourine, bouncy and playful, 100 BPM, major key,
+child-friendly, sunny outdoor adventure feel
+
+
+================================================================================
+STEP 3: STYLE VARIATIONS TO TRY
+================================================================================
+
+1. COZY BEDTIME VERSION
+"Gentle lullaby nursery rhyme, soft female voice, music box melody,
+acoustic guitar, warm and sleepy, 80 BPM, calming bedtime version"
+
+2. PLAYFUL UPBEAT VERSION
+"Bouncy energetic children's song, cheerful voice, hand claps, stomps,
+kazoo, bright and silly, 115 BPM, playground energy"
+
+3. ACOUSTIC FOLK VERSION
+"Folk-style nursery rhyme, acoustic guitar, banjo, warm voice,
+finger-picking, gentle and nostalgic, campfire feel, 95 BPM"
+
+4. ORCHESTRAL VERSION
+"Orchestral children's nursery rhyme, strings and flute, grand but gentle,
+storybook adventure soundtrack, warm and magical, 90 BPM"
+
+5. STOP-MOTION STYLE (Matches the video!)
+"Quirky stop-motion animation soundtrack, plucked strings, xylophone,
+pizzicato, whimsical and charming, Aardman animation feel, bouncy, 100 BPM"
+
+6. COUNTRY PICNIC VERSION
+"Country-style children's song, ukulele, fiddle, cheerful clapping,
+sunny picnic feel, warm and friendly, 105 BPM"
+
+
+================================================================================
+STEP 4: TIPS FOR BEST RESULTS
+================================================================================
+
+- Generate 3-5 versions and pick the best one
+- Listen for: clear lyrics, cheerful tone, right tempo
+- Song should be approximately 23-24 seconds
+- If too long, trim in CapCut later
+- Voice should sound warm and child-friendly
+- The mood should be bouncy and fun (it's a funny adventure!)
+- Check that the "falling" part sounds playful, not scary
+
+
+================================================================================
+STEP 5: DOWNLOAD YOUR SONG
+================================================================================
+
+1. Pick the best version and click download
+2. Download as MP3
+3. Save to: jack_and_jill/audio_v2/jack_and_jill_sung_version.mp3
+
+
+================================================================================
+STEP 6: WHAT TO DO NEXT
+================================================================================
+
+1. Create the CTA voiceover (see below)
+2. Move on to FINAL_EDITING_GUIDE.txt for CapCut assembly
+
+
+================================================================================
+ALTERNATIVE: EXTEND WITH CTA VOICEOVER
+================================================================================
+
+INSTALL EDGE-TTS:
+pip install edge-tts
+
+GENERATE THE CTA:
+edge-tts --voice "en-US-AnaNeural" --text "Have YOU ever climbed a big hill? Tell us!" --write-media "audio_v2/cta_ana.mp3" --rate "+10%"
+
+ALTERNATIVE VOICES:
+- en-US-AnaNeural (young girl) <-- RECOMMENDED
+- en-GB-MaisieNeural (British girl)
+- en-GB-SoniaNeural (warm British woman)
+
+SAVE AS: jack_and_jill/audio_v2/cta_ana.mp3
+
+
+================================================================================
+YOUR AUDIO FILES:
+================================================================================
+
+jack_and_jill/
+└── audio_v2/
+    ├── jack_and_jill_sung_version.mp3   (main song, ~23-24 sec)
+    └── cta_ana.mp3                       (CTA voiceover, ~4 sec)
+
+
+================================================================================
+EXAMPLE SUNO PROMPTS THAT WORK WELL
+================================================================================
+
+EXAMPLE 1:
+"Cheerful children's nursery rhyme, 'Jack and Jill', bright sweet voice,
+ukulele and hand claps, sunny and fun, 23 seconds, bouncy rhythm"
+
+EXAMPLE 2:
+"Stop-motion animation nursery rhyme, plucked strings and xylophone,
+'Jack and Jill went up the hill', whimsical charming, child-friendly, 24 sec"
+
+EXAMPLE 3:
+"Folk acoustic children's song, guitar and gentle percussion, warm voice
+singing Jack and Jill, outdoor adventure feel, cheerful, 23 seconds"

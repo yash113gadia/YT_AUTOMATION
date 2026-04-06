@@ -1,0 +1,97 @@
+================================================================================
+HICKORY DICKORY DOCK - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+Target duration: ~23-24 seconds | CTA voiceover: ~4 seconds (separate)
+
+
+================================================================================
+STEP 1: GO TO SUNO AI
+================================================================================
+1. Go to suno.com → Log in → Click "Create"
+
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD
+-------------------------------------------------------------------------------
+"A playful mysterious children's nursery rhyme singing 'Hickory Dickory Dock'
+with tick-tock rhythm, warm voice, xylophone, clock sounds, 23 seconds long,
+child-friendly, cozy indoor feel"
+
+OPTION B: CUSTOM LYRICS METHOD
+-------------------------------------------------------------------------------
+
+[Verse]
+Hickory dickory dock
+The mouse ran up the clock
+The clock struck one
+The mouse ran down
+Hickory dickory dock
+
+[Outro]
+Tick tock, tick tock
+The little mouse loves the clock
+Safe and sound upon the ground
+Hickory dickory dock
+
+STYLE DESCRIPTION:
+Playful children's nursery rhyme, warm female vocal, xylophone, clock tick-tock
+percussion, gentle woodblock, whimsical and mysterious, 95 BPM, major key,
+child-friendly, cozy indoor Victorian feel
+
+
+================================================================================
+STEP 3: STYLE VARIATIONS
+================================================================================
+
+1. COZY BEDTIME: "Gentle lullaby with clock sounds, music box, warm sleepy, 80 BPM"
+2. PLAYFUL UPBEAT: "Bouncy tick-tock rhythm, cheerful claps, energetic, 110 BPM"
+3. ACOUSTIC FOLK: "Acoustic guitar with clock percussion, finger-picking, 90 BPM"
+4. ORCHESTRAL: "Strings and woodwinds with clock chimes, storybook feel, 85 BPM"
+5. STOP-MOTION STYLE: "Quirky plucked strings, tick-tock woodblock, pizzicato, whimsical, 100 BPM"
+6. CLOCK TOWER: "Grand clock chimes, bell tower sounds, cathedral echo, majestic but gentle, 90 BPM"
+
+
+================================================================================
+STEP 4: TIPS
+================================================================================
+- The tick-tock rhythm is KEY - listen for it
+- Generate 3-5 versions, pick the best
+- Clock striking "one" should be clear and dramatic
+- ~23-24 seconds total
+- Should feel mysterious but cozy
+
+
+================================================================================
+STEP 5: DOWNLOAD
+================================================================================
+Save to: hickory_dickory_dock/audio_v2/hickory_dock_sung_version.mp3
+
+
+================================================================================
+STEP 6: CTA VOICEOVER
+================================================================================
+
+edge-tts --voice "en-US-AnaNeural" --text "What time is it where YOU are? Tell us!" --write-media "audio_v2/cta_ana.mp3" --rate "+10%"
+
+
+================================================================================
+AUDIO FILES:
+================================================================================
+audio_v2/
+├── hickory_dock_sung_version.mp3    (~23-24 sec)
+└── cta_ana.mp3                       (~4 sec)
+
+
+================================================================================
+EXAMPLE SUNO PROMPTS
+================================================================================
+
+EXAMPLE 1: "Playful children's nursery rhyme, 'Hickory Dickory Dock', tick-tock woodblock, xylophone, warm voice, mysterious and fun, 23 seconds"
+
+EXAMPLE 2: "Stop-motion animation nursery rhyme with clock sounds, plucked strings, 'Hickory Dickory Dock', whimsical, 24 seconds"
+
+EXAMPLE 3: "Cozy bedtime nursery rhyme with clock tick-tock, music box melody, gentle singing Hickory Dickory Dock, warm and sleepy, 23 seconds"

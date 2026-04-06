@@ -1,0 +1,169 @@
+================================================================================
+NANI TERI MORNI - YOUR COMPLETE STEP-BY-STEP GUIDE
+(Grandma, Your Peacock Got Taken Away)
+================================================================================
+
+Traditional Indian folk song - PUBLIC DOMAIN (no copyright)
+Visual Style: Indian folk art puppet / wool felt stop-motion, colorful and emotional
+
+Total scenes to create: 6
+Estimated time: 30-60 minutes
+
+================================================================================
+LYRICS (Hindi + English Translation)
+================================================================================
+
+नानी तेरी मोरनी को मोर ले गए     Nani teri morni ko mor le gaye
+(Grandma, the peacocks took your peahen away)
+
+बाकी जो बचा था काले चोर ले गए    Baaki jo bacha tha kaale chor le gaye
+(Whatever was left, the black thieves took away)
+
+नानी तेरी मोरनी को मोर ले गए     Nani teri morni ko mor le gaye
+(Grandma, the peacocks took your peahen away)
+
+================================================================================
+PART 1: GENERATING IMAGES (Do all 6 scenes first)
+================================================================================
+
+SETTINGS:
+- Aspect Ratio: 9:16 (Portrait/Vertical)
+- Model: Nano Banana Pro OR Seedream 4.5
+- Quality: High/Best
+
+VISUAL STYLE: Rich Indian colors, Rajasthani folk art meets wool felt stop-motion
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK - Grandma and Peacock
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Loving elderly Indian grandmother felt puppet in colorful Rajasthani fabric sari, sitting in a miniature Indian courtyard with a beautiful felt peacock puppet with shimmering sequin tail feathers, marigold garlands and rangoli on floor, stop-motion animation style, warm bright golden lighting, handcrafted wool felt textures, rich Indian folk art colors, 4K, child-friendly, heartwarming bond between grandma and pet peacock
+
+WHAT TO LOOK FOR:
+- Grandma (nani) in colorful sari
+- Beautiful peacock with colorful tail
+- Indian courtyard setting
+- Warm, loving bond between them
+- Rich colors (peacock blues, greens, golds)
+
+SAVE AS: scene_01_hook.png
+
+-------------------------------------------------------------------------------
+SCENE 2: HAPPY DAYS - Nani and Morni together
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Joyful elderly Indian grandmother felt puppet feeding tiny grains to a beautiful peacock felt puppet with iridescent sequin feathers, miniature Indian garden with felt roses jasmine and marigolds, tiny clay water pot, Rajasthani miniature painting style background, stop-motion animation style, warm sunlit afternoon lighting, handcrafted textures, 4K, child-friendly, peaceful happy domestic scene
+
+WHAT TO LOOK FOR:
+- Grandma feeding peacock happily
+- Beautiful Indian garden
+- Peacock looking beautiful/happy
+- Peaceful, domestic scene
+- Flowers and Indian garden elements
+
+SAVE AS: scene_02_happy_days.png
+
+-------------------------------------------------------------------------------
+SCENE 3: PEACOCK ARRIVES - "Mor le gaye"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Dramatic scene of a proud male peacock felt puppet with full open tail display made of shimmering sequin and felt feathers, approaching a smaller peahen felt puppet in a miniature Indian jungle clearing, grandmother felt puppet watching from a distance looking worried, stop-motion animation style, dramatic golden sunset lighting, handcrafted textures, 4K, child-friendly, bittersweet moment
+
+WHAT TO LOOK FOR:
+- Male peacock with FULL TAIL DISPLAY (impressive!)
+- Smaller peahen (morni) looking interested
+- Grandma in background worried
+- Jungle/garden setting
+- Dramatic but child-friendly
+
+SAVE AS: scene_03_peacock_arrives.png
+
+-------------------------------------------------------------------------------
+SCENE 4: TAKEN AWAY - "Kaale chor le gaye"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Sneaky shadowy felt figures tiptoeing away with tiny golden items from a miniature Indian courtyard at dusk, grandmother felt puppet discovering the empty yard looking sad, scattered feathers on the ground, dramatic twilight lighting, stop-motion animation style, handcrafted textures, 4K, child-friendly, mild mischief scene not scary
+
+WHAT TO LOOK FOR:
+- Shadowy figures (NOT scary, just mischievous)
+- Grandma looking sad in empty yard
+- Feathers scattered (peacock gone)
+- Dusk/twilight setting
+- Mild drama, not frightening for kids
+
+SAVE AS: scene_04_taken_away.png
+
+-------------------------------------------------------------------------------
+SCENE 5: SAD NANI - Missing her morni
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Emotional scene of elderly Indian grandmother felt puppet sitting alone in miniature courtyard holding a single peacock felt feather, empty perch where peacock used to sit, gentle tears, miniature Indian home with tiny framed photo of peacock, stop-motion animation style, soft melancholy golden hour lighting, handcrafted textures, 4K, child-friendly, bittersweet and emotional
+
+WHAT TO LOOK FOR:
+- Grandma alone, holding a feather
+- Empty space where peacock was
+- Emotional but not depressing
+- Bittersweet feeling
+- This is the heart of the story
+
+SAVE AS: scene_05_sad_nani.png
+
+-------------------------------------------------------------------------------
+SCENE 6: CTA / ENDING - Happy reunion
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Joyful reunion scene with elderly Indian grandmother felt puppet hugging a beautiful peacock felt puppet that returned, miniature Indian courtyard decorated with marigolds and diyas, Indian child puppet clapping happily, stop-motion animation style, warm golden celebration lighting, all characters made of wool felt, handcrafted aesthetic, 4K, happy ending, child-friendly
+
+WHAT TO LOOK FOR:
+- Grandma reunited with peacock (happy!)
+- Courtyard decorated festively
+- Child also present and happy
+- Celebratory, warm feeling
+- Happy ending for the kids
+
+SAVE AS: scene_06_cta.png
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+SCENE 1: Grandma puppet gently pets peacock, peacock fans tail slightly, warm stop-motion movement, loving gesture
+SCENE 2: Grandma feeds grains, peacock pecks gently, flowers sway, peaceful stop-motion movement
+SCENE 3: Male peacock fans full tail dramatically, peahen turns to look, grandma reaches out, stop-motion drama
+SCENE 4: Shadow figures sneak away, grandma looks around worried, scattered feathers drift, subtle stop-motion movement
+SCENE 5: Grandma holds feather close to heart, gentle rocking, single tear, emotional stop-motion movement
+SCENE 6: Peacock nuzzles grandma, child claps, diyas flicker, joyful stop-motion celebration
+
+================================================================================
+QUALITY CHECK
+================================================================================
+
+[ ] All 6 video clips downloaded?
+[ ] All clips are vertical (9:16)?
+[ ] Grandma character consistent across scenes?
+[ ] Peacock looks consistent?
+[ ] Indian cultural elements visible?
+[ ] Emotional arc comes through (happy > loss > reunion)?
+[ ] Colors rich and vibrant throughout?
+
+================================================================================
+ORGANIZE FILES
+================================================================================
+
+clips/
+├── scene_01_hook.mp4
+├── scene_02_happy_days.mp4
+├── scene_03_peacock_arrives.mp4
+├── scene_04_taken_away.mp4
+├── scene_05_sad_nani.mp4
+└── scene_06_cta.mp4
+
+================================================================================
+                    THIS ONE HAS GREAT EMOTIONAL RANGE!
+================================================================================

@@ -1,0 +1,111 @@
+================================================================================
+CHANDA MAMA DOOR KE - SUNO AI SINGING VERSION GUIDE
+================================================================================
+
+STEP 1: GO TO SUNO AI
+================================================================================
+1. Open https://suno.com
+2. Sign up / log in
+3. Click "Create"
+
+================================================================================
+STEP 2: CREATE THE SONG
+================================================================================
+
+OPTION A: SIMPLE METHOD (Recommended)
+-------------------------------------
+A sweet, gentle Hindi lullaby singing "Chanda Mama Door Ke" in a warm Indian motherly voice, soft sitar and bansuri flute, music box melody, dreamy lullaby, innocent, suitable for toddlers, traditional Indian melody, bedtime song
+
+OPTION B: CUSTOM LYRICS METHOD
+-------------------------------------
+1. Toggle ON "Custom" mode
+2. In LYRICS box:
+
+[Verse 1]
+Chanda mama door ke
+Puye pakaye boor ke
+
+[Verse 2]
+Aap khaayen thaali mein
+Munne ko den pyaali mein
+
+[Outro]
+Chanda mama door ke
+Chanda mama door ke
+
+3. In STYLE box:
+
+Hindi lullaby, warm Indian female vocal, soft and dreamy, sitar, bansuri flute, music box, gentle tabla, innocent, sweet, traditional Indian bedtime melody, suitable for kids age 2-6
+
+================================================================================
+STEP 3: STYLE VARIATIONS
+================================================================================
+
+DREAMY BEDTIME (BEST FOR THIS RHYME):
+Soft Hindi lullaby, gentle motherly Indian voice, music box sitar fusion, dreamy, calming, magical, moonlit atmosphere, bedtime nursery rhyme
+
+CLASSICAL LULLABY:
+Indian classical lullaby, soft raag Yaman feel, warm female vocal, gentle tanpura drone, sitar melody, peaceful bedtime song for children
+
+PLAYFUL VERSION:
+Happy Hindi children's song, cheerful voice, soft tabla clapping, gentle and playful, nursery rhyme with a smile
+
+STOP-MOTION MATCH:
+Whimsical Indian lullaby, gentle female voice, toy sitar, music box, dreamy and handcrafted, stop-motion animation soundtrack, moonlit magical feel
+
+================================================================================
+STEP 4: TIPS
+================================================================================
+
+1. GENERATE 3-4 VERSIONS - pick the dreamiest one
+2. TARGET LENGTH: 25-30 seconds
+3. LISTEN FOR:
+   - Clear "Chanda mama" pronunciation
+   - Dreamy, lullaby quality
+   - Gentle and soothing (this is a bedtime rhyme)
+   - Indian instruments audible but subtle
+4. AVOID: "Bollywood", "upbeat", "rock", "dance"
+
+================================================================================
+STEP 5: DOWNLOAD
+================================================================================
+Save to: chanda_mama_door_ke/audio_v2/chanda_mama_sung.mp3
+
+================================================================================
+CTA VOICE
+================================================================================
+
+edge-tts --voice "en-US-AnaNeural" --text "Do YOU see the moon tonight? Look outside and wave!" --write-media audio_v2/cta_voice.mp3
+
+HINDI VERSION:
+edge-tts --voice "hi-IN-SwaraNeural" --text "Kya aapko chanda mama dikhte hain? Unhe haath hilaao!" --write-media audio_v2/cta_hindi.mp3
+
+================================================================================
+AUDIO SOURCING - COPYRIGHT FREE
+================================================================================
+
+This is a TRADITIONAL INDIAN LULLABY - completely public domain.
+
+WHERE TO FIND FREE AUDIO:
+1. Suno AI - Generate your own (recommended)
+2. Pixabay Music - Search "chanda mama" or "Indian lullaby"
+3. YouTube Audio Library - Indian children's lullaby
+4. Edge-TTS - hi-IN-SwaraNeural for narrated version
+
+SFX TO DOWNLOAD:
+- Night cricket sounds (gentle)
+- Gentle wind chimes
+- Magical sparkle/twinkle sounds
+- Soft owl hooting (distant)
+
+================================================================================
+EXAMPLE SUNO PROMPTS
+================================================================================
+
+PROMPT 1: Sweet Hindi lullaby, "Chanda Mama Door Ke", warm gentle Indian mother's voice, soft sitar and music box, dreamy moonlit atmosphere, bedtime song
+
+PROMPT 2: Traditional Hindi "Chanda Mama Door Ke" with classic lullaby melody, sung by a warm motherly voice, gentle bansuri flute, soft tabla pulse, magical and dreamy, perfect for toddlers bedtime
+
+PROMPT 3: Whimsical Indian lullaby, "Chanda Mama Door Ke", gentle voice like a mother singing to her child at bedtime, music box with sitar, dreamy and warm, stop-motion animation soundtrack feel
+
+================================================================================

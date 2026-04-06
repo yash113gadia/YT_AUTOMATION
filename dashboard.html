@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StoryForge | Kids Shorts Studio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FDF6E9;
+      --card: #FFFFFF;
+      --accent: #F5A962;
+      --accent2: #FFD166;
+      --blue: #6BB3D9;
+      --green: #7BC47F;
+      --purple: #A385D8;
+      --red: #E85D5D;
+      --text: #2D2A26;
+      --text2: #6B6560;
+      --text3: #9A948D;
+      --border: #EDE5D8;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    /* Layout */
+    .app { display: flex; min-height: 100vh; }
+    .sidebar {
+      width: 260px;
+      background: linear-gradient(180deg, #FFF9F0, #FDF6E9);
+      border-right: 2px solid var(--border);
+      padding: 20px;
+      flex-shrink: 0;
+    }
+    .main { flex: 1; display: flex; flex-direction: column; }
+    .header {
+      padding: 16px 24px;
+      background: #FFF9F0;
+      border-bottom: 2px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .tabs {
+      display: flex;
+      gap: 4px;
+      padding: 0 24px;
+      background: #FFF9F0;
+      border-bottom: 2px solid var(--border);
+    }
+    .tab {
+      padding: 14px 18px;
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text2);
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      transition: all 0.2s;
+    }
+    .tab:hover { color: var(--text); }
+    .tab.active {
+      color: var(--text);
+      border-bottom-color: var(--accent);
+    }
+    .content { flex: 1; padding: 24px; overflow-y: auto; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    /* Logo */
+    .logo { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+    .logo-icon {
+      width: 44px; height: 44px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+    }
+    .logo h1 { font-size: 20px; }
+    .logo span { font-size: 11px; color: var(--text3); }
+
+    /* Projects */
+    .section-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text3);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+    .project-list { display: flex; flex-direction: column; gap: 6px; }
+    .project-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px;
+      background: none;
+      border: 2px solid transparent;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .project-btn:hover { background: rgba(255,255,255,0.6); }
+    .project-btn.active {
+      background: var(--card);
+      border-color: var(--accent);
+    }
+    .project-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .project-info { flex: 1; }
+    .project-name { font-weight: 600; display: block; }
+    .project-meta { font-size: 12px; color: var(--text3); }
+
+    /* Cards */
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 16px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: var(--text);
+    }
+    .btn-primary:hover { transform: translateY(-1px); }
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 2px solid var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--accent); }
+
+    /* Forms */
+    .form-group { margin-bottom: 16px; }
+    .form-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text2);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+    .form-input, .form-textarea, .form-select {
+      width: 100%;
+      padding: 10px 14px;
+      font-family: inherit;
+      font-size: 14px;
+      border: 2px solid var(--border);
+      border-radius: 8px;
+      background: #FFFAF5;
+      transition: all 0.2s;
+    }
+    .form-input:focus, .form-textarea:focus, .form-select:focus {
+      outline: none;
+      border-color: var(--blue);
+      background: var(--card);
+    }
+    .form-textarea { min-height: 100px; resize: vertical; }
+
+    /* Scenes */
+    .scene-list { display: flex; flex-direction: column; gap: 10px; }
+    .scene-item {
+      background: #FFFAF5;
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .scene-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .scene-header:hover { background: rgba(255,255,255,0.5); }
+    .scene-num {
+      width: 26px; height: 26px;
+      background: var(--card);
+      border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .beat-tag {
+      padding: 4px 8px;
+      font-size: 10px;
+      font-weight: 700;
+      border-radius: 4px;
+      text-transform: uppercase;
+      color: white;
+    }
+    .beat-hook { background: var(--red); }
+    .beat-setup { background: var(--blue); }
+    .beat-conflict { background: var(--purple); }
+    .beat-resolution { background: var(--green); }
+    .beat-cta { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: var(--text); }
+    .scene-title { flex: 1; font-weight: 600; }
+    .scene-time { font-size: 12px; color: var(--text3); }
+    .scene-expand { background: none; border: none; cursor: pointer; font-size: 16px; }
+    .scene-content {
+      display: none;
+      padding: 0 14px 14px;
+      border-top: 2px dashed var(--border);
+    }
+    .scene-item.expanded .scene-content { display: block; padding-top: 14px; }
+    .scene-item.expanded .scene-expand { transform: rotate(180deg); }
+
+    /* Prompts */
+    .prompt-box {
+      background: #FFFAF5;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .prompt-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text3);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .prompt-text {
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--text2);
+    }
+    .copy-btn {
+      background: var(--blue);
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .copy-btn:hover { opacity: 0.9; }
+    .copy-btn.copied { background: var(--green); }
+
+    /* Grid */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+    @media (max-width: 900px) {
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+
+    /* Timeline */
+    .timeline-track {
+      background: #FFFAF5;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+    .track-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text2);
+      margin-bottom: 8px;
+    }
+    .track-clips {
+      display: flex;
+      gap: 4px;
+      min-height: 40px;
+    }
+    .clip {
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      color: white;
+      white-space: nowrap;
+    }
+    .clip-video { background: var(--blue); }
+    .clip-audio { background: var(--green); }
+    .clip-voice { background: var(--purple); }
+
+    /* Voice selector */
+    .voice-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
+    .voice-option {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px;
+      background: #FFFAF5;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .voice-option:hover { border-color: var(--accent); }
+    .voice-option.selected { border-color: var(--accent); background: linear-gradient(135deg, rgba(245,169,98,0.1), rgba(255,209,102,0.1)); }
+    .voice-avatar { font-size: 24px; }
+    .voice-name { font-weight: 600; font-size: 13px; }
+    .voice-style { font-size: 11px; color: var(--text3); }
+
+    /* Export */
+    .preset-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px; }
+    .preset-option {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 20px;
+      background: #FFFAF5;
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .preset-option:hover { border-color: var(--accent); }
+    .preset-option.selected { border-color: var(--accent); background: linear-gradient(135deg, rgba(245,169,98,0.1), rgba(255,209,102,0.1)); }
+    .preset-icon { font-size: 32px; }
+    .preset-name { font-weight: 600; }
+
+    /* Command box */
+    .command-box {
+      background: #2D2A26;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .command-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 14px;
+      background: #3D3D3D;
+      color: white;
+      font-size: 13px;
+    }
+    .command-code {
+      padding: 14px;
+      font-family: monospace;
+      font-size: 12px;
+      color: #A8E6CF;
+      white-space: pre-wrap;
+      word-break: break-all;
+      max-height: 200px;
+      overflow-y: auto;
+    }
+
+    /* Checklist */
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      background: #FFFAF5;
+      border-radius: 8px;
+      margin-bottom: 8px;
+    }
+    .check-item input { width: 18px; height: 18px; accent-color: var(--green); }
+    .check-label { font-size: 13px; }
+
+    /* Header project info */
+    .header-title { font-size: 22px; font-weight: 700; }
+    .header-badges { display: flex; gap: 8px; margin-top: 4px; }
+    .badge {
+      padding: 4px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      border-radius: 20px;
+    }
+    .badge-style { background: #FFFAF5; border: 1px solid var(--border); }
+    .badge-status { background: rgba(107,179,217,0.15); color: #2b7ba8; }
+
+    /* Stats */
+    .stats { display: flex; gap: 12px; }
+    .stat {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">🎬</div>
+        <div>
+          <h1>StoryForge</h1>
+          <span>Kids Shorts Studio</span>
+        </div>
+      </div>
+
+      <div class="section-title">Projects</div>
+      <div class="project-list" id="projectList"></div>
+    </aside>
+
+    <!-- Main -->
+    <div class="main">
+      <header class="header">
+        <div>
+          <div class="header-title" id="headerTitle">Baa Baa Black Sheep</div>
+          <div class="header-badges">
+            <span class="badge badge-style" id="headerStyle">Wool Stop-Motion</span>
+            <span class="badge badge-status" id="headerStatus">In Progress</span>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat">🎬 <span id="sceneCount">7</span> scenes</div>
+          <div class="stat">⏱️ <span id="duration">27</span>s</div>
+        </div>
+      </header>
+
+      <nav class="tabs">
+        <button class="tab active" data-tab="script">📝 Script</button>
+        <button class="tab" data-tab="prompts">✨ Prompts</button>
+        <button class="tab" data-tab="timeline">🎬 Timeline</button>
+        <button class="tab" data-tab="audio">🎵 Audio</button>
+        <button class="tab" data-tab="youtube">📺 YouTube</button>
+        <button class="tab" data-tab="export">📤 Export</button>
+      </nav>
+
+      <div class="content">
+        <!-- Script Panel -->
+        <div class="panel active" id="panel-script">
+          <div class="card">
+            <div class="card-title">📊 5-Beat Story Structure</div>
+            <div class="grid-3" id="beatStats"></div>
+          </div>
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+              <div class="card-title" style="margin:0;">🎬 Scenes</div>
+              <button class="btn btn-secondary" onclick="addScene()">+ Add Scene</button>
+            </div>
+            <div class="scene-list" id="sceneList"></div>
+          </div>
+        </div>
+
+        <!-- Prompts Panel -->
+        <div class="panel" id="panel-prompts">
+          <div class="card">
+            <div class="card-title">🎨 Visual Style</div>
+            <div class="grid-3" id="styleOptions"></div>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-title">🖼️ Select Scene</div>
+              <div id="sceneSelector"></div>
+            </div>
+            <div class="card">
+              <div class="card-title">✨ Higgsfield Prompts</div>
+              <div id="promptEditor"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Panel -->
+        <div class="panel" id="panel-timeline">
+          <div class="card">
+            <div class="card-title">🎬 Timeline</div>
+            <div class="timeline-track">
+              <div class="track-label">🎥 Video</div>
+              <div class="track-clips" id="videoTrack"></div>
+            </div>
+            <div class="timeline-track">
+              <div class="track-label">🎵 Music</div>
+              <div class="track-clips" id="audioTrack"></div>
+            </div>
+            <div class="timeline-track">
+              <div class="track-label">🎙️ Voice</div>
+              <div class="track-clips" id="voiceTrack"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Audio Panel -->
+        <div class="panel" id="panel-audio">
+          <div class="card">
+            <div class="card-title">🎙️ Voice Selection</div>
+            <div class="voice-grid" id="voiceGrid"></div>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-title">📝 Scene Narration</div>
+              <div id="narrationList"></div>
+            </div>
+            <div class="card">
+              <div class="card-title">💻 Edge-TTS Command</div>
+              <p style="font-size:13px;color:var(--text2);margin-bottom:12px;">Generate audio with: <code style="background:#FFFAF5;padding:2px 6px;border-radius:4px;">pip install edge-tts</code></p>
+              <div class="command-box">
+                <div class="command-header">
+                  <span>Generate All Audio</span>
+                  <button class="copy-btn" onclick="copyCommand()">Copy</button>
+                </div>
+                <pre class="command-code" id="ttsCommand"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- YouTube Panel -->
+        <div class="panel" id="panel-youtube">
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-title">📺 Video Metadata</div>
+              <div class="form-group">
+                <label class="form-label">Title</label>
+                <input type="text" class="form-input" id="ytTitle" placeholder="Engaging title...">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Description</label>
+                <textarea class="form-textarea" id="ytDesc" placeholder="Video description..."></textarea>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Tags (comma separated)</label>
+                <input type="text" class="form-input" id="ytTags" placeholder="nursery rhymes, kids songs...">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Hashtags</label>
+                <input type="text" class="form-input" id="ytHashtags" placeholder="#Shorts #KidsStory...">
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-title">✅ COPPA Compliance</div>
+              <div id="complianceList"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Export Panel -->
+        <div class="panel" id="panel-export">
+          <div class="card">
+            <div class="card-title">📤 Export Settings</div>
+            <div class="preset-grid" id="presetGrid"></div>
+            <div class="command-box">
+              <div class="command-header">
+                <span>FFmpeg Assembly Script</span>
+                <button class="copy-btn" onclick="copyFFmpeg()">Copy</button>
+              </div>
+              <pre class="command-code" id="ffmpegScript"></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Data
+    const projects = [
+      {
+        id: 'baa_baa_black_sheep',
+        title: 'Baa Baa Black Sheep',
+        style: 'Wool Stop-Motion',
+        status: 'in-progress',
+        duration: 27,
+        scenes: [
+          { id: 1, beat: 'HOOK', title: 'Sheep Close-up', duration: 4, startTime: 0, narration: 'Baa, baa, black sheep, have you any wool?', imagePrompt: 'Adorable black sheep puppet made of fluffy wool and felt, big cute button eyes, stop-motion animation style, looking directly at camera, miniature handcrafted farm set in background, soft warm studio lighting, wool textures, cozy craft aesthetic, 4K, Aardman animation style, child-friendly', motionPrompt: 'Sheep puppet blinks slowly, subtle head tilt toward camera, wool texture gently shifts, stop-motion style movement' },
+          { id: 2, beat: 'SETUP', title: 'Farmer Approaches', duration: 3, startTime: 4, narration: '', imagePrompt: 'Stop-motion felt farmer puppet in brown fabric clothing approaching a fluffy wool black sheep, miniature handcrafted English countryside set with felt grass and tiny fabric cottages, warm soft lighting, craft materials texture, wool stop-motion animation style, 4K, Shaun the Sheep aesthetic, child-friendly', motionPrompt: 'Farmer puppet takes small step toward sheep, sheep turns head slightly, subtle stop-motion jerky movement, felt grass sways gently' },
+          { id: 3, beat: 'SETUP', title: 'Three Wool Bags', duration: 5, startTime: 7, narration: 'Yes sir, yes sir, three bags full!', imagePrompt: 'Proud wool black sheep puppet standing next to three tiny burlap bags overflowing with white cotton wool, handcrafted miniature barn set made of cardboard and fabric, stop-motion animation style, warm cozy lighting, textured felt and wool materials, 4K, craft aesthetic, child-friendly', motionPrompt: 'Sheep puppet nods head proudly, wool bags shift slightly, subtle proud posture, stop-motion animation movement' },
+          { id: 4, beat: 'CONFLICT', title: 'Gentleman Receives', duration: 3, startTime: 12, narration: 'One for the master', imagePrompt: 'Kind gentleman felt puppet in vintage fabric clothing receiving a tiny wool bag from a fluffy black sheep puppet, miniature cobblestone village set made of clay and felt, stop-motion animation style, soft warm lighting, handcrafted textures, 4K, Aardman style, child-friendly', motionPrompt: 'Gentleman puppet receives wool bag with grateful nod, sheep watches, subtle stop-motion movement, warm atmosphere' },
+          { id: 5, beat: 'CONFLICT', title: 'Woman at Cottage', duration: 3, startTime: 15, narration: 'One for the dame', imagePrompt: 'Warm-hearted woman felt puppet in fabric dress accepting a bag of wool at a miniature cottage doorway, tiny handcrafted flower garden with felt roses, stop-motion animation style, cozy warm lighting, craft materials, wool and fabric textures, 4K, child-friendly, heartwarming', motionPrompt: 'Woman puppet accepts wool bag with gentle smile, touches the soft wool, felt flowers sway slightly, cozy stop-motion movement' },
+          { id: 6, beat: 'RESOLUTION', title: 'Boy Hugs Wool', duration: 5, startTime: 18, narration: 'And one for the little boy who lives down the lane', imagePrompt: 'Joyful young boy felt puppet with rosy cheeks hugging a soft wool bag, friendly black sheep wool puppet beside him, miniature country lane set with tiny wooden fence and felt trees, stop-motion animation style, warm golden lighting, handcrafted textures, 4K, emotional, child-friendly', motionPrompt: 'Boy puppet hugs wool bag happily, sheep nuzzles closer to boy, warm emotional moment, gentle stop-motion movement' },
+          { id: 7, beat: 'CTA', title: 'Group Scene', duration: 4, startTime: 23, narration: 'Which bag would you like? Comment below!', imagePrompt: 'Heartwarming group scene with wool black sheep puppet, felt farmer, woman, and boy puppets all together in miniature English village square set, stop-motion animation style, warm soft lighting, all characters made of wool felt and fabric, handcrafted craft aesthetic, 4K, joyful ending, child-friendly', motionPrompt: 'All puppets look toward camera together, subtle happy movements, warm community feeling, gentle stop-motion sway' }
+        ],
+        audio: { song: 'baa_baa_missmon.mp3', cta: 'cta_maisie.mp3' },
+        youtube: { title: 'Baa Baa Black Sheep | Cozy Wool Animation', description: 'Join our fluffy friend on a heartwarming journey of sharing!', tags: 'nursery rhymes, kids songs, black sheep', hashtags: '#Shorts #KidsStory #NurseryRhymes' }
+      },
+      {
+        id: 'twinkle_twinkle',
+        title: 'Twinkle Twinkle Little Star',
+        style: 'Dreamy Watercolor',
+        status: 'planning',
+        duration: 30,
+        scenes: [],
+        audio: {},
+        youtube: {}
+      }
+    ];
+
+    const voices = [
+      { id: 'en-GB-MaisieNeural', name: 'Maisie (UK)', style: 'Young, bright', gender: 'female' },
+      { id: 'en-US-AnaNeural', name: 'Ana (US)', style: 'Child-like', gender: 'female' },
+      { id: 'en-GB-SoniaNeural', name: 'Sonia (UK)', style: 'Warm narrator', gender: 'female' },
+      { id: 'en-US-JennyNeural', name: 'Jenny (US)', style: 'Clear, expressive', gender: 'female' }
+    ];
+
+    const styles = [
+      { id: 'wool-stopmotion', name: 'Wool Stop-Motion', keywords: 'wool puppet, felt texture, Aardman style' },
+      { id: 'claymation', name: 'Claymation', keywords: 'clay figure, plasticine, Wallace style' },
+      { id: 'watercolor', name: 'Watercolor', keywords: 'soft watercolor, pastel, dreamy' },
+      { id: 'paper-craft', name: 'Paper Craft', keywords: 'paper cutout, origami, layered' }
+    ];
+
+    const compliance = [
+      { id: 'kids', label: 'Mark as "Made for Kids"', required: true },
+      { id: 'safe', label: 'Content is age-appropriate (3-10)', required: true },
+      { id: 'noviolence', label: 'No violence or scary content', required: true },
+      { id: 'comments', label: 'Comments disabled (auto)', required: false },
+      { id: 'ads', label: 'No personalized ads (COPPA)', required: false }
+    ];
+
+    const presets = [
+      { id: 'youtube', name: 'YouTube Shorts', icon: '📱', res: '1080x1920', fps: 30 },
+      { id: 'tiktok', name: 'TikTok', icon: '🎵', res: '1080x1920', fps: 30 },
+      { id: 'instagram', name: 'Reels', icon: '📸', res: '1080x1920', fps: 30 }
+    ];
+
+    // State
+    let currentProject = projects[0];
+    let selectedScene = currentProject.scenes[0];
+    let selectedVoice = voices[0];
+    let selectedStyle = styles[0];
+    let selectedPreset = presets[0];
+    let checkedCompliance = ['kids', 'safe', 'noviolence'];
+
+    // Tab switching
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById('panel-' + tab.dataset.tab).classList.add('active');
+      });
+    });
+
+    // Render functions
+    function renderProjects() {
+      const html = projects.map(p => `
+        <button class="project-btn ${p.id === currentProject.id ? 'active' : ''}" onclick="selectProject('${p.id}')">
+          <div class="project-dot" style="background:${p.status === 'done' ? 'var(--green)' : p.status === 'in-progress' ? 'var(--blue)' : 'var(--purple)'}"></div>
+          <div class="project-info">
+            <span class="project-name">${p.title}</span>
+            <span class="project-meta">${p.style} · ${p.duration}s</span>
+          </div>
+        </button>
+      `).join('');
+      document.getElementById('projectList').innerHTML = html;
+    }
+
+    function renderHeader() {
+      document.getElementById('headerTitle').textContent = currentProject.title;
+      document.getElementById('headerStyle').textContent = currentProject.style;
+      document.getElementById('headerStatus').textContent = currentProject.status.replace('-', ' ');
+      document.getElementById('sceneCount').textContent = currentProject.scenes.length;
+      document.getElementById('duration').textContent = currentProject.duration;
+    }
+
+    function renderBeatStats() {
+      const beats = ['HOOK', 'SETUP', 'CONFLICT', 'RESOLUTION', 'CTA'];
+      const html = beats.map(beat => {
+        const scenes = currentProject.scenes.filter(s => s.beat === beat);
+        const dur = scenes.reduce((a, s) => a + s.duration, 0);
+        return `<div style="background:#FFFAF5;padding:10px;border-radius:8px;text-align:center;">
+          <span class="beat-tag beat-${beat.toLowerCase()}">${beat}</span>
+          <div style="font-weight:700;margin-top:6px;">${dur}s</div>
+        </div>`;
+      }).join('');
+      document.getElementById('beatStats').innerHTML = html;
+    }
+
+    function renderScenes() {
+      const html = currentProject.scenes.map((s, i) => `
+        <div class="scene-item" id="scene-${s.id}">
+          <div class="scene-header" onclick="toggleScene(${s.id})">
+            <span class="scene-num">${i + 1}</span>
+            <span class="beat-tag beat-${s.beat.toLowerCase()}">${s.beat}</span>
+            <span class="scene-title">${s.title}</span>
+            <span class="scene-time">${s.startTime}s - ${s.startTime + s.duration}s</span>
+            <button class="scene-expand">▼</button>
+          </div>
+          <div class="scene-content">
+            <div class="form-group">
+              <label class="form-label">Narration</label>
+              <textarea class="form-textarea" onchange="updateNarration(${s.id}, this.value)">${s.narration || ''}</textarea>
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label class="form-label">Beat</label>
+                <select class="form-select" onchange="updateBeat(${s.id}, this.value)">
+                  ${['HOOK','SETUP','CONFLICT','RESOLUTION','CTA'].map(b => `<option ${s.beat===b?'selected':''}>${b}</option>`).join('')}
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Duration (s)</label>
+                <input type="number" class="form-input" value="${s.duration}" onchange="updateDuration(${s.id}, this.value)">
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+      document.getElementById('sceneList').innerHTML = html;
+    }
+
+    function renderStyleOptions() {
+      const html = styles.map(s => `
+        <div class="voice-option ${s.id === selectedStyle.id ? 'selected' : ''}" onclick="selectStyle('${s.id}')">
+          <div><div class="voice-name">${s.name}</div><div class="voice-style">${s.keywords}</div></div>
+        </div>
+      `).join('');
+      document.getElementById('styleOptions').innerHTML = html;
+    }
+
+    function renderSceneSelector() {
+      const html = currentProject.scenes.map((s, i) => `
+        <div class="voice-option ${s.id === selectedScene?.id ? 'selected' : ''}" onclick="selectSceneForPrompt(${s.id})" style="margin-bottom:8px;">
+          <span class="scene-num">${i + 1}</span>
+          <span class="beat-tag beat-${s.beat.toLowerCase()}">${s.beat}</span>
+          <span style="font-weight:600;">${s.title}</span>
+        </div>
+      `).join('');
+      document.getElementById('sceneSelector').innerHTML = html;
+    }
+
+    function renderPromptEditor() {
+      if (!selectedScene) {
+        document.getElementById('promptEditor').innerHTML = '<p>Select a scene</p>';
+        return;
+      }
+      document.getElementById('promptEditor').innerHTML = `
+        <div class="prompt-box">
+          <div class="prompt-label">🖼️ Image Prompt</div>
+          <div class="prompt-text">${selectedScene.imagePrompt || 'No prompt set'}</div>
+          <button class="copy-btn" onclick="copyPrompt('image')">Copy</button>
+        </div>
+        <div class="prompt-box">
+          <div class="prompt-label">🎬 Motion Prompt</div>
+          <div class="prompt-text">${selectedScene.motionPrompt || 'No prompt set'}</div>
+          <button class="copy-btn" onclick="copyPrompt('motion')">Copy</button>
+        </div>
+      `;
+    }
+
+    function renderTimeline() {
+      const videoHtml = currentProject.scenes.map(s =>
+        `<div class="clip clip-video" style="flex:${s.duration}">${s.title}</div>`
+      ).join('');
+      document.getElementById('videoTrack').innerHTML = videoHtml || '<span style="color:var(--text3)">No clips</span>';
+
+      document.getElementById('audioTrack').innerHTML = currentProject.audio?.song
+        ? `<div class="clip clip-audio" style="flex:1">${currentProject.audio.song}</div>`
+        : '<span style="color:var(--text3)">No audio</span>';
+
+      const voiceHtml = currentProject.scenes.filter(s => s.narration).map(s =>
+        `<div class="clip clip-voice" style="flex:${s.duration}">${s.title}</div>`
+      ).join('');
+      document.getElementById('voiceTrack').innerHTML = voiceHtml || '<span style="color:var(--text3)">No voice</span>';
+    }
+
+    function renderVoices() {
+      const html = voices.map(v => `
+        <div class="voice-option ${v.id === selectedVoice.id ? 'selected' : ''}" onclick="selectVoice('${v.id}')">
+          <span class="voice-avatar">${v.gender === 'female' ? '👧' : '👦'}</span>
+          <div><div class="voice-name">${v.name}</div><div class="voice-style">${v.style}</div></div>
+        </div>
+      `).join('');
+      document.getElementById('voiceGrid').innerHTML = html;
+    }
+
+    function renderNarration() {
+      const html = currentProject.scenes.filter(s => s.narration).map((s, i) => `
+        <div style="padding:10px;background:#FFFAF5;border-radius:8px;margin-bottom:8px;">
+          <div style="display:flex;gap:8px;align-items:center;margin-bottom:6px;">
+            <span class="scene-num">${currentProject.scenes.indexOf(s) + 1}</span>
+            <span class="beat-tag beat-${s.beat.toLowerCase()}">${s.beat}</span>
+          </div>
+          <div style="font-style:italic;color:var(--text2);">"${s.narration}"</div>
+        </div>
+      `).join('');
+      document.getElementById('narrationList').innerHTML = html || '<p style="color:var(--text3)">No narration scripts</p>';
+
+      const cmds = currentProject.scenes.filter(s => s.narration).map((s, i) =>
+        `edge-tts --voice "${selectedVoice.id}" --text "${s.narration}" --write-media "audio/${String(i+1).padStart(2,'0')}_${s.beat.toLowerCase()}.mp3"`
+      ).join(' && ');
+      document.getElementById('ttsCommand').textContent = cmds || 'No commands to generate';
+    }
+
+    function renderYouTube() {
+      document.getElementById('ytTitle').value = currentProject.youtube?.title || '';
+      document.getElementById('ytDesc').value = currentProject.youtube?.description || '';
+      document.getElementById('ytTags').value = currentProject.youtube?.tags || '';
+      document.getElementById('ytHashtags').value = currentProject.youtube?.hashtags || '';
+    }
+
+    function renderCompliance() {
+      const html = compliance.map(c => `
+        <div class="check-item">
+          <input type="checkbox" ${checkedCompliance.includes(c.id) ? 'checked' : ''} onchange="toggleCompliance('${c.id}')">
+          <span class="check-label">${c.label} ${c.required ? '<span style="color:var(--red);font-weight:700;">(Required)</span>' : ''}</span>
+        </div>
+      `).join('');
+      document.getElementById('complianceList').innerHTML = html;
+    }
+
+    function renderPresets() {
+      const html = presets.map(p => `
+        <div class="preset-option ${p.id === selectedPreset.id ? 'selected' : ''}" onclick="selectPreset('${p.id}')">
+          <span class="preset-icon">${p.icon}</span>
+          <span class="preset-name">${p.name}</span>
+          <span style="font-size:11px;color:var(--text3)">${p.res} · ${p.fps}fps</span>
+        </div>
+      `).join('');
+      document.getElementById('presetGrid').innerHTML = html;
+
+      document.getElementById('ffmpegScript').textContent = `#!/bin/bash
+# Assemble ${currentProject.title}
+ffmpeg -f concat -safe 0 -i clips.txt \\
+  -i audio_v2/${currentProject.audio?.song || 'main.mp3'} \\
+  -c:v libx264 -crf 23 -c:a aac \\
+  -vf "scale=1080:1920" \\
+  output/${currentProject.id}_FINAL.mp4`;
+    }
+
+    // Actions
+    function selectProject(id) {
+      currentProject = projects.find(p => p.id === id);
+      selectedScene = currentProject.scenes[0];
+      renderAll();
+    }
+
+    function toggleScene(id) {
+      document.getElementById('scene-' + id).classList.toggle('expanded');
+    }
+
+    function updateNarration(id, value) {
+      const scene = currentProject.scenes.find(s => s.id === id);
+      if (scene) scene.narration = value;
+      renderNarration();
+    }
+
+    function updateBeat(id, value) {
+      const scene = currentProject.scenes.find(s => s.id === id);
+      if (scene) scene.beat = value;
+      renderScenes();
+      renderBeatStats();
+    }
+
+    function updateDuration(id, value) {
+      const scene = currentProject.scenes.find(s => s.id === id);
+      if (scene) scene.duration = parseInt(value) || 1;
+      renderScenes();
+      renderBeatStats();
+      renderTimeline();
+    }
+
+    function addScene() {
+      const newId = Math.max(...currentProject.scenes.map(s => s.id), 0) + 1;
+      const lastScene = currentProject.scenes[currentProject.scenes.length - 1];
+      currentProject.scenes.push({
+        id: newId,
+        beat: 'SETUP',
+        title: 'New Scene',
+        duration: 3,
+        startTime: lastScene ? lastScene.startTime + lastScene.duration : 0,
+        narration: '',
+        imagePrompt: '',
+        motionPrompt: ''
+      });
+      renderScenes();
+      renderBeatStats();
+      renderTimeline();
+    }
+
+    function selectStyle(id) {
+      selectedStyle = styles.find(s => s.id === id);
+      renderStyleOptions();
+    }
+
+    function selectSceneForPrompt(id) {
+      selectedScene = currentProject.scenes.find(s => s.id === id);
+      renderSceneSelector();
+      renderPromptEditor();
+    }
+
+    function selectVoice(id) {
+      selectedVoice = voices.find(v => v.id === id);
+      renderVoices();
+      renderNarration();
+    }
+
+    function selectPreset(id) {
+      selectedPreset = presets.find(p => p.id === id);
+      renderPresets();
+    }
+
+    function toggleCompliance(id) {
+      if (checkedCompliance.includes(id)) {
+        checkedCompliance = checkedCompliance.filter(c => c !== id);
+      } else {
+        checkedCompliance.push(id);
+      }
+      renderCompliance();
+    }
+
+    function copyPrompt(type) {
+      const text = type === 'image' ? selectedScene.imagePrompt : selectedScene.motionPrompt;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = event.target;
+        btn.textContent = 'Copied!';
+        btn.classList.add('copied');
+        setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('copied'); }, 1500);
+      });
+    }
+
+    function copyCommand() {
+      const text = document.getElementById('ttsCommand').textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = event.target;
+        btn.textContent = 'Copied!';
+        btn.classList.add('copied');
+        setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('copied'); }, 1500);
+      });
+    }
+
+    function copyFFmpeg() {
+      const text = document.getElementById('ffmpegScript').textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = event.target;
+        btn.textContent = 'Copied!';
+        btn.classList.add('copied');
+        setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('copied'); }, 1500);
+      });
+    }
+
+    // YouTube form listeners
+    document.getElementById('ytTitle')?.addEventListener('change', e => { currentProject.youtube.title = e.target.value; });
+    document.getElementById('ytDesc')?.addEventListener('change', e => { currentProject.youtube.description = e.target.value; });
+    document.getElementById('ytTags')?.addEventListener('change', e => { currentProject.youtube.tags = e.target.value; });
+    document.getElementById('ytHashtags')?.addEventListener('change', e => { currentProject.youtube.hashtags = e.target.value; });
+
+    // Render all
+    function renderAll() {
+      renderProjects();
+      renderHeader();
+      renderBeatStats();
+      renderScenes();
+      renderStyleOptions();
+      renderSceneSelector();
+      renderPromptEditor();
+      renderTimeline();
+      renderVoices();
+      renderNarration();
+      renderYouTube();
+      renderCompliance();
+      renderPresets();
+    }
+
+    // Init
+    renderAll();
+  </script>
+</body>
+</html>

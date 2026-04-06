@@ -1,0 +1,287 @@
+================================================================================
+EK CHIDIYA KE BACCHE CHAR - FINAL EDITING GUIDE
+(One Bird Had Four Babies - Home Is The Best)
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/ek_chidiya_sung.mp3 (~35-40 seconds)
+- CTA Ending: audio_v2/cta_voice.mp3 (~5 seconds)
+- Total Duration: ~42 seconds
+
+================================================================================
+SCENE TIMING BREAKDOWN (Match visuals to these timestamps)
+================================================================================
+
+SCENE 1: HOOK - "Ek chidiya ke bacche char"
+-------------------------------------------
+Timestamp:    0:00 - 0:05 (5 seconds)
+Lyrics:       "Ek chidiya ke bacche char"
+Translation:  "One bird had four babies"
+Visual:       Mother bird with 4 baby birds in cozy nest
+Camera Move:  Slow zoom into the nest
+Clip Name:    scene_01_hook.mp4
+MOOD:         Warm, cozy, morning
+
+SCENE 2: DEPARTURE - "Ghar se nikle pankh pasaar"
+-------------------------------------------
+Timestamp:    0:05 - 0:10 (5 seconds)
+Lyrics:       "Ghar se nikle pankh pasaar"
+Translation:  "They left home, spreading their wings"
+Visual:       Baby birds flying out of nest, mother watching
+Camera Move:  Dramatic upward pan following the birds
+Clip Name:    scene_02_leaving.mp4
+MOOD:         Exciting, adventurous, dramatic
+
+SCENE 3: EAST - "Poorab se..."
+-------------------------------------------
+Timestamp:    0:10 - 0:15 (5 seconds)
+Lyrics:       "Poorab se paschim ko jaayein"
+Translation:  "From east to west they go"
+Visual:       Birds flying over sunrise, Taj Mahal, rice fields
+Camera Move:  Sweeping pan over eastern landscape
+Clip Name:    scene_03_east.mp4
+MOOD:         Wonder, awe, golden sunrise
+
+SCENE 4: WEST - "...Paschim ko jaayein"
+-------------------------------------------
+Timestamp:    0:15 - 0:20 (5 seconds)
+Lyrics:       (continuation / musical bridge)
+Translation:  "...to the west they go"
+Visual:       Birds flying over ocean sunset, beaches, palm trees
+Camera Move:  Cinematic glide over coast at sunset
+Clip Name:    scene_04_west.mp4
+MOOD:         Breathtaking, dramatic sunset
+
+SCENE 5: NORTH & SOUTH - "Uttar se dakshin ko aayein"
+-------------------------------------------
+Timestamp:    0:20 - 0:25 (5 seconds)
+Lyrics:       "Uttar se dakshin ko aayein"
+Translation:  "From north to south they come"
+Visual:       Mountains to tropics, snow to palm trees
+Camera Move:  Vertical pan from mountains down to tropics
+Clip Name:    scene_05_north_south.mp4
+MOOD:         Magical, diverse, travel wonder
+
+SCENE 6: COMING HOME - "Ghoom-ghaam jab ghar ko aayein"
+-------------------------------------------
+Timestamp:    0:25 - 0:30 (5 seconds)
+Lyrics:       "Ghoom-ghaam jab ghar ko aayein, mummy ko ek baat sunaayein"
+Translation:  "When they return home, they tell mummy one thing"
+Visual:       Birds flying back to nest, village with warm lights
+Camera Move:  Descending toward the warm glowing home
+Clip Name:    scene_06_coming_home.mp4
+MOOD:         Emotional, nostalgic, warm homecoming
+
+SCENE 7: HOME IS BEST - "Apna ghar hai sabse pyaara"
+-------------------------------------------
+Timestamp:    0:30 - 0:37 (7 seconds)
+Lyrics:       "Dekh liya humne jag saara, apna ghar hai sabse pyaara"
+Translation:  "We've seen the whole world - our home is the dearest"
+Visual:       All 5 birds cuddled in nest, fairy lights, peaceful night
+Camera Move:  Slow gentle zoom into the family hug
+Clip Name:    scene_07_home_best.mp4
+MOOD:         THE EMOTIONAL PEAK - warmest, most loving moment
+              This should give you goosebumps. Linger on this scene.
+
+SCENE 8: CTA (Call-to-Action)
+-------------------------------------------
+Timestamp:    0:37 - 0:42 (5 seconds)
+Audio:        cta_voice.mp3 (separate file)
+Text:         "What do YOU love about your home? Tell us!"
+Visual:       All birds waving from nest, heart above, morning
+Camera Move:  Static or gentle zoom out
+Clip Name:    scene_08_cta.mp4
+MOOD:         Happy, inviting, new day
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT
+1. Open CapCut
+2. New Project: 9:16 (Portrait), 1080x1920, 30fps
+
+STEP 2: IMPORT FILES
+Audio:
+├── ek_chidiya_sung.mp3         (main song ~37 sec)
+└── cta_voice.mp3               (ending CTA ~5 sec)
+
+Video Clips:
+├── scene_01_hook.mp4
+├── scene_02_leaving.mp4
+├── scene_03_east.mp4
+├── scene_04_west.mp4
+├── scene_05_north_south.mp4
+├── scene_06_coming_home.mp4
+├── scene_07_home_best.mp4
+└── scene_08_cta.mp4
+
+STEP 3: BUILD TIMELINE
+1. Drag ek_chidiya_sung.mp3 to the audio track
+2. Drag cta_voice.mp3 after it (at ~0:37)
+3. Add clips on top:
+
+   [0:00]──[0:05]──[0:10]──[0:15]──[0:20]──[0:25]──[0:30]──[0:37]──[0:42]
+     │       │       │       │       │       │       │       │       │
+   HOOK   LEAVE   EAST    WEST    N→S    HOME    BEST    CTA    END
+
+STEP 4: TRANSITIONS - VERY IMPORTANT FOR THIS POEM
+This poem is a JOURNEY, so transitions should feel like travel:
+
+- Scene 1→2: Quick Cut (exciting departure)
+- Scene 2→3: Swipe Right transition (traveling east)
+- Scene 3→4: Cross Dissolve (0.5 sec, sunset blending)
+- Scene 4→5: Swipe Down transition (going from sky to ground)
+- Scene 5→6: Slow Cross Dissolve (0.7 sec, emotional shift)
+- Scene 6→7: SLOWEST Cross Dissolve (1.0 sec, coming home feeling)
+- Scene 7→8: Gentle Cross Dissolve (0.5 sec)
+
+The transitions should SLOW DOWN as the birds come home.
+Adventure = fast cuts. Homecoming = slow dissolves.
+
+STEP 5: CAPTIONS (BILINGUAL Hindi/English)
+
+0:00-0:05: "एक चिड़िया के बच्चे चार" / "One bird had four babies"
+0:05-0:10: "घर से निकले पंख पसार" / "They spread their wings and flew"
+0:10-0:15: "पूरब से पश्चिम को जाएँ" / "From east to west they go"
+0:15-0:20: (visual storytelling, minimal text)
+0:20-0:25: "उत्तर से दक्षिण को आएँ" / "From north to south they come"
+0:25-0:30: "घूम-घाम जब घर को आएँ" / "When they come home..."
+0:30-0:37: "अपना घर है सबसे प्यारा" / "Our home is the dearest!"
+           ^^^ Make this caption BIGGER and WARMER ^^^
+0:37-0:42: "What do YOU love about your home?"
+
+Caption Style:
+- Font: Bold, rounded (kid-friendly)
+- Size: 40-60pt (BIGGER for final line: 60-70pt)
+- Color: White with black outline
+- Final line "Apna ghar hai sabse pyaara" in GOLDEN/WARM YELLOW
+- Position: Center, safe zone
+
+STEP 6: SFX (Very important for this travel story!)
+
+SCENE 1 (Home): Morning birds chirping, gentle breeze
+SCENE 2 (Leaving): Wing flaps, whoosh of takeoff, excited chirps
+SCENE 3 (East): Sunrise ambience, temple bells (distant, subtle)
+SCENE 4 (West): Ocean waves, seagull calls, sunset wind
+SCENE 5 (North/South): Mountain wind, then tropical bird calls
+SCENE 6 (Coming home): Evening crickets, warm kitchen sounds
+SCENE 7 (Home best): Gentle heartbeat, cozy night ambience
+SCENE 8 (CTA): Happy morning birds
+
+Volume: Keep all SFX at 5-15% (subtle atmosphere, don't overpower song)
+
+Free SFX: Pixabay.com/sound-effects, Freesound.org, CapCut library
+
+STEP 7: COLOR GRADING - JOURNEY THROUGH LIGHT
+
+This is a poem about a DAY-LONG journey, so the lighting should shift:
+
+SCENE 1: Warm morning gold (home)
+SCENE 2: Bright adventurous daylight
+SCENE 3: Golden sunrise (eastern warm tones)
+SCENE 4: Orange-purple sunset (western dramatic tones)
+SCENE 5: Cool mountains + warm tropics (contrast)
+SCENE 6: Golden hour / evening warmth
+SCENE 7: Warm golden glow against blue night (COZIEST)
+SCENE 8: Fresh bright morning
+
+CapCut approach:
+- Apply "Warm" filter at 20-30% as base
+- Boost warmth progressively for homecoming scenes
+- Scene 7 should be the WARMEST, most golden scene
+- Slight vignette on Scene 7 to make nest glow
+
+STEP 8: SPECIAL EDITING TIPS
+
+- ADD A SUBTLE SLOW-MO for Scene 7 (the family hug)
+  Slow it down to 80-90% speed for extra emotional impact
+
+- Consider adding a TINY TEXT OVERLAY at the very end:
+  "Apna Ghar Sabse Pyaara" in a handwritten-style Hindi font
+  with a small heart - this reinforces the moral
+
+- The PACE should tell the story:
+  * Scenes 1-2: Normal pace (setup)
+  * Scenes 3-5: Slightly faster cuts (adventure excitement)
+  * Scenes 6-7: Slower pace (emotional return)
+  * Scene 7 should BREATHE - don't rush it
+
+- Add a subtle ZOOM effect on the final line caption
+  (text gently grows larger as they say "sabse pyaara")
+
+STEP 9: FINAL REVIEW
+[ ] Total duration ~42 seconds (under 60)
+[ ] Video is 9:16 vertical
+[ ] All clips sync with the audio
+[ ] Emotional arc feels complete:
+    [ ] Warm opening at home
+    [ ] Exciting adventure departure
+    [ ] Wonder at seeing the world
+    [ ] Emotional homecoming
+    [ ] Heartwarming "home is best" climax
+[ ] Color grading shifts naturally through the journey
+[ ] Transitions slow down as birds come home
+[ ] Scene 7 feels like the emotional peak
+[ ] Captions readable, bilingual, golden for final line
+[ ] SFX subtle and location-appropriate
+[ ] Audio levels balanced
+
+STEP 10: EXPORT
+- Resolution: 1080 x 1920
+- Frame Rate: 30fps
+- Format: MP4 (H.264)
+- Quality: High / Best
+- Save as: ek_chidiya_ke_bacche_char_FINAL.mp4
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE (under 40 chars):
+Ek Chidiya Ke Bacche Char | Hindi Poem
+
+DESCRIPTION:
+Ek Chidiya Ke Bacche Char - a beautiful Hindi poem about four baby birds who explore the whole world and realize that home is the dearest place of all!
+
+"Dekh liya humne jag saara, apna ghar hai sabse pyaara"
+
+What do YOU love most about your home? Tell us below!
+
+#Shorts #HindiPoem #EkChidiya #NurseryRhymes #KidsSongs #HindiRhymes #IndianPoem #HomeIsTheBest #ChildrensSongs #GharSabsePyaara
+
+Subscribe for more Hindi poems and nursery rhymes!
+
+TAGS:
+ek chidiya ke bacche char, hindi poem for kids, indian nursery rhyme,
+hindi nursery rhymes, apna ghar sabse pyaara, bird poem hindi,
+kids songs hindi, children's poem hindi, hindi kavita,
+toddler songs hindi, home is best poem, preschool hindi
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" (COPPA REQUIRED)
+- Category: Education
+- Language: Hindi (or English if bilingual captions)
+- Thumbnail: Scene 7 (family hug in nest at night) - MOST EMOTIONAL
+
+================================================================================
+ENGAGEMENT NOTE
+================================================================================
+
+This poem has STRONG emotional engagement potential:
+
+CTA QUESTION: "What do YOU love most about your home?"
+- This is a universal, heartfelt question
+- Parents will comment, kids will comment
+- Very shareable (parents relate to this message)
+
+MORAL VALUE: "No matter where you go, home is the best"
+- Parents LOVE sharing content with positive morals
+- Great for Indian diaspora families (nostalgia for home)
+- Bilingual captions capture both Hindi and English audiences
+
+Consider making this your THUMBNAIL-WORTHY video - Scene 7 (birds
+cuddled in nest at night) is incredibly visually striking and
+emotionally resonant.
+
+================================================================================

@@ -1,0 +1,379 @@
+================================================================================
+TWINKLE TWINKLE LITTLE STAR - YOUR COMPLETE STEP-BY-STEP GUIDE
+================================================================================
+
+This guide tells you exactly what to do in Higgsfield AI to create your
+wool stop-motion style video clips.
+
+Total scenes to create: 7
+Estimated time: 30-60 minutes (depending on generation speed)
+
+================================================================================
+BEFORE YOU START - SETUP
+================================================================================
+
+1. Open Higgsfield AI in your browser or app
+2. Make sure you're logged into your account
+3. Have this file open side-by-side for easy copy-paste
+4. Create a folder on your computer called "twinkle_clips" to save your downloads
+
+================================================================================
+PART 1: GENERATING IMAGES (Do this for all 7 scenes first)
+================================================================================
+
+SETTINGS TO USE:
+- Aspect Ratio: 9:16 (Portrait/Vertical) - THIS IS CRITICAL FOR YOUTUBE SHORTS
+- Model: Nano Banana Pro OR Seedream 4.5 (whichever gives better results)
+- Quality: High/Best available
+
+VISUAL STYLE: Same wool/felt stop-motion as Baa Baa Black Sheep, but with a
+MAGICAL NIGHTTIME theme - deep blue felts, golden glowing star, cozy bedroom.
+
+KEY CHARACTER: A cute little child puppet in pajamas (the "wonder" character)
+                A golden star puppet that glows warmly
+
+-------------------------------------------------------------------------------
+SCENE 1: HOOK - "Twinkle, twinkle, little star"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Adorable golden star puppet made of shimmering felt and wool with a sweet smiling face, glowing warmly against a deep dark blue felt night sky, tiny handcrafted felt clouds, miniature stop-motion animation style, soft warm golden lighting, wool textures, cozy magical craft aesthetic, 4K, Aardman animation style, child-friendly
+
+WHAT TO LOOK FOR:
+- Cute golden star with a face (button eyes or stitched)
+- Dark blue night sky background (felt/fabric)
+- Star looks warm and glowing
+- Handcrafted/craft look maintained
+- Magical but cozy feeling
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_01_hook.png
+
+-------------------------------------------------------------------------------
+SCENE 2: WONDER - "How I wonder what you are"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Cute little felt puppet in soft fabric pajamas with sleepy eyes, looking up through a tiny handcrafted cottage window at a starry night sky, miniature bedroom set made of felt and wool with tiny bed and blanket, stop-motion animation style, warm cozy nightlight glow, craft materials texture, 4K, Shaun the Sheep aesthetic, child-friendly, dreamy atmosphere
+
+WHAT TO LOOK FOR:
+- small puppet in pajamas (looks sleepy/curious)
+- Looking UP through a window
+- Cozy bedroom miniature set visible
+- Starry sky visible through window
+- Warm nightlight glow in the room
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_02_wonder.png
+
+-------------------------------------------------------------------------------
+SCENE 3: HIGH SKY - "Up above the world so high"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Breathtaking wide shot of a tiny handcrafted felt puppet village at night seen from above, miniature wool cottages with warm glowing windows, felt trees and fabric hills, golden stars scattered across a deep blue felt sky, stop-motion animation style diorama, soft magical lighting, craft materials, wool textures, 4K, child-friendly, enchanting aerial view
+
+WHAT TO LOOK FOR:
+- Wide/aerial angle looking down on tiny village
+- Miniature felt cottages with glowing windows
+- Deep blue night sky above
+- Multiple stars visible
+- Sense of height and wonder
+- Handcrafted diorama feel
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_03_highsky.png
+
+-------------------------------------------------------------------------------
+SCENE 4: DIAMOND - "Like a diamond in the sky"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Magnificent golden star puppet shining brilliantly like a diamond, radiating warm sparkles and light rays against deep blue felt night sky, tiny felt clouds around it, crystal-like shimmer on wool textures, stop-motion animation style, magical glowing lighting, handcrafted craft aesthetic, 4K, Aardman style, child-friendly, dazzling and beautiful
+
+WHAT TO LOOK FOR:
+- Star looks EXTRA sparkly and brilliant
+- Diamond-like quality to the glow
+- Light rays or sparkle effect
+- Same star character from Scene 1
+- Feels magical and special
+- Dark blue background makes star pop
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_04_diamond.png
+
+-------------------------------------------------------------------------------
+SCENE 5: REACHING - "Twinkle, twinkle, little star" (repeat)
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Adorable child felt puppet in pajamas reaching out tiny felt hands toward a glowing golden star puppet, star descending closer through a cottage window, magical sparkles between them, miniature bedroom set, stop-motion animation style, warm dreamy golden lighting, handcrafted wool and felt textures, 4K, heartwarming magical moment, child-friendly
+
+WHAT TO LOOK FOR:
+- Child reaching toward the star
+- Star closer/descending toward window
+- Magical connection between them
+- Sparkles or warm glow between child and star
+- Same characters from earlier scenes
+- Heartwarming emotional moment
+
+THIS IS THE EMOTIONAL CLIMAX - MAKE IT FEEL MAGICAL AND WARM!
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_05_reaching.png
+
+-------------------------------------------------------------------------------
+SCENE 6: SLEEP - "How I wonder what you are"
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Peaceful child felt puppet sleeping sweetly in a tiny handcrafted wool bed, soft fabric blanket tucked in, golden star puppet watching over from outside the window, gentle moonlight and starlight, miniature cozy bedroom set, stop-motion animation style, serene warm lighting, felt and wool textures, 4K, calming lullaby atmosphere, child-friendly
+
+WHAT TO LOOK FOR:
+- Child peacefully asleep in bed
+- Tucked under a soft blanket
+- Star visible through the window, watching over
+- Calm, peaceful atmosphere
+- Warm but gentle lighting (moonlight feel)
+- Feels like a lullaby ending
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_06_sleep.png
+
+-------------------------------------------------------------------------------
+SCENE 7: CTA / ENDING
+-------------------------------------------------------------------------------
+
+COPY THIS PROMPT:
+Magical felt night sky full of many tiny glowing golden star puppets twinkling together, a crescent moon puppet smiling, below a miniature handcrafted village with warm cottage windows, stop-motion animation style, enchanting warm lighting, wool and felt textures, handcrafted craft aesthetic, 4K, joyful wonder, child-friendly, inviting ending
+
+WHAT TO LOOK FOR:
+- MANY stars twinkling in the sky (not just one)
+- Crescent moon with a friendly face
+- Village below with warm glowing windows
+- Feels like a grand, magical finale
+- Inviting and wonder-filled atmosphere
+
+THIS IS YOUR FINALE - MAKE IT FEEL MAGICAL AND COMPLETE!
+
+GENERATE 2-3 VERSIONS, PICK THE BEST ONE
+SAVE AS: scene_07_cta.png
+
+================================================================================
+PART 2: ANIMATING IMAGES TO VIDEO
+================================================================================
+
+Now take each image and turn it into a short video clip using Higgsfield's
+Image-to-Video feature.
+
+SETTINGS:
+- Duration: 4-6 seconds per clip (you'll trim in editing)
+- Keep movements SUBTLE and slightly JERKY for stop-motion feel
+
+-------------------------------------------------------------------------------
+SCENE 1 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_01_hook.png
+
+MOTION PROMPT:
+Star puppet gently pulses with warm golden glow, subtle twinkling sparkle effect, felt clouds drift slightly, stop-motion style movement
+
+SAVE AS: scene_01_hook.mp4
+
+-------------------------------------------------------------------------------
+SCENE 2 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_02_wonder.png
+
+MOTION PROMPT:
+Child puppet slowly tilts head upward in wonder, eyes widening slightly, subtle stop-motion jerky movement, curtains sway gently
+
+SAVE AS: scene_02_wonder.mp4
+
+-------------------------------------------------------------------------------
+SCENE 3 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_03_highsky.png
+
+MOTION PROMPT:
+Slow gentle camera drift downward over miniature village, tiny stars twinkle subtly, warm cottage window lights flicker gently, stop-motion animation feel
+
+SAVE AS: scene_03_highsky.mp4
+
+-------------------------------------------------------------------------------
+SCENE 4 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_04_diamond.png
+
+MOTION PROMPT:
+Star puppet sparkles brilliantly with pulsing diamond-like glow, light rays shimmer outward, subtle stop-motion movement, magical twinkling
+
+SAVE AS: scene_04_diamond.mp4
+
+-------------------------------------------------------------------------------
+SCENE 5 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_05_reaching.png
+
+MOTION PROMPT:
+Child puppet slowly reaches hands toward glowing star, star drifts closer gently, magical sparkles float between them, warm emotional stop-motion movement
+
+SAVE AS: scene_05_reaching.mp4
+
+-------------------------------------------------------------------------------
+SCENE 6 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_06_sleep.png
+
+MOTION PROMPT:
+Child puppet breathes gently while sleeping, star outside window pulses with soft warm glow, serene peaceful stop-motion movement, blanket shifts subtly
+
+SAVE AS: scene_06_sleep.mp4
+
+-------------------------------------------------------------------------------
+SCENE 7 ANIMATION
+-------------------------------------------------------------------------------
+
+Upload: scene_07_cta.png
+
+MOTION PROMPT:
+Many star puppets twinkle and sparkle across the sky, moon smiles gently, warm village lights glow below, magical stop-motion atmosphere
+
+SAVE AS: scene_07_cta.mp4
+
+================================================================================
+PART 3: QUALITY CHECK BEFORE MOVING ON
+================================================================================
+
+Before you finish, check each video clip:
+
+[ ] All 7 video clips downloaded?
+[ ] All clips are vertical (9:16)?
+[ ] Golden star looks consistent across scenes?
+[ ] Child puppet looks consistent across scenes?
+[ ] Stop-motion wool/felt style maintained?
+[ ] Movements are subtle, not too fast?
+[ ] No weird artifacts or glitches?
+[ ] Nighttime/magical lighting feels consistent throughout?
+
+================================================================================
+PART 4: ORGANIZE YOUR FILES
+================================================================================
+
+Your final folder should look like this:
+
+twinkle_clips/
+├── scene_01_hook.mp4
+├── scene_02_wonder.mp4
+├── scene_03_highsky.mp4
+├── scene_04_diamond.mp4
+├── scene_05_reaching.mp4
+├── scene_06_sleep.mp4
+└── scene_07_cta.mp4
+
+Optional (keep as backup):
+├── scene_01_hook.png
+├── scene_02_wonder.png
+├── scene_03_highsky.png
+├── scene_04_diamond.png
+├── scene_05_reaching.png
+├── scene_06_sleep.png
+└── scene_07_cta.png
+
+================================================================================
+PART 5: WHAT TO DO NEXT
+================================================================================
+
+Once you have all 7 video clips:
+
+1. Move/copy them to your project folder:
+   /Users/squanchy/Projects/active/YT_AUTOMATION/twinkle_twinkle_little_star/twinkle_clips/
+
+2. Come back and tell me "clips are ready"
+
+3. I will then help you with:
+   - Phase 5: Video Assembly in CapCut (combining clips + audio)
+   - Phase 6: Adding background music and sound effects
+   - Phase 7: Export settings and YouTube upload optimization
+
+================================================================================
+TROUBLESHOOTING TIPS
+================================================================================
+
+IF THE STAR LOOKS DIFFERENT IN EACH SCENE:
+- Keep consistent details: "golden felt star puppet with smiling face, button eyes, warm glow"
+- Use Higgsfield's Inpaint tool to fix inconsistencies
+- Generate more variations and pick the most consistent ones
+
+IF THE CHILD PUPPET LOOKS DIFFERENT:
+- Anchor with: "little felt child puppet in soft blue pajamas, rosy cheeks, sleepy button eyes"
+- Same advice - generate extras and pick consistent ones
+
+IF THE NIGHTTIME LOOK ISN'T WORKING:
+- Add: "deep navy blue felt background, soft moonlight, warm golden glow"
+- Make sure lighting keywords emphasize warmth despite nighttime
+
+IF THE STOP-MOTION LOOK ISN'T WORKING:
+- Add: "claymation, puppet animation, handmade craft, miniature diorama"
+- Remove "4K" if it's making it too realistic
+- Add "Aardman studios style" or "Shaun the Sheep style"
+
+IF ANIMATIONS ARE TOO SMOOTH:
+- Keep motion prompts very simple and subtle
+- Use words like "jerky movement" or "frame-by-frame animation feel"
+- Shorter duration clips (3-4 sec) often look more stop-motion
+
+================================================================================
+QUICK REFERENCE: ALL IMAGE PROMPTS IN ONE PLACE
+================================================================================
+
+SCENE 1 (HOOK):
+Adorable golden star puppet made of shimmering felt and wool with a sweet smiling face, glowing warmly against a deep dark blue felt night sky, tiny handcrafted felt clouds, miniature stop-motion animation style, soft warm golden lighting, wool textures, cozy magical craft aesthetic, 4K, Aardman animation style, child-friendly
+
+SCENE 2 (WONDER):
+Cute little child felt puppet in soft fabric pajamas with sleepy eyes, looking up through a tiny handcrafted cottage window at a starry night sky, miniature bedroom set made of felt and wool with tiny bed and blanket, stop-motion animation style, warm cozy nightlight glow, craft materials texture, 4K, Shaun the Sheep aesthetic, child-friendly, dreamy atmosphere
+
+SCENE 3 (HIGH SKY):
+Breathtaking wide shot of a tiny handcrafted felt puppet village at night seen from above, miniature wool cottages with warm glowing windows, felt trees and fabric hills, golden stars scattered across a deep blue felt sky, stop-motion animation style diorama, soft magical lighting, craft materials, wool textures, 4K, child-friendly, enchanting aerial view
+
+SCENE 4 (DIAMOND):
+Magnificent golden star puppet shining brilliantly like a diamond, radiating warm sparkles and light rays against deep blue felt night sky, tiny felt clouds around it, crystal-like shimmer on wool textures, stop-motion animation style, magical glowing lighting, handcrafted craft aesthetic, 4K, Aardman style, child-friendly, dazzling and beautiful
+
+SCENE 5 (REACHING):
+Adorable child felt puppet in pajamas reaching out tiny felt hands toward a glowing golden star puppet, star descending closer through a cottage window, magical sparkles between them, miniature bedroom set, stop-motion animation style, warm dreamy golden lighting, handcrafted wool and felt textures, 4K, heartwarming magical moment, child-friendly
+
+SCENE 6 (SLEEP):
+Peaceful child felt puppet sleeping sweetly in a tiny handcrafted wool bed, soft fabric blanket tucked in, golden star puppet watching over from outside the window, gentle moonlight and starlight, miniature cozy bedroom set, stop-motion animation style, serene warm lighting, felt and wool textures, 4K, calming lullaby atmosphere, child-friendly
+
+SCENE 7 (CTA):
+Magical felt night sky full of many tiny glowing golden star puppets twinkling together, a crescent moon puppet smiling, below a miniature handcrafted village with warm cottage windows, stop-motion animation style, enchanting warm lighting, wool and felt textures, handcrafted craft aesthetic, 4K, joyful wonder, child-friendly, inviting ending
+
+================================================================================
+ANIMATION PROMPTS QUICK REFERENCE
+================================================================================
+
+SCENE 1: Star puppet gently pulses with warm golden glow, subtle twinkling sparkle effect, felt clouds drift slightly, stop-motion style movement
+
+SCENE 2: Child puppet slowly tilts head upward in wonder, eyes widening slightly, subtle stop-motion jerky movement, curtains sway gently
+
+SCENE 3: Slow gentle camera drift downward over miniature village, tiny stars twinkle subtly, warm cottage window lights flicker gently, stop-motion animation feel
+
+SCENE 4: Star puppet sparkles brilliantly with pulsing diamond-like glow, light rays shimmer outward, subtle stop-motion movement, magical twinkling
+
+SCENE 5: Child puppet slowly reaches hands toward glowing star, star drifts closer gently, magical sparkles float between them, warm emotional stop-motion movement
+
+SCENE 6: Child puppet breathes gently while sleeping, star outside window pulses with soft warm glow, serene peaceful stop-motion movement, blanket shifts subtly
+
+SCENE 7: Many star puppets twinkle and sparkle across the sky, moon smiles gently, warm village lights glow below, magical stop-motion atmosphere
+
+================================================================================
+                         GOOD LUCK! YOU'VE GOT THIS!
+================================================================================
+
+When you're done, just say "clips are ready" and we'll continue to editing!

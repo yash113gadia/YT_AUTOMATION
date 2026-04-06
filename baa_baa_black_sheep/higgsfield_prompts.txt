@@ -1,0 +1,79 @@
+# BAA BAA BLACK SHEEP - Higgsfield AI Prompts
+# Use 9:16 Portrait Aspect Ratio for all images
+
+================================================================================
+SCENE 1: HOOK (0-3s)
+Narration: "Baa, baa, black sheep,"
+Camera Move: Slow zoom in on sheep's face
+================================================================================
+
+Adorable realistic black sheep with thick fluffy wool looking directly at camera, gentle curious expression, soft morning golden hour light, cozy English countryside farm in background, shallow depth of field, close-up portrait shot, photorealistic, 4K, cinematic, warm tones, child-friendly, Pixar-quality lighting
+
+================================================================================
+SCENE 2: QUESTION (3-8s)
+Narration: "have you any wool?"
+Camera Move: Slow pan from farmer to sheep
+================================================================================
+
+Friendly realistic farmer in rustic brown clothing and hat approaching a fluffy black sheep in a lush green meadow, English countryside village with stone cottages in background, golden hour warm sunlight, wide establishing shot, photorealistic, 4K, cinematic, gentle pastoral atmosphere, child-friendly, soft bokeh background
+
+================================================================================
+SCENE 3: ANSWER (8-15s)
+Narration: "Yes sir, yes sir, three bags full!"
+Camera Move: Slight push-in toward sheep and wool bags
+================================================================================
+
+Proud realistic black sheep standing next to three overflowing burlap bags of fluffy white wool, rustic wooden barn in background, warm afternoon sunlight streaming through, medium shot, photorealistic, 4K, cinematic, joyful mood, golden tones, child-friendly, cozy farm atmosphere
+
+================================================================================
+SCENE 4: MASTER (15-22s)
+Narration: "One for the master,"
+Camera Move: Dolly in on the exchange
+================================================================================
+
+Kind realistic gentleman in vintage English countryside clothing gratefully receiving a burlap bag of wool from a friendly black sheep, charming cobblestone village street, warm diffused golden sunlight, medium shot, photorealistic, 4K, cinematic, heartwarming moment, soft lighting, child-friendly
+
+================================================================================
+SCENE 5: DAME (22-29s)
+Narration: "one for the dame,"
+Camera Move: Gentle zoom in on her grateful smile
+================================================================================
+
+Warm-hearted realistic woman in period countryside dress happily accepting a bag of wool at her cottage doorway, beautiful flower garden with roses visible, soft afternoon golden light, cozy English cottage aesthetic, medium shot, photorealistic, 4K, cinematic, gentle and inviting atmosphere, child-friendly
+
+================================================================================
+SCENE 6: LITTLE BOY (29-38s)
+Narration: "and one for the little boy who lives down the lane."
+Camera Move: Slow crane up or dolly out to reveal the lane
+================================================================================
+
+Joyful realistic young boy age 6 with rosy cheeks happily hugging a soft bag of wool, friendly black sheep watching warmly beside him, charming country lane with wooden fence and trees, beautiful sunset golden hour lighting, emotional heartwarming scene, medium shot, photorealistic, 4K, cinematic, child-friendly, warm magical atmosphere
+
+================================================================================
+SCENE 7: CTA / ENDING (38-45s)
+Narration: "Who would YOU share with? Tell us below!"
+Camera Move: Static or gentle zoom out
+================================================================================
+
+Heartwarming group scene with realistic black sheep, kind farmer, gentle woman, and happy young boy all standing together smiling in a beautiful English village square, golden sunset light, warm community feeling, wide shot showing everyone together, photorealistic, 4K, cinematic, joyful ending, child-friendly, soft glowing light
+
+================================================================================
+ANIMATION NOTES (Image-to-Video)
+================================================================================
+
+Scene 1: "Black sheep blinks slowly, fluffy wool sways gently in breeze"
+Scene 2: "Farmer walks toward sheep, sheep turns head toward farmer"
+Scene 3: "Sheep nods proudly, wool in bags shifts slightly"
+Scene 4: "Gentleman receives wool bag, nods gratefully, sheep watches"
+Scene 5: "Woman accepts wool with smile, touches the soft wool"
+Scene 6: "Boy hugs wool bag happily, sheep nuzzles closer to boy"
+Scene 7: "Group looks at camera, gentle swaying, warm atmosphere"
+
+================================================================================
+CONSISTENCY KEYWORDS (Use in every prompt)
+================================================================================
+
+- "realistic black sheep with thick fluffy wool"
+- "warm golden hour lighting" or "soft golden light"
+- "English countryside"
+- "photorealistic, 4K, cinematic, child-friendly"

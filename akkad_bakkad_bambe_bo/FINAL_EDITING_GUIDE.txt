@@ -1,0 +1,120 @@
+================================================================================
+AKKAD BAKKAD BAMBE BO - FINAL EDITING GUIDE
+================================================================================
+
+AUDIO FILES:
+- Main Song: audio_v2/akkad_bakkad_sung.mp3 (~18-25 seconds)
+- CTA Ending: audio_v2/cta_voice.mp3 (~4 seconds)
+- Total Duration: ~25 seconds
+
+================================================================================
+SCENE TIMING BREAKDOWN
+================================================================================
+
+SCENE 1: HOOK - 0:00 - 0:04 (4 sec)
+Lyrics:    "Akkad bakkad bambe bo"
+Visual:    Kids sitting in circle, counting game starts
+Clip:      scene_01_hook.mp4
+
+SCENE 2: COUNTING - 0:04 - 0:08 (4 sec)
+Lyrics:    "Assi nabbe poore sau"
+Visual:    Finger counting each child, numbers floating
+Clip:      scene_02_counting.mp4
+
+SCENE 3: THREAD - 0:08 - 0:12 (4 sec)
+Lyrics:    "Sau mein laga dhaaga"
+Visual:    Thread tangling around kids, surprise
+Clip:      scene_03_thread.mp4
+
+SCENE 4: THIEF - 0:12 - 0:16 (4 sec)
+Lyrics:    "Chor nikal ke..."
+Visual:    One child revealed as "thief", others pointing
+Clip:      scene_04_thief_revealed.mp4
+
+SCENE 5: CHASE - 0:16 - 0:21 (5 sec)
+Lyrics:    "...bhaaga!"
+Visual:    Thief running, everyone chasing, laughter
+Clip:      scene_05_chase.mp4
+
+SCENE 6: CTA - 0:21 - 0:25 (4 sec)
+Audio:     cta_voice.mp3
+Text:      "Can YOU count to 100? Try it!"
+Visual:    Kids in happy pile, laughing together
+Clip:      scene_06_cta.mp4
+
+================================================================================
+CAPCUT EDITING STEPS
+================================================================================
+
+STEP 1: CREATE PROJECT - 9:16, 1080x1920, 30fps
+
+STEP 2: BUILD TIMELINE
+   [0:00]──[0:04]──[0:08]──[0:12]──[0:16]──[0:21]──[0:25]
+     │       │       │       │       │       │       │
+   HOOK   COUNT  THREAD  THIEF  CHASE   CTA    END
+
+STEP 3: TRANSITIONS
+Quick Cut (no dissolve) - keep it FAST and PUNCHY for this energetic rhyme
+Exception: Soft dissolve only for CTA scene
+
+STEP 4: CAPTIONS
+0:00-0:04: "Akkad bakkad bambe bo!"
+0:04-0:08: "Assi nabbe poore sau!" / "80, 90, 100!"
+0:08-0:12: "Sau mein laga dhaaga" / "Thread at hundred!"
+0:12-0:16: "Chor nikal ke..." / "The thief came out..."
+0:16-0:21: "BHAAGA!" / "AND RAN!"
+0:21-0:25: "Can YOU count to 100?"
+
+Caption Style: Bold, LARGE, bouncy animation, bright colors
+Use text animation for "BHAAGA!" (zoom in or shake effect)
+
+STEP 5: SFX
+- Rhythmic clapping throughout
+- Running feet for chase scene
+- Comedy whistle for "chor" reveal
+- Children laughing throughout
+- Whoosh sound for "bhaaga!"
+
+STEP 6: COLOR GRADING
+- BRIGHT and VIBRANT (most energetic of the 5 rhymes)
+- High saturation
+- Warm Indian afternoon colors
+- CapCut Filter: "Vibrant" or "Pop" at 40-50%
+
+STEP 7: PACING NOTE
+This is the FASTEST rhyme. Keep editing tight:
+- No lingering shots
+- Quick cuts match the rhythm
+- Sound effects on every beat
+- Caption animations bouncy
+
+STEP 8: EXPORT
+1080x1920, 30fps, MP4, High Quality
+Save as: akkad_bakkad_bambe_bo_FINAL.mp4
+
+================================================================================
+YOUTUBE UPLOAD SETTINGS
+================================================================================
+
+TITLE: Akkad Bakkad Bambe Bo | Fun Hindi Rhyme
+
+DESCRIPTION:
+Akkad Bakkad Bambe Bo - the classic Hindi counting rhyme!
+
+Can YOU count to 100? Try it and tell us below!
+
+#Shorts #HindiRhymes #AkkadBakkad #NurseryRhymes #CountingRhyme #KidsSongs #HindiPoem #IndianNurseryRhymes #CountingSong
+
+Subscribe for more fun Hindi rhymes!
+
+TAGS:
+akkad bakkad bambe bo, hindi counting rhyme, indian nursery rhyme,
+hindi nursery rhymes, kids counting song, children's rhyme hindi,
+hindi poem for kids, playground rhyme hindi, toddler songs
+
+SETTINGS:
+- Audience: "Yes, it's made for kids" (COPPA)
+- Category: Entertainment
+- Thumbnail: Scene 5 (chase) or Scene 1 (kids in circle) image
+
+================================================================================

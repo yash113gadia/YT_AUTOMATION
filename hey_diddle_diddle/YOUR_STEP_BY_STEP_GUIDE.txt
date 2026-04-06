@@ -1,0 +1,389 @@
+================================================================================
+    HEY DIDDLE DIDDLE - YOUR COMPLETE STEP-BY-STEP PRODUCTION GUIDE
+================================================================================
+
+This guide walks you through creating a 27-28 second YouTube Shorts video
+for the "Hey Diddle Diddle" nursery rhyme using Higgsfield AI and CapCut.
+
+TARGET: 9:16 vertical video (1080x1920), wool/felt stop-motion animation style
+AUDIENCE: Ages 3-10, "Made for Kids" content (COPPA compliant)
+VISUAL STYLE: Aardman-style handcrafted puppets with button eyes, felt textures
+
+
+================================================================================
+                            PHASE 1: IMAGE GENERATION
+================================================================================
+
+You'll create 7 images using Higgsfield AI. Each image will later be animated
+into a 4-second video clip.
+
+------------------------------------------------------------------------
+                    HOW TO USE HIGGSFIELD AI
+------------------------------------------------------------------------
+
+1. Go to Higgsfield.ai and log in
+2. Select "Image Generation" mode
+3. Choose aspect ratio: 9:16 PORTRAIT (very important!)
+4. Select model: "Nano Banana Pro" or "Seedream 4.5"
+5. Copy each prompt below EXACTLY as written
+6. Click "Generate" and wait 30-60 seconds
+7. Download the best result (click image → download icon)
+8. Save with the scene name (e.g., "scene1_hook.png")
+
+
+------------------------------------------------------------------------
+              SCENE 1: HOOK - Magical Night Sky Opening
+------------------------------------------------------------------------
+
+PROMPT:
+Magical nighttime scene with deep purple indigo sky filled with twinkling
+golden stars, large glowing silver felt moon with happy smiling face,
+stop-motion animation style, wool/felt puppet, handcrafted miniature set,
+button eyes, warm cozy lighting, craft materials texture, whimsical fantasy
+atmosphere, 4K, child-friendly, Aardman animation style, soft moonlight glow,
+enchanted storybook setting
+
+SAVE AS: scene1_hook.png
+
+WHAT TO LOOK FOR:
+✓ Deep purple/indigo night sky clearly visible
+✓ Large moon with friendly face in center
+✓ Twinkling golden stars scattered around
+✓ Felt/wool texture clearly visible
+✓ Magical, dreamy atmosphere
+
+
+------------------------------------------------------------------------
+        SCENE 2: CAT_FIDDLE - Cat Playing Fiddle Under Moon
+------------------------------------------------------------------------
+
+PROMPT:
+Adorable felt cat puppet with button eyes playing a tiny handcrafted fiddle,
+standing on miniature grassy hill under glowing crescent moon, stop-motion
+animation style, wool/felt puppet, handcrafted miniature set, button eyes,
+warm cozy lighting, craft materials texture, musical notes floating around,
+deep purple night sky background, 4K, child-friendly, Aardman animation style,
+concentrated expression on cat's face, golden starlight
+
+SAVE AS: scene2_cat_fiddle.png
+
+WHAT TO LOOK FOR:
+✓ Cat puppet clearly holding/playing fiddle
+✓ Button eyes visible and cute
+✓ Felt texture on cat body
+✓ Musical atmosphere
+✓ Moon visible in background
+
+
+------------------------------------------------------------------------
+      SCENE 3: COW_MOON - Cow Jumping Over the Moon (ICONIC!)
+------------------------------------------------------------------------
+
+PROMPT:
+Brown and white spotted felt cow puppet with big friendly button eyes jumping
+gracefully over large glowing silver crescent moon, stop-motion animation style,
+wool/felt puppet, handcrafted miniature set, button eyes, warm cozy lighting,
+craft materials texture, dynamic jumping pose mid-air, deep purple starry sky,
+golden twinkling stars, 4K, child-friendly, Aardman animation style, magical
+whimsical moment, cow's legs extended in jumping motion
+
+SAVE AS: scene3_cow_moon.png
+
+WHAT TO LOOK FOR:
+✓ Cow clearly IN THE AIR above moon
+✓ Jumping pose looks dynamic and fun
+✓ Moon is large and glowing beneath cow
+✓ Brown/white spotted pattern on cow
+✓ Felt texture very clear
+✓ This is the MOST IMPORTANT scene - regenerate if needed!
+
+
+------------------------------------------------------------------------
+       SCENE 4: DOG_LAUGHS - Little Dog Watching and Laughing
+------------------------------------------------------------------------
+
+PROMPT:
+Small adorable felt dog puppet with button eyes laughing joyfully while
+watching the magical scene above, sitting on miniature felt grass hill,
+stop-motion animation style, wool/felt puppet, handcrafted miniature set,
+button eyes, warm cozy lighting, craft materials texture, happy expression
+with open mouth, tiny cow and moon visible in starry sky background, 4K,
+child-friendly, Aardman animation style, delighted pose, deep purple night sky
+
+SAVE AS: scene4_dog_laughs.png
+
+WHAT TO LOOK FOR:
+✓ Dog has happy/laughing expression
+✓ Sitting or standing on ground looking up
+✓ Button eyes clearly visible
+✓ Felt texture on dog body
+✓ Sky scene visible in background
+
+
+------------------------------------------------------------------------
+    SCENE 5: DISH_SPOON - Dish and Spoon Running Away Together
+------------------------------------------------------------------------
+
+PROMPT:
+Whimsical ceramic-style felt dish with tiny legs and button eyes running
+hand-in-hand with felt spoon character with legs and button eyes, both have
+joyful happy expressions, stop-motion animation style, wool/felt puppet,
+handcrafted miniature set, button eyes, warm cozy lighting, craft materials
+texture, running motion across miniature grassy field, deep purple starry
+night sky, golden stars twinkling, 4K, child-friendly, Aardman animation style,
+romantic playful atmosphere
+
+SAVE AS: scene5_dish_spoon.png
+
+WHAT TO LOOK FOR:
+✓ Both dish AND spoon clearly visible
+✓ They appear to be running/moving together
+✓ Both have button eyes and legs
+✓ Happy, playful expressions
+✓ Felt craft texture visible
+
+
+------------------------------------------------------------------------
+      SCENE 6: CELEBRATION - All Characters Together Under Moon
+------------------------------------------------------------------------
+
+PROMPT:
+All characters together in magical celebration scene: felt cat with fiddle,
+brown spotted cow, small happy dog, dish and spoon holding hands, all gathered
+under large glowing crescent moon with happy face, stop-motion animation style,
+wool/felt puppet, handcrafted miniature set, button eyes on all characters,
+warm cozy lighting, craft materials texture, deep purple starry night sky,
+golden twinkling stars, 4K, child-friendly, Aardman animation style, joyful
+group composition, magical nighttime gathering
+
+SAVE AS: scene6_celebration.png
+
+WHAT TO LOOK FOR:
+✓ ALL 5 characters visible (cat, cow, dog, dish, spoon)
+✓ Moon in background with happy face
+✓ Group feels celebratory and happy
+✓ Each character recognizable
+✓ Felt texture consistent across all
+
+
+------------------------------------------------------------------------
+         SCENE 7: CTA - Call-to-Action with Character Close-ups
+------------------------------------------------------------------------
+
+PROMPT:
+Charming close-up composition of all felt puppet characters smiling at camera,
+cat with fiddle in front, cow peeking from side, little dog beside them, dish
+and spoon together, glowing moon in background, stop-motion animation style,
+wool/felt puppet, handcrafted miniature set, button eyes clearly visible,
+warm cozy lighting, craft materials texture, engaging friendly expressions,
+deep purple night sky with golden stars, 4K, child-friendly, Aardman animation
+style, inviting composition for audience engagement
+
+SAVE AS: scene7_cta.png
+
+WHAT TO LOOK FOR:
+✓ Characters facing camera/viewer
+✓ Friendly, engaging expressions
+✓ All main characters visible
+✓ Button eyes clear and cute
+✓ Inviting, warm atmosphere
+
+
+================================================================================
+                        PHASE 2: IMAGE-TO-VIDEO ANIMATION
+================================================================================
+
+Now you'll animate each of your 7 images into 4-second video clips using
+Higgsfield's Image-to-Video feature.
+
+------------------------------------------------------------------------
+                    HOW TO ANIMATE YOUR IMAGES
+------------------------------------------------------------------------
+
+1. In Higgsfield AI, switch to "Image-to-Video" mode
+2. Upload your saved image (scene1_hook.png, etc.)
+3. Set duration: 4 SECONDS
+4. Enter the animation prompt for that scene (see below)
+5. Click "Generate" and wait 2-3 minutes
+6. Download the video file
+7. Save it to the "hey_diddle_clips" folder with matching name
+
+
+------------------------------------------------------------------------
+                      ANIMATION PROMPTS FOR EACH SCENE
+------------------------------------------------------------------------
+
+SCENE 1 - HOOK:
+"Stars gently twinkling and pulsing with golden light, moon slowly glowing
+brighter with gentle breathing motion, magical sparkles floating through the
+night sky, soft dreamy atmosphere, gentle camera push in"
+
+SAVE VIDEO AS: hey_diddle_clips/scene1_hook.mp4
+
+
+SCENE 2 - CAT_FIDDLE:
+"Cat's paw moving bow across fiddle strings in playing motion, cat's head
+gently swaying to the music, musical notes softly floating upward, moon
+glowing in background, gentle rocking motion, magical musical atmosphere"
+
+SAVE VIDEO AS: hey_diddle_clips/scene2_cat_fiddle.mp4
+
+
+SCENE 3 - COW_MOON (MOST IMPORTANT!):
+"Cow completing jumping arc over the moon, legs extending and tucking in
+jumping motion, moon gently glowing beneath, stars twinkling around, smooth
+graceful floating movement through starry sky, magical whimsical motion"
+
+SAVE VIDEO AS: hey_diddle_clips/scene3_cow_moon.mp4
+
+
+SCENE 4 - DOG_LAUGHS:
+"Dog's head tilting back in laughing motion, body gently bouncing with joy,
+tail wagging happily, looking up at sky scene above, delighted playful
+movements, stars twinkling in background"
+
+SAVE VIDEO AS: hey_diddle_clips/scene4_dog_laughs.mp4
+
+
+SCENE 5 - DISH_SPOON:
+"Dish and spoon running together across the field, legs moving in running
+motion, gentle bouncing movement, holding hands while running, happy
+energetic motion, stars twinkling in night sky background"
+
+SAVE VIDEO AS: hey_diddle_clips/scene5_dish_spoon.mp4
+
+
+SCENE 6 - CELEBRATION:
+"All characters gently swaying and moving in celebration, cow nodding, cat
+playing fiddle, dog jumping with joy, dish and spoon dancing, moon glowing
+warmly, stars twinkling, joyful group movement"
+
+SAVE VIDEO AS: hey_diddle_clips/scene6_celebration.mp4
+
+
+SCENE 7 - CTA:
+"Characters gently waving or nodding at camera, friendly inviting movements,
+moon glowing softly, stars twinkling, warm engaging atmosphere, slight camera
+zoom in for intimacy"
+
+SAVE VIDEO AS: hey_diddle_clips/scene7_cta.mp4
+
+
+================================================================================
+                          PHASE 3: QUALITY CHECK
+================================================================================
+
+Before moving to editing, verify each video clip:
+
+□ All 7 clips are exactly 4 seconds long
+□ All clips are 9:16 PORTRAIT format (1080x1920)
+□ Felt/wool texture clearly visible in each clip
+□ Button eyes visible on characters
+□ Animation looks smooth (not jerky)
+□ Colors are warm and child-friendly
+□ No inappropriate or scary elements
+□ Audio is MUTED (you'll add song in CapCut)
+
+
+================================================================================
+                        PHASE 4: FILE ORGANIZATION
+================================================================================
+
+Your folder structure should now look like this:
+
+hey_diddle_diddle/
+├── audio_v2/
+│   ├── hey_diddle_diddle_sung_version.mp3  (from Suno - see SUNO_SONG_GUIDE.txt)
+│   └── cta_ana.mp3                          (from Edge-TTS - see SUNO_SONG_GUIDE.txt)
+├── hey_diddle_clips/
+│   ├── scene1_hook.mp4
+│   ├── scene2_cat_fiddle.mp4
+│   ├── scene3_cow_moon.mp4
+│   ├── scene4_dog_laughs.mp4
+│   ├── scene5_dish_spoon.mp4
+│   ├── scene6_celebration.mp4
+│   └── scene7_cta.mp4
+└── [Guide files including this one]
+
+
+================================================================================
+                              TROUBLESHOOTING
+================================================================================
+
+PROBLEM: Image doesn't look like stop-motion/felt texture
+SOLUTION: Make sure "Nano Banana Pro" or "Seedream 4.5" model is selected.
+         Regenerate and pick the most wool/felt-looking result.
+
+PROBLEM: Characters don't have button eyes
+SOLUTION: The phrase "button eyes" must be in the prompt. Regenerate image.
+
+PROBLEM: Aspect ratio is wrong (not 9:16 portrait)
+SOLUTION: In Higgsfield settings, ALWAYS select 9:16 PORTRAIT before generating.
+
+PROBLEM: Cow isn't jumping over moon (Scene 3)
+SOLUTION: This is the hardest scene. Try generating 3-4 times and pick the best.
+         Cow must be ABOVE the moon, not beside it.
+
+PROBLEM: Animation looks jerky or glitchy
+SOLUTION: Try regenerating the video with a simpler animation prompt.
+         Focus on ONE main movement per clip.
+
+PROBLEM: Video is longer or shorter than 4 seconds
+SOLUTION: In Image-to-Video settings, duration MUST be set to 4 seconds.
+
+PROBLEM: All characters not visible in Scene 6
+SOLUTION: You may need to regenerate this image 2-3 times. It's complex.
+         Accept a version where at least 4 of 5 characters are clear.
+
+
+================================================================================
+                            QUICK REFERENCE CARD
+================================================================================
+
+HIGGSFIELD WORKFLOW:
+1. Image Generation → 9:16 Portrait → Nano Banana Pro
+2. Copy prompt → Generate → Download → Save with scene name
+3. Image-to-Video → Upload image → 4 seconds → Animation prompt
+4. Generate → Download → Save to hey_diddle_clips/
+
+CONSISTENCY KEYWORDS (use in EVERY prompt):
+- stop-motion animation style
+- wool/felt puppet
+- handcrafted miniature set
+- button eyes
+- warm cozy lighting
+- craft materials texture
+- 4K
+- child-friendly
+- Aardman animation style
+
+COLOR PALETTE:
+- Sky: Deep purple/indigo
+- Moon: Silver with warm glow
+- Stars: Golden yellow
+- Characters: Warm felt tones (browns, creams, whites)
+
+TARGET SPECS:
+- Format: 9:16 portrait (1080x1920)
+- Duration: 27-28 seconds total
+- Scenes: 7 scenes × 4 seconds each
+- FPS: 30fps
+- Audience: Ages 3-10
+
+
+================================================================================
+                              NEXT STEPS
+================================================================================
+
+Once all 7 video clips are generated and organized:
+
+→ Go to SUNO_SONG_GUIDE.txt to create your sung audio track
+→ Then go to FINAL_EDITING_GUIDE.txt to assemble in CapCut and upload
+
+ESTIMATED TIME:
+- Image generation: 15-20 minutes (7 images)
+- Video animation: 20-30 minutes (7 clips)
+- Total for this phase: 35-50 minutes
+
+Good luck! The cow jumping over the moon will be magical!
+================================================================================
